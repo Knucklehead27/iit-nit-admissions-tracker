@@ -68,8 +68,8 @@ test('errors preserve old candidate as stale, not current',async()=>{
 
 test('publication stays within M.Tech, PhD and MS Research admission scope',()=>{
  const record=(title,extra={})=>({title,noticeUrl:'https://example.ac.in/notice',parseStatus:'link-only',programmes:[],...extra});
- for(const title of ['M.Tech Leave Application','M.Tech Open Elective','PhD Academic Calendar','PhD Hostel Admission','Post-Doctoral Fellowship (IPDF) application','Advertisement for JRF','MBA Admission 2027','PhD Orientation Programme','Placement Brouchure'])assert.equal(m.isAdmissionCandidate(record(title)),false,title);
- for(const title of ['PhD Admission Notice','M.Tech Applications invited','Ph.D. Shortlisted Candidates','MS Research Admission Brochure','MS(Research) Admission'])assert.equal(m.isAdmissionCandidate(record(title)),true,title);
+ for(const title of ['M.Tech Leave Application','M.Tech Open Elective','PhD Academic Calendar','PhD Hostel Admission','Post-Doctoral Fellowship (IPDF) application','Advertisement for JRF','MBA Admission 2027','PhD Orientation Programme','Placement Brouchure','Ph.D. Shortlisted Candidates','PhD Admission Results','PhD Provisionally Selected Candidates','M.Tech reporting instructions','PhD written test schedule'])assert.equal(m.isAdmissionCandidate(record(title)),false,title);
+ for(const title of ['PhD Admission Notice','M.Tech Applications invited','MS Research Admission Brochure','MS(Research) Admission'])assert.equal(m.isAdmissionCandidate(record(title)),true,title);
  const previous={sample:{candidates:[{...record('M.Tech Leave Application'),id:'bad'},{...record('PhD Admission Notice'),id:'good'}]}};
  assert.deepEqual(m.listCandidates(previous,[{...source,enabled:true}]).map(x=>x.id),['good']);
 });
