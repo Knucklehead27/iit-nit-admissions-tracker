@@ -1,8 +1,536 @@
 [
-  {"id":"iitropar-phd","name":"IIT Ropar — PhD admissions","url":"https://www.iitrpr.ac.in/phd","institution":"IIT Ropar","type":"Official admissions page","enabled":true},
-  {"id":"iitropar-cse","name":"IIT Ropar — CSE admissions","url":"https://cse.iitrpr.ac.in/admissions/phd","institution":"IIT Ropar","type":"Department page","enabled":true},
-  {"id":"iitropar-mtech","name":"IIT Ropar — M.Tech admissions","url":"https://www.iitrpr.ac.in/pg-admissions/MTech","institution":"IIT Ropar","type":"Official admissions page","enabled":true},
-  {"id":"iit-directory","name":"Government directory — all IITs","url":"https://www.indiascienceandtechnology.gov.in/organisations/centres-of-higher-learning/iits?language=en","institution":"All IITs","type":"Government institute directory","enabled":true},
-  {"id":"nit-directory","name":"Government directory — all NITs","url":"https://www.indiascienceandtechnology.gov.in/organisations/nits?language=en","institution":"All NITs","type":"Government institute directory","enabled":true},
-  {"id":"nit-datahub","name":"Ministry of Education — NIT DataHub","url":"https://mismoe.mnit.ac.in/home","institution":"All NITs","type":"Government institute directory","enabled":true}
+  {
+    "id": "iitropar-phd",
+    "name": "IIT Ropar — PhD admissions",
+    "url": "https://www.iitrpr.ac.in/phd",
+    "institution": "IIT Ropar",
+    "type": "Official admissions page",
+    "enabled": true
+  },
+  {
+    "id": "iitropar-cse",
+    "name": "IIT Ropar — CSE admissions",
+    "url": "https://cse.iitrpr.ac.in/admissions/phd",
+    "institution": "IIT Ropar",
+    "type": "Department page",
+    "enabled": true
+  },
+  {
+    "id": "iitropar-mtech",
+    "name": "IIT Ropar — M.Tech admissions",
+    "url": "https://www.iitrpr.ac.in/pg-admissions/MTech",
+    "institution": "IIT Ropar",
+    "type": "Official admissions page",
+    "enabled": true
+  },
+  {
+    "id": "iit-directory",
+    "name": "Government directory — all IITs",
+    "url": "https://www.indiascienceandtechnology.gov.in/organisations/centres-of-higher-learning/iits?language=en",
+    "institution": "All IITs",
+    "type": "Government institute directory",
+    "enabled": true
+  },
+  {
+    "id": "nit-directory",
+    "name": "Government directory — all NITs",
+    "url": "https://www.indiascienceandtechnology.gov.in/organisations/nits?language=en",
+    "institution": "All NITs",
+    "type": "Government institute directory",
+    "enabled": true
+  },
+  {
+    "id": "nit-datahub",
+    "name": "Ministry of Education — NIT DataHub",
+    "url": "https://mismoe.mnit.ac.in/home",
+    "institution": "All NITs",
+    "type": "Government institute directory",
+    "enabled": true
+  },
+  {
+    "id": "inst-iit-bhu-varanasi",
+    "name": "IIT (BHU) Varanasi — official institute website",
+    "url": "https://www.iitbhu.ac.in/",
+    "institution": "IIT (BHU) Varanasi",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-ism-dhanbad",
+    "name": "IIT (ISM) Dhanbad — official institute website",
+    "url": "https://www.iitism.ac.in/",
+    "institution": "IIT (ISM) Dhanbad",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-bhilai",
+    "name": "IIT Bhilai — official institute website",
+    "url": "https://iitbhilai.ac.in/",
+    "institution": "IIT Bhilai",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-bhubaneswar",
+    "name": "IIT Bhubaneswar — official institute website",
+    "url": "https://www.iitbbs.ac.in/",
+    "institution": "IIT Bhubaneswar",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-bombay",
+    "name": "IIT Bombay — official institute website",
+    "url": "https://www.iitb.ac.in/",
+    "institution": "IIT Bombay",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-delhi",
+    "name": "IIT Delhi — official institute website",
+    "url": "https://home.iitd.ac.in/",
+    "institution": "IIT Delhi",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-dharwad",
+    "name": "IIT Dharwad — official institute website",
+    "url": "https://iitdh.ac.in/",
+    "institution": "IIT Dharwad",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-gandhinagar",
+    "name": "IIT Gandhinagar — official institute website",
+    "url": "https://iitgn.ac.in/",
+    "institution": "IIT Gandhinagar",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-goa",
+    "name": "IIT Goa — official institute website",
+    "url": "https://iitgoa.ac.in/",
+    "institution": "IIT Goa",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-guwahati",
+    "name": "IIT Guwahati — official institute website",
+    "url": "https://www.iitg.ac.in/",
+    "institution": "IIT Guwahati",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-hyderabad",
+    "name": "IIT Hyderabad — official institute website",
+    "url": "https://iith.ac.in/",
+    "institution": "IIT Hyderabad",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-indore",
+    "name": "IIT Indore — official institute website",
+    "url": "https://www.iiti.ac.in/",
+    "institution": "IIT Indore",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-jammu",
+    "name": "IIT Jammu — official institute website",
+    "url": "https://www.iitjammu.ac.in/",
+    "institution": "IIT Jammu",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-jodhpur",
+    "name": "IIT Jodhpur — official institute website",
+    "url": "https://iitj.ac.in/",
+    "institution": "IIT Jodhpur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-kanpur",
+    "name": "IIT Kanpur — official institute website",
+    "url": "https://www.iitk.ac.in/",
+    "institution": "IIT Kanpur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-kharagpur",
+    "name": "IIT Kharagpur — official institute website",
+    "url": "https://www.iitkgp.ac.in/",
+    "institution": "IIT Kharagpur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-madras",
+    "name": "IIT Madras — official institute website",
+    "url": "https://www.iitm.ac.in/",
+    "institution": "IIT Madras",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-mandi",
+    "name": "IIT Mandi — official institute website",
+    "url": "https://www.iitmandi.ac.in/",
+    "institution": "IIT Mandi",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-palakkad",
+    "name": "IIT Palakkad — official institute website",
+    "url": "https://iitpkd.ac.in/",
+    "institution": "IIT Palakkad",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-patna",
+    "name": "IIT Patna — official institute website",
+    "url": "https://www.iitp.ac.in/",
+    "institution": "IIT Patna",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-roorkee",
+    "name": "IIT Roorkee — official institute website",
+    "url": "https://www.iitr.ac.in/",
+    "institution": "IIT Roorkee",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-ropar",
+    "name": "IIT Ropar — official institute website",
+    "url": "https://www.iitrpr.ac.in/",
+    "institution": "IIT Ropar",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-iit-tirupati",
+    "name": "IIT Tirupati — official institute website",
+    "url": "https://iittp.ac.in/",
+    "institution": "IIT Tirupati",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-dr-b-r-ambedkar-nit-jalandhar",
+    "name": "Dr. B. R. Ambedkar NIT Jalandhar — official institute website",
+    "url": "https://www.nitj.ac.in/",
+    "institution": "Dr. B. R. Ambedkar NIT Jalandhar",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-manit-bhopal",
+    "name": "MANIT Bhopal — official institute website",
+    "url": "https://www.manit.ac.in/",
+    "institution": "MANIT Bhopal",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-mnit-jaipur",
+    "name": "MNIT Jaipur — official institute website",
+    "url": "https://mnit.ac.in/",
+    "institution": "MNIT Jaipur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-mnnit-allahabad",
+    "name": "MNNIT Allahabad — official institute website",
+    "url": "https://www.mnnit.ac.in/",
+    "institution": "MNNIT Allahabad",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-agartala",
+    "name": "NIT Agartala — official institute website",
+    "url": "https://www.nita.ac.in/",
+    "institution": "NIT Agartala",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-andhra-pradesh",
+    "name": "NIT Andhra Pradesh — official institute website",
+    "url": "https://www.nitandhra.ac.in/",
+    "institution": "NIT Andhra Pradesh",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-arunachal-pradesh",
+    "name": "NIT Arunachal Pradesh — official institute website",
+    "url": "https://www.nitap.ac.in/",
+    "institution": "NIT Arunachal Pradesh",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-calicut",
+    "name": "NIT Calicut — official institute website",
+    "url": "https://nitc.ac.in/",
+    "institution": "NIT Calicut",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-delhi",
+    "name": "NIT Delhi — official institute website",
+    "url": "https://nitdelhi.ac.in/",
+    "institution": "NIT Delhi",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-durgapur",
+    "name": "NIT Durgapur — official institute website",
+    "url": "https://nitdgp.ac.in/",
+    "institution": "NIT Durgapur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-goa",
+    "name": "NIT Goa — official institute website",
+    "url": "https://nitgoa.ac.in/",
+    "institution": "NIT Goa",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-hamirpur",
+    "name": "NIT Hamirpur — official institute website",
+    "url": "https://nith.ac.in/",
+    "institution": "NIT Hamirpur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-jamshedpur",
+    "name": "NIT Jamshedpur — official institute website",
+    "url": "https://www.nitjsr.ac.in/",
+    "institution": "NIT Jamshedpur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-karnataka-surathkal",
+    "name": "NIT Karnataka, Surathkal — official institute website",
+    "url": "https://www.nitk.ac.in/",
+    "institution": "NIT Karnataka, Surathkal",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-kurukshetra",
+    "name": "NIT Kurukshetra — official institute website",
+    "url": "https://nitkkr.ac.in/",
+    "institution": "NIT Kurukshetra",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-manipur",
+    "name": "NIT Manipur — official institute website",
+    "url": "https://www.nitmanipur.ac.in/",
+    "institution": "NIT Manipur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-meghalaya",
+    "name": "NIT Meghalaya — official institute website",
+    "url": "https://www.nitm.ac.in/",
+    "institution": "NIT Meghalaya",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-mizoram",
+    "name": "NIT Mizoram — official institute website",
+    "url": "https://www.nitmz.ac.in/",
+    "institution": "NIT Mizoram",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-nagaland",
+    "name": "NIT Nagaland — official institute website",
+    "url": "https://nitnagaland.ac.in/",
+    "institution": "NIT Nagaland",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-patna",
+    "name": "NIT Patna — official institute website",
+    "url": "https://www.nitp.ac.in/",
+    "institution": "NIT Patna",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-puducherry",
+    "name": "NIT Puducherry — official institute website",
+    "url": "https://www.nitpy.ac.in/",
+    "institution": "NIT Puducherry",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-raipur",
+    "name": "NIT Raipur — official institute website",
+    "url": "https://www.nitrr.ac.in/",
+    "institution": "NIT Raipur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-rourkela",
+    "name": "NIT Rourkela — official institute website",
+    "url": "https://nitrkl.ac.in/",
+    "institution": "NIT Rourkela",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-sikkim",
+    "name": "NIT Sikkim — official institute website",
+    "url": "https://nitsikkim.ac.in/",
+    "institution": "NIT Sikkim",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-silchar",
+    "name": "NIT Silchar — official institute website",
+    "url": "https://www.nits.ac.in/",
+    "institution": "NIT Silchar",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-srinagar",
+    "name": "NIT Srinagar — official institute website",
+    "url": "https://nitsri.ac.in/",
+    "institution": "NIT Srinagar",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-tiruchirappalli",
+    "name": "NIT Tiruchirappalli — official institute website",
+    "url": "https://www.nitt.edu/",
+    "institution": "NIT Tiruchirappalli",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-uttarakhand",
+    "name": "NIT Uttarakhand — official institute website",
+    "url": "https://nituk.ac.in/",
+    "institution": "NIT Uttarakhand",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-nit-warangal",
+    "name": "NIT Warangal — official institute website",
+    "url": "https://www.nitw.ac.in/",
+    "institution": "NIT Warangal",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-svnit-surat",
+    "name": "SVNIT Surat — official institute website",
+    "url": "https://www.svnit.ac.in/",
+    "institution": "SVNIT Surat",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  },
+  {
+    "id": "inst-vnit-nagpur",
+    "name": "VNIT Nagpur — official institute website",
+    "url": "https://vnit.ac.in/",
+    "institution": "VNIT Nagpur",
+    "type": "Official homepage monitor — admissions subpage still needs verification",
+    "enabled": true,
+    "scope": "homepage-discovery"
+  }
 ]
