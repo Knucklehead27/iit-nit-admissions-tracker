@@ -1,45 +1,40 @@
-# IIT/NIT Admissions Tracker
+# IIT & NIT Admissions Tracker
 
-A Node.js dashboard for monitoring official IIT/NIT admission pages, detecting M.Tech, PhD and MS Research notices, and displaying structured admission evidence beside manually verified opportunities.
+Application-focused tracker for M.Tech, PhD and MS Research across 54 institutes. ASP.NET Core MVC (.NET 10 LTS) backend with React 19 views. Only application openings, application deadlines, forms, brochures and eligibility evidence are published. Results, selected-candidate lists, interviews, reporting and administrative notices are excluded.
 
-## Run locally
+## Architecture
+- **Models/**: typed source, candidate and date-evidence models.
+- **Controllers/**: MVC home view and JSON endpoints.
+- **Services/**: application publication policy, HTML/PDF extraction, bounded crawling, source snapshot storage and scheduled/manual refresh.
+- **Views/Home/Index.cshtml**: MVC host view for the React application.
+- **ClientApp/**: React components for admissions, grouped sources and institute directory.
+- **data/**: shared source registry, verified records and persisted scan snapshot.
+- **Dockerfile**: multi-stage React + ASP.NET Core build; installs Poppler for text PDF reading.
 
-Node.js 18+ is required; no npm packages are needed. Install Poppler (`poppler-utils` on Ubuntu/Debian) to extract text from PDF brochures. Without it, PDF notices can be linked but not read.
+## Local development
 
-```bash
-npm test
-npm start
+Install .NET 10 SDK, Node.js 22 and Poppler (pdftotext).
+
+```sh
+npm ci --prefix ClientApp
+npm run build --prefix ClientApp
+dotnet build AdmissionsTracker.csproj
+dotnet run --project AdmissionsTracker.csproj -- --self-test
+dotnet run --project AdmissionsTracker.csproj
 ```
 
-Open http://localhost:4173. To run the monitoring worker independently, run `npm run scan`. Set `DISABLE_AUTO_SCAN=1` to disable runtime scans for local testing.
+Open the URL printed by ASP.NET Core. Set `PORT=4173` to select a port or `DISABLE_AUTO_SCAN=1` for local preview without network crawling.
 
-## How updates work
+## Deploy on Render
 
-- `data/sources.json` defines official source URLs; `data/institutes.json` lists the 23 IITs and 31 NITs. These registries are configured manually, not discovered from scratch.
-- The worker crawls a limited number of related same-institution links per source, reads HTML and text-based PDF notices, and extracts explicit dates, application-related URLs, programme/mode signals and original eligibility/GATE evidence.
-- The dashboard's **Newly discovered admission notices** section reads the dynamic results via `/api/candidates`, with search, filters and evidence. All extracted records are **Needs verification**. Dates are not a declaration that admissions are currently open; the notice may be historical, and programme, mode and eligibility evidence may describe different routes.
-- Verified opportunities in `data/admissions.json` remain manually reviewed. They include the original IIT Ropar entry. The worker never automatically promotes a candidate to verified.
-- The dashboard reloads its API data every 60 seconds. The backend scans at startup if there is no saved result and, when a PDF reader is available, refreshes stale results approximately every six hours. Manual refresh is limited to once per 15 minutes.
-- Source-state snapshots are saved to `data/source-state.json`. Previously parsed records may be marked stale when a source cannot be checked again.
+For the existing Web Service, change Settings → Build → Source → Edit, select the same GitHub repository, branch main, Runtime Docker, Dockerfile path ./Dockerfile and root directory blank. Keep the existing free instance and auto-deploy enabled. Deploy. The ASP.NET Core process listens on Render's PORT. Confirm /api/health reports backend ASP.NET Core MVC and frontend React. No separate frontend hosting or database required.
 
-## Free hosting: GitHub Actions + Render
+The existing Node files are a short-term rollback/compatibility path for the old native runtime until the Docker runtime is activated. They are not used by the Docker build or .NET scan workflow.
 
-The workflow **Refresh admission notice data** runs on main when the monitor, sources or workflow change, approximately every six hours, or when manually started in GitHub Actions. It installs Poppler, runs tests and scans sources, then commits the snapshot back to main. Enable Actions and read/write workflow permissions for this repository, and allow the workflow to write to main. This gives Render a persistent snapshot independent of its ephemeral free filesystem or sleeping web service. Keep Render auto-deploy enabled for main so new snapshots are deployed; otherwise deploy the latest commit manually. A Render server without Poppler uses the saved snapshot once one exists and delegates further PDF scans to the scheduled workflow.
+## Updates and scope
 
-Scheduled workflows may be delayed, fail, or be disabled by GitHub for inactive public repositories. Check the Actions tab and the dashboard's last-check timestamps.
-
-## Limitations
-
-The directory covers 54 institutes, but homepage links are discovery starting points, not confirmed coverage of every admission portal. The worker examines at most 4 related documents per source per run and up to 30 pages of text-based PDFs. Scanned image PDFs, JavaScript-only pages, blocked or login-protected portals, and unusually formatted tables may need dedicated parsers, OCR, source configuration or manual review. Date extraction requires explicit years and retains ambiguous dates as hints. Application-related links are not independently validated, and GATE/eligibility evidence is not a personalized eligibility judgment. Verify all deadlines and conditions against the latest official announcement.
+GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. Current view shows verified openings and detected application dates, but extracted evidence is not a verified deadline. Date-only data is classified in IST and missing dates or scanned PDFs are shown as review leads when the notice meets application scope. OCR, JavaScript-only portals, and complete portal coverage are not guaranteed. Check official application forms and brochures before applying.
 
 ## API
 
-- GET /api/health
-- GET /api/admissions
-- GET /api/candidates
-- GET /api/discoveries
-- GET /api/sources
-- GET /api/institutes
-- POST /api/refresh (rate-limited)
-
-No public endpoint modifies verified admission records.
+GET /api/health, /api/admissions, /api/candidates, /api/sources, /api/institutes, /api/discoveries; POST /api/refresh (rate limited).
