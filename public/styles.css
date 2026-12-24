@@ -33,3 +33,34 @@
 .dashboard-nav a:focus-visible,.notice-period button:focus-visible{outline:2px solid #4468ed;outline-offset:-2px}
 footer{margin-top:30px}
 @media(max-width:760px){.dashboard-heading{align-items:flex-start;gap:12px;padding:22px 0 17px}.dashboard-heading h1{font-size:21px}.dashboard-heading p{font-size:11px}.heading-deadline{padding-left:12px;max-width:128px;gap:3px}.heading-deadline span{font-size:9px}.heading-deadline strong{font-size:17px}.dashboard-nav{gap:0}.dashboard-nav a{font-size:12px;padding:12px 10px}.dashboard-panel{padding-top:18px}.notice-period button{font-size:11px;padding:9px 10px}.panel-crosslink{display:block}.panel-crosslink span{display:block;margin-top:5px}}
+
+/* Institute grouping and coverage */
+.institute-subtabs{display:flex;gap:10px;margin:0 0 16px;}
+.institute-subtabs button{border:1px solid #dce3ed;border-radius:8px;background:white;color:#344158;cursor:pointer;display:flex;gap:12px;align-items:center;padding:11px 20px;font:700 13px 'DM Sans';}
+.institute-subtabs button span{font:500 11px 'DM Mono';padding:3px 7px;border-radius:5px;background:#f0f3f8;}
+.institute-subtabs .iit-tab[aria-pressed=true]{background:#e8edff;border-color:#8fa2ee;color:#3652c5;}
+.institute-subtabs .nit-tab[aria-pressed=true]{background:#e3f5ef;border-color:#7ac6ae;color:#13765a;}
+.iit-theme{--group-accent:#435ed0;--group-soft:#edf1ff;--group-border:#c9d4f7;}
+.nit-theme{--group-accent:#13765a;--group-soft:#e5f5ef;--group-border:#b8e1d4;}
+.grouped-sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.source-group{background:white;border:1px solid var(--group-border);border-radius:9px;overflow:hidden;min-width:0;align-self:start;}
+.source-group-head{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--group-soft);padding:13px 15px;border-bottom:1px solid var(--group-border);}
+.source-group-head h3{font:800 14px Manrope;margin:0 0 5px;color:var(--group-accent);}
+.source-group-count{font:500 10px 'DM Mono';color:var(--group-accent);white-space:nowrap;}
+.source-row{padding:12px 15px;display:flex;justify-content:space-between;gap:10px;align-items:flex-start;overflow-wrap:anywhere;}
+.source-row+.source-row{border-top:1px solid #e9edf3;}
+.source-row>div:first-child{min-width:0}
+.source-link{color:var(--group-accent);font-size:12px;font-weight:700;text-decoration:none}
+.coverage-guide{background:white;border:1px solid var(--line);border-radius:8px;padding:13px 15px;margin:0 0 16px;display:grid;gap:8px;}
+.coverage-guide strong{font:700 13px Manrope;}
+.coverage-guide>div{display:flex;align-items:center;gap:10px;font-size:11px;color:#647188;flex-wrap:wrap;}
+.coverage-guide small{color:#738096;font-size:10px;}
+.coverage-label{display:inline-block;width:max-content;max-width:100%;border-radius:4px;padding:4px 7px;font:600 10px 'DM Sans';white-space:normal;}
+.coverage-label.configured{color:#176c4d;background:#dff4e9;}
+.coverage-label.discovery{color:#86610c;background:#fff1d4;}
+.coverage-label.pending{color:#536379;background:#e9edf4;}
+.directory .directory-item{border-color:var(--group-border);border-left:3px solid var(--group-accent);padding:13px 12px;}
+.directory .inst-type{background:var(--group-soft);color:var(--group-accent);}
+.directory .directory-name{font-size:12px;}
+.directory .directory-pending{margin-top:0;}
+@media(max-width:760px){.grouped-sources{grid-template-columns:1fr}.institute-subtabs button{flex:1;justify-content:center}.coverage-guide>div{gap:5px}.source-group-count{font-size:9px}}
