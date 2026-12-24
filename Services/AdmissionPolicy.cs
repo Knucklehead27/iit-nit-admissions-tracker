@@ -1,0 +1,31 @@
+using System.Net;
+using System.Text.RegularExpressions;
+using AdmissionsTracker.Models;
+
+namespace AdmissionsTracker.Services;
+public static class AdmissionPolicy
+{
+    private static Regex Rx(string value) => new(value, RegexOptions.IgnoreCase | RegexOptions.CultureInvariant, TimeSpan.FromSeconds(1));
+    public static readonly Regex Programme = Rx(@"\b(?:ph[.\s_-]*d|doctoral|m[.\s_-]*tech|m[.\s_-]*s[.\s_-]*(?:\(?research\)?|by research))\b");
+    private static readonly Regex Outside = Rx(@"\b(?:post[ -]?doctoral|postdoc|ipdf|recruitment|jrf|junior research fellow|project associate|faculty position|faculty on temporary|post of|leave application|open elective|academic calendar|class timetable|time table|end semester examinations?|dissertation|name correction|hostel|orientation|alumni awards|placement (?:brochure|brouchure)|students[’']? council|scholarship applications|faculty development|short.term course|international conference|teaching assistantship|semester registration|pre registration|ph[.\s]*d awarded|centenary carnival|quality improvement programme|refund|existing b[.\s]*tech.*semester|results?|shortlist(?:ed|ing)?|short[ -]?list(?:ed|ing)?|selection list|selected (?:candidates|candidate|students)|candidates selected|provisionally selected|provisional selection|merit list|final selection|selected for admission|written test|entrance (?:test|exam)|interviews?|counsell?ing|reporting|registration guidelines|registration instructions|new entrants|admitted students|fee structure|seat matrix|admission instructions|submission of documents|documents to be submitted|selection process|selection schedule|hall allotment)\b");
+    public static readonly Regex ApplicationContext = Rx(@"\b(?:admissions?|apply|applications?|brochure|prospectus|spot round|information bulletin|call for|advertisement|vacan(?:cy|cies))\b");
+    private static readonly Regex Invite = Rx(@"\b(?:applications? (?:are )?invited|apply for|application deadline|last date (?:for|of) application|admission brochure|admission notification|admission application|application form|apply online)\b");
+    public static string Normalize(string? text)
+    {
+        try { return Regex.Replace(Uri.UnescapeDataString(WebUtility.HtmlDecode(text ?? "")), @"[_%\-]+", " "); }
+        catch { return text ?? ""; }
+    }
+    public static bool IsExcluded(string label, string url) => Outside.IsMatch(Normalize(label) + " " + Normalize(url));
+    public static bool IsApplication(Candidate c)
+    {
+        var identity = Normalize(c.Title) + " " + Normalize(c.NoticeUrl);
+        if (Outside.IsMatch(identity)) return false;
+        if (!Programme.IsMatch(identity) && !c.Programmes.Any(p => p is "PhD" or "M.Tech" or "MS Research")) return false;
+        if (ApplicationContext.IsMatch(identity)) return true;
+        if (c.ParseStatus != "parsed") return false;
+        var evidence = string.Join(" ", c.EligibilityEvidence.Concat(c.ModeEvidence).Concat(c.DateEvidence.Where(d=>IsApplicationEvent(d.Event)).Select(d=>d.Evidence)));
+        return Invite.IsMatch(evidence);
+    }
+    public static bool IsApplicationEvent(string name) => name is "Application opens" or "Application deadline";
+    public static Candidate ApplicationOnly(Candidate c) => c with { DateEvidence = c.DateEvidence.Where(d=>IsApplicationEvent(d.Event)).ToArray() };
+}
