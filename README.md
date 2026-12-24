@@ -1,48 +1,45 @@
 # IIT/NIT Admissions Tracker
 
-A responsive admissions dashboard with a Node.js backend, official-source page monitor, filters, direct application/notice links, and a timeline for application, test, interview, result and registration dates.
+A Node.js dashboard for monitoring official IIT/NIT admission pages, detecting M.Tech, PhD and MS Research notices, and displaying structured admission evidence beside manually verified opportunities.
 
 ## Run locally
 
-Requirements: Node.js 18 or newer. No npm packages are required.
+Node.js 18+ is required; no npm packages are needed. Install Poppler (`poppler-utils` on Ubuntu/Debian) to extract text from PDF brochures. Without it, PDF notices can be linked but not read.
 
 ```bash
+npm test
 npm start
 ```
 
-Open http://localhost:4173
+Open http://localhost:4173. To run the monitoring worker independently, run `npm run scan`. Set `DISABLE_AUTO_SCAN=1` to disable runtime scans for local testing.
 
-## Live update behaviour
+## How updates work
 
-- The backend checks the configured official pages on startup and every 6 hours.
-- Use **Check official pages** to request an immediate check.
-- The dashboard refreshes API data every 60 seconds.
-- A page change is flagged for review; it is not automatically treated as a new admission or a confirmed deadline.
-- Add/edit monitored pages in `data/sources.json`.
-- Add verified opportunities to `data/admissions.json`, or POST a JSON opportunity to `/api/admissions`.
-- Source check state is stored in `data/source-state.json`.
+- `data/sources.json` defines official source URLs; `data/institutes.json` lists the 23 IITs and 31 NITs. These registries are configured manually, not discovered from scratch.
+- The worker crawls a limited number of related same-institution links per source, reads HTML and text-based PDF notices, and extracts explicit dates, application-related URLs, programme/mode signals and original eligibility/GATE evidence.
+- The dashboard's **Newly discovered admission notices** section reads the dynamic results via `/api/candidates`, with search, filters and evidence. All extracted records are **Needs verification**. Dates are not a declaration that admissions are currently open; the notice may be historical, and programme, mode and eligibility evidence may describe different routes.
+- Verified opportunities in `data/admissions.json` remain manually reviewed. They include the original IIT Ropar entry. The worker never automatically promotes a candidate to verified.
+- The dashboard reloads its API data every 60 seconds. The backend scans at startup if there is no saved result and, when a PDF reader is available, refreshes stale results approximately every six hours. Manual refresh is limited to once per 15 minutes.
+- Source-state snapshots are saved to `data/source-state.json`. Previously parsed records may be marked stale when a source cannot be checked again.
 
-## Important limitations before public deployment
+## Free hosting: GitHub Actions + Render
 
-1. The institute directory contains 23 IITs and 31 NITs. The source registry includes an official institute homepage monitor for each institute plus the initial IIT Ropar admissions pages and government directory sources. Homepage monitoring confirms site reachability/change only; it does not mean the admissions subpage is fully configured. Replace or supplement each homepage with its verified central admissions page and relevant CSE/IT department pages in `data/sources.json`.
-2. Institute pages vary widely and some use PDFs, JavaScript, CAPTCHA or portals that block automated access. Such sources need manual review or a dedicated parser.
-3. Dates are intentionally not inferred from unreviewed page text. Verify every date and application link against the official advertisement before publishing it.
-4. For production use, add authentication to the admin endpoint, persistent database storage, backups, email/Telegram notifications, HTTPS, rate limits and a proper deployment host. Do not expose the write endpoint publicly as-is.
+The workflow **Refresh admission notice data** runs on main when the monitor, sources or workflow change, approximately every six hours, or when manually started in GitHub Actions. It installs Poppler, runs tests and scans sources, then commits the snapshot back to main. Enable Actions and read/write workflow permissions for this repository, and allow the workflow to write to main. This gives Render a persistent snapshot independent of its ephemeral free filesystem or sleeping web service. Keep Render auto-deploy enabled for main so new snapshots are deployed; otherwise deploy the latest commit manually. A Render server without Poppler uses the saved snapshot once one exists and delegates further PDF scans to the scheduled workflow.
+
+Scheduled workflows may be delayed, fail, or be disabled by GitHub for inactive public repositories. Check the Actions tab and the dashboard's last-check timestamps.
+
+## Limitations
+
+The directory covers 54 institutes, but homepage links are discovery starting points, not confirmed coverage of every admission portal. The worker examines at most 4 related documents per source per run and up to 30 pages of text-based PDFs. Scanned image PDFs, JavaScript-only pages, blocked or login-protected portals, and unusually formatted tables may need dedicated parsers, OCR, source configuration or manual review. Date extraction requires explicit years and retains ambiguous dates as hints. Application-related links are not independently validated, and GATE/eligibility evidence is not a personalized eligibility judgment. Verify all deadlines and conditions against the latest official announcement.
 
 ## API
 
-- `GET /api/health`
-- `GET /api/admissions`
-- `GET /api/sources`
-- `POST /api/refresh`
-- `POST /api/admissions` (admin-only in a production deployment)
+- GET /api/health
+- GET /api/admissions
+- GET /api/candidates
+- GET /api/discoveries
+- GET /api/sources
+- GET /api/institutes
+- POST /api/refresh (rate-limited)
 
-## Seed listing
-
-The seed listing is the IIT Ropar CSE part-time PhD advertisement for AY 2026–27, with a published deadline of 26 December 2026 at 6:00 PM IST. Its official advertisement and application links are included in the dashboard. Check the official notice for eligibility and any subsequent updates.
-
-
-## Admission notice discovery (candidate-only)
-The source monitor now extracts links from static HTML pages whose labels or URLs contain admission, M.Tech, PhD, research, application, brochure, advertisement, notice, or academic-year terms. It also surfaces date-like text as review hints. These are **candidates only**: the system does not infer eligibility, GATE exemption, programme mode, application deadlines, or create verified opportunity records from scraped text. PDF links are detected and linked, but PDF contents are not parsed by this lightweight Node-only engine. JavaScript-rendered pages, CAPTCHA-protected pages, and blocked sites may not expose links to the fetcher.
-
-The API endpoint `/api/discoveries` returns detected candidate links. Source state is stored in `data/source-state.json`; on Render's free instance this filesystem is ephemeral, so discovered state can reset on restart/redeploy. A durable database or external scheduled worker is needed for reliable long-term history. The monitor runs every six hours while the service is awake; Render free services may sleep, so this is not a guaranteed schedule.
+No public endpoint modifies verified admission records.
