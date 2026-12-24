@@ -40,3 +40,9 @@ Open http://localhost:4173
 ## Seed listing
 
 The seed listing is the IIT Ropar CSE part-time PhD advertisement for AY 2026–27, with a published deadline of 26 December 2026 at 6:00 PM IST. Its official advertisement and application links are included in the dashboard. Check the official notice for eligibility and any subsequent updates.
+
+
+## Admission notice discovery (candidate-only)
+The source monitor now extracts links from static HTML pages whose labels or URLs contain admission, M.Tech, PhD, research, application, brochure, advertisement, notice, or academic-year terms. It also surfaces date-like text as review hints. These are **candidates only**: the system does not infer eligibility, GATE exemption, programme mode, application deadlines, or create verified opportunity records from scraped text. PDF links are detected and linked, but PDF contents are not parsed by this lightweight Node-only engine. JavaScript-rendered pages, CAPTCHA-protected pages, and blocked sites may not expose links to the fetcher.
+
+The API endpoint `/api/discoveries` returns detected candidate links. Source state is stored in `data/source-state.json`; on Render's free instance this filesystem is ephemeral, so discovered state can reset on restart/redeploy. A durable database or external scheduled worker is needed for reliable long-term history. The monitor runs every six hours while the service is awake; Render free services may sleep, so this is not a guaranteed schedule.
