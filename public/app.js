@@ -6,8 +6,26 @@ const fmt = (value, opts={day:'2-digit',month:'short',year:'numeric'}) => value 
 const statusFor = item => { if(item.status==='Closed') return 'Closed'; if(item.applicationStart && new Date(item.applicationStart)>new Date())return 'Upcoming'; if(!item.applicationDeadline) return item.status||'Upcoming'; return new Date(item.applicationDeadline) >= new Date() ? 'Open' : 'Closed'; };
 function daysLeft(date){ if(!date)return null; return Math.ceil((new Date(date)-new Date())/86400000); }
 function updateHero(){ const upcoming=admissions.filter(x=>statusFor(x)==='Open'&&x.applicationDeadline).sort((a,b)=>new Date(a.applicationDeadline)-new Date(b.applicationDeadline))[0]; if(!upcoming){$('countdown').textContent='—';$('countdownLabel').textContent='No verified open deadline';return;} const d=daysLeft(upcoming.applicationDeadline); $('countdown').textContent=d<0?'Closed':`${d} day${d===1?'':'s'}`; $('countdownLabel').textContent=`${upcoming.institution} · ${fmt(upcoming.applicationDeadline,{day:'numeric',month:'short'})}`; }
-function verifiedCard(x){const s=statusFor(x), dates=[['Application opens',x.applicationStart],['Application deadline',x.applicationDeadline],['Written test',x.writtenTest],['Interview',x.interview],['Result',x.result],['Registration',x.registration]].filter(a=>a[1]);return `<article class="op-card"><div><div class="op-top"><span class="inst-type">${x.instituteType}</span><span class="status ${s.toLowerCase()}">${s}</span><span class="period-tag current">Verified</span><span class="op-sub">${x.academicYear||''} · ${x.term||''}</span></div><h3>${x.institution} — ${x.programme} ${x.mode?`(${x.mode})`:''}</h3><div class="op-sub">${x.department||'Department not specified'} · ${x.specialisation||''}</div><div class="chips"><span class="chip">${x.mode||'Mode not stated'}</span><span class="chip">${x.gate||'GATE status not stated'}</span></div><div class="timeline">${[['Application opens',x.applicationStart],['Application deadline',x.applicationDeadline],['Written test',x.writtenTest],['Interview',x.interview],['Result',x.result],['Registration',x.registration]].map(a=>`<div class="milestone"><b>${a[0]}</b>${a[1]?fmt(a[1],{day:'numeric',month:'short',year:'numeric'}):'<span>Not announced</span>'}</div>`).join('')}</div><div class="op-sub" style="margin-top:12px;line-height:1.55">${x.notes||''}</div></div><aside class="op-side"><div class="deadline-label">APPLICATION DEADLINE</div><div class="deadline">${x.applicationDeadline?fmt(x.applicationDeadline,{day:'numeric',month:'short',year:'numeric'}):'Not announced'}</div><div class="deadline-time">${x.applicationDeadline?new Date(x.applicationDeadline).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Check official notice'}</div><div class="op-actions"><a class="linkbtn primary" href="${x.applyUrl||x.sourceUrl}" target="_blank" rel="noopener">Apply ↗</a><a class="linkbtn" href="${x.noticeUrl||x.sourceUrl}" target="_blank" rel="noopener">Notice ↗</a><a class="linkbtn" href="${x.sourceUrl}" target="_blank" rel="noopener">Source ↗</a></div><div class="source-type" style="margin-top:10px">Verified: ${fmt(x.lastVerified,{day:'numeric',month:'short',year:'numeric'})}</div></aside></article>`;}
 
+const admissionMilestones=['Application opens','Application deadline','Written test','Interview','Shortlist','Result','Registration'];
+function admissionLink(label,url,primary=false){
+ if(!url||safeHref(url)==='#')return '';
+ return '<a class="linkbtn'+(primary?' primary':'')+'" href="'+safeHref(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(label)+' ↗</a>';
+}
+function admissionCard(v){
+ const timeline=admissionMilestones.filter(label=>label!=='Shortlist'||v.milestones[label]?.length).map(label=>{
+  const values=v.milestones[label]||[];
+  return '<div class="milestone"><b>'+escapeHtml(label)+'</b>'+(values.length?values.slice(0,3).map(x=>'<div class="milestone-value">'+escapeHtml(x)+'</div>').join('')+(values.length>3?'<span>+'+(values.length-3)+' other dates</span>':''):'<span>'+escapeHtml(v.missingDate)+'</span>')+'</div>';
+ }).join('');
+ const actions=v.links.map((l,i)=>admissionLink(l.label,l.url,i===0)).join('');
+ return `<article class="op-card admission-card"><div class="admission-main"><div class="op-top"><span class="inst-type">${escapeHtml(v.type)}</span><span class="status ${escapeHtml(v.statusClass)}">${escapeHtml(v.status)}</span><span class="period-tag ${v.verified?'current':'review'}">${v.verified?'Verified':'Needs verification'}</span>${v.periodText?'<span class="op-sub">'+escapeHtml(v.periodText)+'</span>':''}</div><h3>${escapeHtml(v.heading)}</h3>${v.subtitle?'<div class="op-sub notice-title">'+escapeHtml(v.subtitle)+'</div>':''}<div class="chips">${v.chips.filter(Boolean).map(x=>'<span class="chip">'+escapeHtml(x)+'</span>').join('')}</div><div class="timeline">${timeline}</div>${v.notes?'<div class="op-sub admission-notes">'+escapeHtml(v.notes)+'</div>':''}${v.evidence||''}</div><aside class="op-side"><div class="deadline-label">APPLICATION DEADLINE</div><div class="deadline">${v.deadlines.length?v.deadlines.slice(0,3).map(x=>'<div>'+escapeHtml(x)+'</div>').join(''):escapeHtml(v.missingDate)}${v.deadlines.length>3?'<small>+'+(v.deadlines.length-3)+' other dates</small>':''}</div><div class="deadline-time">${escapeHtml(v.deadlineNote)}</div><div class="op-actions">${actions}</div><div class="source-type admission-checked">${escapeHtml(v.checked)}</div></aside></article>`;
+}
+function verifiedCard(x){
+ const s=statusFor(x), fields={'Application opens':x.applicationStart,'Application deadline':x.applicationDeadline,'Written test':x.writtenTest,'Interview':x.interview,'Shortlist':x.shortlist,'Result':x.result,'Registration':x.registration};
+ const milestones=Object.fromEntries(Object.entries(fields).map(([k,v])=>[k,v?[fmt(v)]:[]]));
+ const links=[{label:'Apply',url:x.applyUrl},{label:'Notice',url:x.noticeUrl||x.sourceUrl},{label:'Source',url:x.sourceUrl}].filter(l=>l.url);
+ return admissionCard({type:x.instituteType,status:s,statusClass:s.toLowerCase(),verified:true,periodText:[x.academicYear,x.term].filter(Boolean).join(' · '),heading:x.institution+' — '+x.programme+(x.mode?' ('+x.mode+')':''),subtitle:[x.department,x.specialisation].filter(Boolean).join(' · '),chips:[x.mode||'Mode not stated',x.gate||'GATE status not stated'],milestones,missingDate:'Not announced',deadlines:milestones['Application deadline'],deadlineNote:x.applicationDeadline?new Date(x.applicationDeadline).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Check official notice',links,notes:x.notes,checked:'Verified: '+fmt(x.lastVerified)});
+}
 let sourcesType='IIT', institutesType='IIT';
 const alphabet=(x,y)=>x.name.localeCompare(y.name,'en-IN',{sensitivity:'base',ignorePunctuation:true});
 function coverageFor(name){
@@ -66,12 +84,30 @@ function candidateTiming(c,today=istDay()){
  return {period:'current',label:futureDeadlines.length?'Deadline detected':'Opening date detected',sortDate};
 }
 
-function candidateCard(c,t){const dates=(c.dateEvidence||[]);const grouped=[...new Map(dates.map(x=>[x.event+'|'+x.date,x])).values()];
-  const gateHint=c.gateEvidence?.length?'GATE mentioned · read evidence':'GATE requirement not established';
-  const list=(arr)=>arr?.length?arr.map(escapeHtml).join(' / '):'Not established';
-  const apply=(c.applyLinks||[]).map(l=>'<a class="linkbtn" href="'+safeHref(l.url)+'" target="_blank" rel="noopener noreferrer">Application-related link ↗</a>').join('');
-  const evidence=detail('Date evidence',dates.map(d=>d.event+': '+d.evidence+(d.ambiguous?' (multiple dates; verify)':'')))+detail('Eligibility evidence',c.eligibilityEvidence)+detail('GATE evidence',c.gateEvidence)+detail('Department evidence',c.departmentEvidence)+detail('Study-mode evidence',c.modeEvidence);
-  return `<article class="op-card candidate-card"><div class="candidate-header"><div><div class="op-top"><span class="inst-type">${escapeHtml(c.kind)}</span><span class="op-sub">${escapeHtml(c.institution)}</span><span class="period-tag ${t.period}">${escapeHtml(t.label)}</span></div><h3>${escapeHtml(c.title)}</h3><div class="candidate-text">${list(c.programmes)} · ${list(c.modes)}</div></div><span class="candidate-badge">${c.stale?'Stale · needs review':c.parseStatus==='parsed'?'Text extracted · needs verification':'Link only · needs review'}</span></div><div class="chips"><span class="chip">${gateHint}</span>${c.departmentEvidence?.length?'<span class="chip">CSE / IT-related wording detected</span>':''}</div><div class="candidate-dates">${grouped.length?grouped.slice(0,12).map(d=>`<div class="candidate-date"><small>${escapeHtml(d.event)}${d.ambiguous?' · check range':''}</small>${escapeHtml(d.asPublished||d.date)}</div>`).join(''):'<div class="candidate-text">No explicit dates extracted from this notice.</div>'}</div>${c.parseError?'<div class="candidate-error">'+escapeHtml(c.parseError)+'</div>':''}${evidence?'<div class="candidate-evidence">'+evidence+'</div>':''}<div class="op-actions"><a class="linkbtn primary" href="${safeHref(c.noticeUrl)}" target="_blank" rel="noopener noreferrer">Open notice ↗</a>${apply}<a class="linkbtn" href="${safeHref(c.sourceUrl)}" target="_blank" rel="noopener noreferrer">Official source ↗</a></div><div class="source-type" style="margin-top:10px">Extracted / detected: ${fmt(c.checkedAt,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})} IST</div></article>`;
+
+function candidateCard(c,t,type){
+ const dates=c.dateEvidence||[],milestones={};
+ for(const event of admissionMilestones){
+  const grouped=new Map();
+  for(const d of dates.filter(d=>d.event===event)){
+   const prior=grouped.get(d.date);
+   grouped.set(d.date,{...d,ambiguous:!!d.ambiguous||!!prior?.ambiguous});
+  }
+  milestones[event]=[...grouped.values()].sort((a,b)=>String(a.date).localeCompare(String(b.date))).map(d=>({
+   text:d.asPublished||d.date,ambiguous:d.ambiguous
+  }));
+ }
+ const deadlines=milestones['Application deadline'];
+ const deadlineNote=!deadlines.length?'Deadline not extracted. Check official notice.':deadlines.length>1||deadlines.some(d=>d.ambiguous)?'Multiple or ambiguous dates · verify notice':'Date extracted · time not confirmed';
+ const timeline=Object.fromEntries(Object.entries(milestones).map(([key,values])=>[key,values.map(d=>d.text+(d.ambiguous?' · check':'') )]));
+ const programmes=(c.programmes||[]).join(' / ');
+ const modes=(c.modes||[]).join(' / ');
+ const chips=[modes||'Mode not established',c.gateEvidence?.length?'GATE mentioned · read evidence':'GATE requirement not established',c.departmentEvidence?.length?'CSE / IT-related wording detected':''];
+ const links=[...(c.applyLinks||[]).map(l=>({label:'Application link',url:l.url})),{label:'Notice',url:c.noticeUrl},{label:'Source',url:c.sourceUrl}].filter(l=>l.url);
+ const uniqueLinks=[...new Map(links.map(l=>[l.url,l])).values()];
+ const rawEvidence=detail('Date evidence',dates.map(d=>d.event+': '+(d.evidence||d.asPublished||d.date)+(d.ambiguous?' (multiple dates; verify)':'')))+detail('Eligibility evidence',c.eligibilityEvidence)+detail('GATE evidence',c.gateEvidence)+detail('Department evidence',c.departmentEvidence)+detail('Study-mode evidence',c.modeEvidence);
+ const evidence=rawEvidence?'<details class="admission-evidence"><summary>View extracted notice evidence</summary><div class="candidate-evidence">'+rawEvidence+'</div></details>':'';
+ return admissionCard({type,status:t.label,statusClass:t.period==='past'?'closed':'upcoming',verified:false,periodText:[c.kind,c.stale?'Stale':c.parseStatus==='parsed'?'Text extracted':'Link only'].filter(Boolean).join(' · '),heading:c.institution+(programmes?' — '+programmes:' — Admission notice')+(modes?' ('+modes+')':''),subtitle:c.title,chips,milestones:timeline,missingDate:'Not extracted',deadlines:deadlines.map(d=>d.text),deadlineNote,links:uniqueLinks,notes:c.parseError||'',evidence,checked:'Last detected: '+fmt(c.checkedAt,{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})+' IST'});
 }
 function canonicalLink(value){try{const u=new URL(value);u.hash='';u.pathname=u.pathname.replace(/\/$/,'');return u.href;}catch{return '';}}
 function unifiedRecords(){
@@ -96,7 +132,7 @@ function renderAdmissions(){
  const list=records.filter(r=>(candidatePeriod==='all'||r.period===candidatePeriod)&&(!q||r.search.toLowerCase().includes(q))&&(type==='all'||r.type===type)&&(program==='all'||r.programmes.includes(program))&&(mode==='all'||r.modes.includes(mode))&&(verification==='all'||(verification==='verified')===r.verified)&&(gate==='all'||(gate==='mentioned')===r.gate));
  list.sort((a,b)=>rank[a.period]-rank[b.period]||(a.period==='current'?String(a.sortDate).localeCompare(String(b.sortDate)):a.period==='past'?String(b.sortDate).localeCompare(String(a.sortDate)):0)||Number(b.verified)-Number(a.verified)||String(a.item.institution).localeCompare(String(b.item.institution)));
  $('resultCount').textContent=list.length+' admissions · '+list.filter(r=>r.verified).length+' verified · '+list.filter(r=>!r.verified).length+' auto-detected';
- $('opportunityList').innerHTML=list.slice(0,candidateLimit).map(r=>r.verified?verifiedCard(r.item):candidateCard(r.item,r.timing)).join('')||'<div class="empty">No admissions match this view. Change your filters or check Needs date review.</div>';
+ $('opportunityList').innerHTML=list.slice(0,candidateLimit).map(r=>r.verified?verifiedCard(r.item):candidateCard(r.item,r.timing,r.type)).join('')||'<div class="empty">No admissions match this view. Change your filters or check Needs date review.</div>';
  $('candidateMore').hidden=list.length<=candidateLimit;
  updateHero();
 }
