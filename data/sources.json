@@ -532,5 +532,137 @@
     "type": "Official homepage monitor — admissions subpage still needs verification",
     "enabled": true,
     "scope": "homepage-discovery"
+  },
+  {
+    "id": "iitb-cse-mtech",
+    "name": "IIT Bombay — CSE M.Tech admissions",
+    "url": "https://www.cse.iitb.ac.in/admissions/pg/mtech",
+    "institution": "IIT Bombay",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitb-cse-pg",
+    "name": "IIT Bombay — CSE postgraduate admissions",
+    "url": "https://www.cse.iitb.ac.in/admissions/pg",
+    "institution": "IIT Bombay",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitb-cse-phd",
+    "name": "IIT Bombay — CSE PhD admissions",
+    "url": "https://www.cse.iitb.ac.in/admissions/pg/phd",
+    "institution": "IIT Bombay",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitg-cse-admissions",
+    "name": "IIT Guwahati — CSE admissions",
+    "url": "https://www.iitg.ac.in/cse/Admissions/Admissions-Dec-2026/",
+    "institution": "IIT Guwahati",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iith-cse-phd",
+    "name": "IIT Hyderabad — CSE PhD admissions",
+    "url": "https://www.cse.iith.ac.in/admissions/phd.html",
+    "institution": "IIT Hyderabad",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitgn-admissions",
+    "name": "IIT Gandhinagar — admissions portal",
+    "url": "https://iitgn.ac.in/admissions/apply",
+    "institution": "IIT Gandhinagar",
+    "type": "Institute admissions portal",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitbhilai-phd",
+    "name": "IIT Bhilai — PhD admissions",
+    "url": "https://iitbhilai.ac.in/?pid=adm_phd_new",
+    "institution": "IIT Bhilai",
+    "type": "Institute admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitm-cse-admissions",
+    "name": "IIT Madras — CSE MS/PhD admissions",
+    "url": "https://cse.iitm.ac.in/admissions.php",
+    "institution": "IIT Madras",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "iitk-cse-admissions",
+    "name": "IIT Kanpur — CSE postgraduate admissions",
+    "url": "https://www.cse.iitk.ac.in/users/admissions/index.html",
+    "institution": "IIT Kanpur",
+    "type": "Department admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "nitw-phd-admissions",
+    "name": "NIT Warangal — PhD admissions portal",
+    "url": "https://admissions.nitw.ac.in/",
+    "institution": "NIT Warangal",
+    "type": "Institute admissions portal",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "nitr-phd-admissions",
+    "name": "NIT Rourkela — PhD research programme",
+    "url": "https://www.nitrkl.ac.in/Academic/ResearchProgramme/",
+    "institution": "NIT Rourkela",
+    "type": "Institute admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
+  },
+  {
+    "id": "nitr-mtech-admissions",
+    "name": "NIT Rourkela — M.Tech programme and admission route",
+    "url": "https://www.nitrkl.ac.in/Academic/PGProgramme/",
+    "institution": "NIT Rourkela",
+    "type": "Institute admissions page",
+    "enabled": true,
+    "scope": "programme-admissions",
+    "verifiedUrl": true,
+    "verifiedOn": "2026-12-24"
   }
 ]
