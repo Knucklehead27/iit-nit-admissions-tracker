@@ -1,3 +1,5 @@
+using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
 using System.Diagnostics;
 using System.Net;
 using System.Text;
@@ -6,7 +8,7 @@ using AdmissionsTracker.Models;
 
 namespace AdmissionsTracker.Services;
 
-public sealed class AdmissionScanner(DataStore store,NoticeExtractor extractor,ILogger<AdmissionScanner> logger)
+public sealed class AdmissionScanner(IAdmissionRepository store,NoticeExtractor extractor,ILogger<AdmissionScanner> logger) : IAdmissionScanner
 {
     private static readonly HttpClient Http=new(new HttpClientHandler{AllowAutoRedirect=false,AutomaticDecompression=DecompressionMethods.All}){Timeout=TimeSpan.FromSeconds(18)};
     private readonly object _gate=new();
@@ -98,30 +100,41 @@ public sealed class AdmissionScanner(DataStore store,NoticeExtractor extractor,I
         {
             var prev=old.Candidates.FirstOrDefault(c=>c.NoticeUrl==link.Url&&AdmissionPolicy.IsApplication(c));
             var candidate=prev is not null&&prev.ParseStatus=="parsed"?prev with{Stale=true,LastAttempt=checkedAt,ParseError=error}:extractor.Extract(source,link.Title,link.Url,"",link.IsPdf?"PDF":"HTML",[],"link-only") with{ParseError=error};
-            if(AdmissionPolicy.IsApplication(candidate))candidates[link.Url]=candidate;
+            if(AdmissionPolicy.IsApplication(candidate))candidates.TryAdd(link.Url,candidate);
         }
         async Task Process(Document doc,string title,int depth)
         {
             seen.Add(doc.Url);
             if(doc.Kind=="PDF"){
-                try{var text=await Pdf(doc.Bytes,ct);var c=extractor.Extract(source,title,doc.Url,text,"PDF",[]);if(AdmissionPolicy.IsApplication(c))candidates[doc.Url]=c;}
+                try{var text=await Pdf(doc.Bytes,ct);var c=extractor.Extract(source,title,doc.Url,text,"PDF",[]);if(!AdmissionPolicy.IsExcluded(string.Join(" ",text.Split('\n').Select(NoticeExtractor.Clean).Where(l=>l.Length>0).Take(2)),"")&&AdmissionPolicy.IsApplication(c))candidates[doc.Url]=c;}
                 catch(Exception e)when(!ct.IsCancellationRequested){pdfFailures++;AddLink(new(title,doc.Url,true),e.Message);}
                 return;
             }
+            if(doc.Kind!="HTML")throw new IOException("Expected HTML or PDF");
             var links=NoticeExtractor.Links(doc.Html,doc.Url);
             var pageTitle=Regex.Match(doc.Html,@"<title[^>]*>(.*?)</title>",RegexOptions.IgnoreCase|RegexOptions.Singleline).Groups[1].Value;
             var label=depth==0&&!string.IsNullOrWhiteSpace(pageTitle)?NoticeExtractor.Clean(NoticeExtractor.Text(pageTitle)):title;
+            if(depth>0 && AdmissionPolicy.IsExcluded(NoticeExtractor.Text(pageTitle),doc.Url))return;
             var c2=extractor.Extract(source,label,doc.Url,doc.Text,"HTML",links);
             if(!registry&&(depth>0||source.Scope!="homepage-discovery")&&AdmissionPolicy.IsApplication(c2))candidates[doc.Url]=c2;
             var found=links.Where(l=>l.Score>=5).Take(35).ToArray();if(depth==0)discovered=found;
             if(registry||depth>=2)return;
-            foreach(var link in found.Where(l=>l.Score>=8&&NoticeExtractor.SameInstitution(l.Url,source.Url)&&!seen.Contains(l.Url)).Take(depth==0?3:2))
+            foreach(var link in found.Where(l=>l.Score>=8&&NoticeExtractor.SameInstitution(l.Url,source.Url)&&!seen.Contains(l.Url)).Take(depth==0?5:2))
             {
-                if(children>=4)break;seen.Add(link.Url);children++;
+                if(children>=7)break;seen.Add(link.Url);children++;
                 try{await Process(await Fetch(link.Url,source.Url,ct),link.Title,depth+1);}
                 catch(Exception e)when(!ct.IsCancellationRequested){AddLink(link,e.Message);}
             }
             foreach(var link in found.Where(l=>l.IsPdf&&l.Score>=10&&!seen.Contains(l.Url)&&NoticeExtractor.SameInstitution(l.Url,source.Url)).Take(8))AddLink(link,"Not yet text-extracted");
+            if(candidates.ContainsKey(doc.Url))
+            {
+                var linked=links.Where(l=>l.IsPdf&&candidates.ContainsKey(l.Url)).Select(l=>candidates[l.Url]);
+                if(AdmissionPolicy.CombineAdvertisement(c2,linked) is Candidate combined)
+                {
+                    candidates.Remove(doc.Url);
+                    candidates[combined.NoticeUrl]=combined;
+                }
+            }
         }
         try{
             var root=await Fetch(source.Url,source.Url,ct);
@@ -138,7 +151,7 @@ public sealed class AdmissionScanner(DataStore store,NoticeExtractor extractor,I
         }catch(Exception e)when(!ct.IsCancellationRequested){return old with{Status="unreachable",LastChecked=checkedAt,Error=e.Message,Changed=false,Candidates=old.Candidates.Where(AdmissionPolicy.IsApplication).Select(c=>c with{Stale=true,LastAttempt=checkedAt}).ToArray()};}
     }
 }
-public sealed class ScanWorker(DataStore store, AdmissionScanner scanner) : BackgroundService
+public sealed class ScanWorker(IAdmissionRepository store, IAdmissionScanner scanner) : BackgroundService
 {
     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
     {
@@ -146,7 +159,7 @@ public sealed class ScanWorker(DataStore store, AdmissionScanner scanner) : Back
         await Task.Delay(TimeSpan.FromSeconds(3),stoppingToken);
         while(!stoppingToken.IsCancellationRequested)
         {
-            if(store.Sources.Any(s=>s.Enabled&&store.State(s.Id).LastChecked is null)||store.LastChecked is null||(scanner.PdfAvailable&&DateTimeOffset.UtcNow-store.LastChecked>TimeSpan.FromHours(6)))await scanner.ScanAsync(stoppingToken);
+            if(store.Sources.Any(s=>s.Enabled && (store.State(s.Id).LastChecked is not DateTimeOffset checkedAt || DateTimeOffset.UtcNow-checkedAt>=TimeSpan.FromHours(6))))await scanner.ScanAsync(stoppingToken);
             await Task.Delay(TimeSpan.FromHours(6),stoppingToken);
         }
     }

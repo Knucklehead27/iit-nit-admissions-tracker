@@ -2,14 +2,16 @@
 
 Application-focused tracker for M.Tech, PhD and MS Research across 54 institutes. ASP.NET Core MVC (.NET 10 LTS) backend with React 19 views. Only admission applications and associated deadlines, forms and brochures are published. Results, selected-candidate lists, interviews, reporting and administrative notices are excluded.
 
-## Architecture
-- **Models/**: typed source, candidate and date-evidence models.
-- **Controllers/**: MVC home view and JSON endpoints.
-- **Services/**: application publication policy, HTML/PDF extraction, official JSON feed adapter, bounded crawling, source snapshot storage and scheduled/manual refresh.
-- **Views/Home/Index.cshtml**: MVC host view for the React application.
-- **ClientApp/**: React components for admissions, grouped sources and institute directory.
-- **data/**: official source registry, institute directory and automatically generated scan snapshot.
-- **Dockerfile**: multi-stage React + ASP.NET Core build; installs Poppler for text PDF reading.
+## N-tier architecture
+
+The four .NET projects run in one Render container. The web host wires dependencies in Program.cs.
+
+- **Presentation** — AdmissionsTracker.csproj hosts MVC controllers, Razor and React. Controllers use the application service and scanner contract.
+- **Application** — Application/Application.csproj defines repository and scanner interfaces, queries, deduplication and public API projections.
+- **Domain** — Domain/Domain.csproj owns models, publication rules and deadline resolution. It has no framework or storage dependencies.
+- **Infrastructure** — Infrastructure/Infrastructure.csproj implements the repository, background scanner, HTTP, PDF and official JSON adapters.
+
+Application references Domain. Infrastructure references Application. The MVC host references Application and Infrastructure for dependency injection. Tests/SelfTest.cs runs through the host's --self-test option.
 
 ## Local development
 
@@ -31,9 +33,9 @@ For the existing Web Service, change Settings → Build → Source → Edit, sel
 
 The application runs entirely on ASP.NET Core MVC and React; Node.js is used only as the React build tool. The previous Node backend and plain JavaScript frontend have been removed.
 
-## Next architecture step
+## Deadline policy
 
-The next planned refactor is an n-tier structure: separate Presentation (MVC + React), Application (use cases and contracts), Domain (admission rules and models), and Infrastructure (source crawlers, storage and external integrations) projects. The current MVC structure is retained until that refactor is requested.
+Structured feeds supply their own date. For HTML and PDF notices the scanner reads labelled deadlines, explicit application windows and extensions. It filters hidden HTML, unrelated administrative dates and result links. Repeated identical dates count once. Ambiguous or conflicting dates go to review. Numeric dates follow day/month/year unless written in ISO format. A detected deadline is an estimate from the notice. Check the original notice for the exact cutoff time.
 
 ## Updates and scope
 
