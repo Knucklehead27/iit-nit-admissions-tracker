@@ -1,0 +1,42 @@
+name: Refresh admission notice data
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - monitor.js
+      - data/sources.json
+      - .github/workflows/admission-scan.yml
+permissions:
+  contents: write
+concurrency:
+  group: admission-notice-scan
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install text-based PDF reader
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Run extraction tests
+        run: npm test
+      - name: Check official sources
+        run: node monitor.js
+      - name: Persist latest scan
+        run: |
+          git add data/source-state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "admissions-monitor[bot]"
+          git config user.email "admissions-monitor[bot]@users.noreply.github.com"
+          git commit -m "Update admission notice scan results"
+          git pull --rebase origin main
+          git push origin HEAD:main
