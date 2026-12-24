@@ -22,9 +22,10 @@ public sealed class DataStore
     {
         lock(_lock) return Sources.Where(s=>s.Enabled).SelectMany(s=>_state.GetValueOrDefault(s.Id)?.Candidates ?? [])
             .Where(AdmissionPolicy.IsApplication).Select(AdmissionPolicy.ApplicationOnly)
-            .OrderBy(c=>c.Stale).ThenByDescending(c=>c.ParseStatus=="parsed").ThenByDescending(c=>c.CheckedAt)
+            .OrderBy(c=>c.Stale).ThenByDescending(c=>c.DeadlineFromOfficialFeed).ThenByDescending(c=>c.ParseStatus=="parsed").ThenByDescending(c=>c.CheckedAt)
             .DistinctBy(c=>c.Id).ToArray();
     }
+    public object[] Applications() => Candidates().Select(AdmissionPolicy.Listing).ToArray();
     public void Update(string id,SourceState value)
     {
         lock(_lock)
