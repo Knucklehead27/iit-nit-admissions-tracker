@@ -7,7 +7,7 @@ const statusFor = item => { if(item.status==='Closed') return 'Closed'; if(item.
 function daysLeft(date){ if(!date)return null; return Math.ceil((new Date(date)-new Date())/86400000); }
 function updateHero(){ const upcoming=admissions.filter(x=>statusFor(x)==='Open'&&x.applicationDeadline).sort((a,b)=>new Date(a.applicationDeadline)-new Date(b.applicationDeadline))[0]; if(!upcoming){$('countdown').textContent='—';$('countdownLabel').textContent='No verified open deadline';return;} const d=daysLeft(upcoming.applicationDeadline); $('countdown').textContent=d<0?'Closed':`${d} day${d===1?'':'s'}`; $('countdownLabel').textContent=`${upcoming.institution} · ${fmt(upcoming.applicationDeadline,{day:'numeric',month:'short'})}`; }
 
-const admissionMilestones=['Application opens','Application deadline','Written test','Interview','Shortlist','Result','Registration'];
+const admissionMilestones=['Application opens','Application deadline'];
 function admissionLink(label,url,primary=false){
  if(!url||safeHref(url)==='#')return '';
  return '<a class="linkbtn'+(primary?' primary':'')+'" href="'+safeHref(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(label)+' ↗</a>';
@@ -86,7 +86,7 @@ function candidateTiming(c,today=istDay()){
 
 
 function candidateCard(c,t,type){
- const dates=c.dateEvidence||[],milestones={};
+ const dates=(c.dateEvidence||[]).filter(d=>admissionMilestones.includes(d.event)),milestones={};
  for(const event of admissionMilestones){
   const grouped=new Map();
   for(const d of dates.filter(d=>d.event===event)){
