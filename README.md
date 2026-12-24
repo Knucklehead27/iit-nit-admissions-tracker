@@ -1,14 +1,14 @@
 # IIT & NIT Admissions Tracker
 
-Application-focused tracker for M.Tech, PhD and MS Research across 54 institutes. ASP.NET Core MVC (.NET 10 LTS) backend with React 19 views. Only application openings, application deadlines, forms, brochures and eligibility evidence are published. Results, selected-candidate lists, interviews, reporting and administrative notices are excluded.
+Application-focused tracker for M.Tech, PhD and MS Research across 54 institutes. ASP.NET Core MVC (.NET 10 LTS) backend with React 19 views. Only admission applications and associated deadlines, forms and brochures are published. Results, selected-candidate lists, interviews, reporting and administrative notices are excluded.
 
 ## Architecture
 - **Models/**: typed source, candidate and date-evidence models.
 - **Controllers/**: MVC home view and JSON endpoints.
-- **Services/**: application publication policy, HTML/PDF extraction, bounded crawling, source snapshot storage and scheduled/manual refresh.
+- **Services/**: application publication policy, HTML/PDF extraction, official JSON feed adapter, bounded crawling, source snapshot storage and scheduled/manual refresh.
 - **Views/Home/Index.cshtml**: MVC host view for the React application.
 - **ClientApp/**: React components for admissions, grouped sources and institute directory.
-- **data/**: shared source registry, verified records and persisted scan snapshot.
+- **data/**: official source registry, institute directory and automatically generated scan snapshot.
 - **Dockerfile**: multi-stage React + ASP.NET Core build; installs Poppler for text PDF reading.
 
 ## Local development
@@ -37,7 +37,7 @@ The next planned refactor is an n-tier structure: separate Presentation (MVC + R
 
 ## Updates and scope
 
-GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. Current view shows verified openings and detected application dates, but automatically extracted dates are not verified deadlines. Date-only data is classified in IST and missing dates or scanned PDFs are shown as review leads when the notice meets application scope. OCR, JavaScript-only portals, and complete portal coverage are not guaranteed. Check official application forms and brochures before applying.
+GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. All admissions are sourced dynamically from official pages, PDFs or structured feeds; there is no manually seeded admissions.json. IIT Ropar uses its public admissions API for the application title, last date, application link and advertisement. The API and each application card expose a single application deadline. Multiple conflicting or ambiguous deadlines are placed in Needs date review rather than guessed. Date-only data is classified in IST; the official notice remains authoritative. The generated source-state.json is a cache, not manually entered admissions. OCR, JavaScript-only portals, and complete portal coverage are not guaranteed. Check official application forms and brochures before applying.
 
 ## API
 
