@@ -14,6 +14,30 @@ try { sourceStates = read('source-state.json'); } catch {}
 
 const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml'};
 function send(res, status, body, type='application/json; charset=utf-8') { res.writeHead(status, {'Content-Type':type,'Cache-Control':'no-store','Access-Control-Allow-Origin':'*'}); res.end(type.startsWith('application/json') ? JSON.stringify(body) : body); }
+
+function decodeHtml(value) {
+  return String(value||'').replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&#(\\d+);/g,(_,n)=>String.fromCodePoint(Number(n)));
+}
+const ADMISSION_TERMS = /admission|admissions|m\\.?tech|ph\\.?d|doctoral|research programme|research program|postgraduate|post graduate|pg admission|application form|brochure|advertisement|notice|circular|2026.?27|2027.?28/i;
+function extractAdmissionLinks(html, baseUrl) {
+  const found = new Map();
+  const anchors = html.matchAll(/<a\\b([^>]*?)href\\s*=\\s*["']([^"']+)["']([^>]*)>([\\s\\S]*?)<\\/a>/gi);
+  for (const match of anchors) {
+    const href = decodeHtml(match[2]).trim();
+    const label = decodeHtml(match[4].replace(/<[^>]*>/g,' ').replace(/\\s+/g,' ')).trim();
+    if (!href || /^(javascript:|mailto:|tel:|#)/i.test(href)) continue;
+    let absolute;
+    try { absolute = new URL(href, baseUrl); } catch { continue; }
+    if (!['http:','https:'].includes(absolute.protocol)) continue;
+    const text = label + ' ' + absolute.pathname + ' ' + absolute.search;
+    if (!ADMISSION_TERMS.test(text)) continue;
+    const url = absolute.href;
+    if (!found.has(url)) found.set(url, {title:label || absolute.pathname.split('/').pop() || url, url, isPdf:/\\.pdf(?:$|[?#])/i.test(url), matchedTerms:[...new Set((text.match(/admission|admissions|m\\.?tech|ph\\.?d|doctoral|research|postgraduate|application|brochure|advertisement|notice|2026.?27|2027.?28/gi)||[]).map(x=>x.toLowerCase()))].slice(0,8)});
+    if (found.size >= 40) break;
+  }
+  return [...found.values()];
+}
+
 function extractDates(text) {
   const patterns = [/(?:last date|deadline|apply before|application closes|closing date)[^\n.]{0,100}/ig, /(?:written test|entrance test|interview|shortlist|result|registration)[^\n.]{0,100}/ig];
   const hits = [];
@@ -30,9 +54,12 @@ async function checkSources() {
       const response = await fetch(s.url, {signal:controller.signal, headers:{'User-Agent':'AdmissionsTrackerBot/1.0 (polite official-page monitor)'}});
       clearTimeout(timer);
       const body = await response.text();
+      const contentType = response.headers.get('content-type') || '';
+      const isHtml = /html|xhtml/i.test(contentType) || /<html|<a\\b/i.test(body.slice(0,5000));
+      const discoveredLinks = isHtml ? extractAdmissionLinks(body, response.url || s.url) : [];
       const hash = crypto.createHash('sha256').update(body).digest('hex');
       const changed = Boolean(state.hash && state.hash !== hash);
-      sourceStates[s.id] = {...state, status:response.ok?'healthy':'http-error', httpStatus:response.status, lastChecked:new Date().toISOString(), hash, changed, changes:(state.changes||0)+(changed?1:0), dateMentions:extractDates(body.replace(/<[^>]+>/g,' ')), title:(body.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[])[1]?.replace(/\s+/g,' ').trim() || s.name, error:null};
+      sourceStates[s.id] = {...state, status:response.ok?'healthy':'http-error', httpStatus:response.status, lastChecked:new Date().toISOString(), hash, changed, changes:(state.changes||0)+(changed?1:0), dateMentions:extractDates(body.replace(/<[^>]+>/g,' ')), discoveredLinks, discoveredLinkCount:discoveredLinks.length, contentType, title:(body.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[])[1]?.replace(/\s+/g,' ').trim() || s.name, error:null};
     } catch (e) {
       sourceStates[s.id] = {...state, status:'unreachable', lastChecked:new Date().toISOString(), error:e.message, changed:false};
     }
@@ -51,6 +78,7 @@ const server = http.createServer(async (req,res) => {
   if (url.pathname === '/api/health') return send(res,200,{ok:true,service:'IIT/NIT Admissions Tracker',refreshIntervalHours:6,refreshRunning});
   if (url.pathname === '/api/admissions') return send(res,200,read('admissions.json'));
   if (url.pathname === '/api/institutes') return send(res,200,read('institutes.json'));
+  if (url.pathname === '/api/discoveries') { const sources=read('sources.json'); const discoveries=sources.flatMap(s=>(sourceStates[s.id]?.discoveredLinks||[]).map(link=>({...link,institution:s.institution,sourceName:s.name,sourceUrl:s.url,lastChecked:sourceStates[s.id]?.lastChecked||null}))); return send(res,200,discoveries); }
   if (url.pathname === '/api/sources') {
     const sources = read('sources.json').map(s => ({...s,...(sourceStates[s.id]||{status:'pending',lastChecked:null,changed:false})}));
     return send(res,200,sources);
