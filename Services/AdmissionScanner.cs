@@ -52,7 +52,7 @@ public sealed class AdmissionScanner(DataStore store,NoticeExtractor extractor,I
             if(!NoticeExtractor.SameInstitution(url,source))throw new IOException("External URL not crawled");
             using var req=new HttpRequestMessage(HttpMethod.Get,url);
             req.Headers.UserAgent.ParseAdd("AdmissionsTracker/3.0");
-            req.Headers.Accept.ParseAdd("text/html, application/pdf, */*;q=0.4");
+            req.Headers.Accept.ParseAdd("text/html, application/pdf, application/json, */*;q=0.4");
             using var res=await Http.SendAsync(req,HttpCompletionOption.ResponseHeadersRead,timeout.Token);
             if((int)res.StatusCode is >=300 and <400){url=NoticeExtractor.Url(res.Headers.Location?.ToString()??"",url)??throw new IOException("Invalid redirect");continue;}
             res.EnsureSuccessStatusCode();
@@ -65,6 +65,7 @@ public sealed class AdmissionScanner(DataStore store,NoticeExtractor extractor,I
             var bytes=ms.ToArray();var pdf=bytes.AsSpan().StartsWith("%PDF-"u8);
             if(pdf)return new(url,"PDF",bytes,"","",NoticeExtractor.Hash(bytes));
             var html=Encoding.UTF8.GetString(bytes);
+            if(type.Contains("json"))return new(url,"JSON",bytes,html,"",NoticeExtractor.Hash(bytes));
             if(!type.Contains("html")&&!Regex.IsMatch(html[..Math.Min(html.Length,4000)],@"<(html|body|div|a)\b",RegexOptions.IgnoreCase))throw new IOException("Unsupported document");
             return new(url,"HTML",bytes,NoticeExtractor.Text(html),html,NoticeExtractor.Hash(bytes));
         }
@@ -123,7 +124,15 @@ public sealed class AdmissionScanner(DataStore store,NoticeExtractor extractor,I
             foreach(var link in found.Where(l=>l.IsPdf&&l.Score>=10&&!seen.Contains(l.Url)&&NoticeExtractor.SameInstitution(l.Url,source.Url)).Take(8))AddLink(link,"Not yet text-extracted");
         }
         try{
-            var root=await Fetch(source.Url,source.Url,ct);await Process(root,source.Name,0);
+            var root=await Fetch(source.Url,source.Url,ct);
+            if(source.Scope=="structured-admissions")
+            {
+                if(root.Kind!="JSON")throw new IOException("Expected official JSON admissions feed");
+                var applications=RoparAdmissionFeed.Parse(source,root.Text,extractor);
+                var feedChanged=old.Hash is not null&&old.Hash!=root.Hash;
+                return new SourceState{Status="healthy",LastChecked=checkedAt,Hash=root.Hash,Changed=feedChanged,Changes=old.Changes+(feedChanged?1:0),Candidates=applications,DiscoveredLinks=applications.Select(c=>new NoticeLink(c.Title,c.NoticeUrl,c.Kind=="PDF")).ToArray(),PdfReaderAvailable=PdfAvailable};
+            }
+            await Process(root,source.Name,0);
             var changed=old.Hash is not null&&old.Hash!=root.Hash;
             return new SourceState{Status="healthy",LastChecked=checkedAt,Hash=root.Hash,Changed=changed,Changes=old.Changes+(changed?1:0),DiscoveredLinks=discovered,Candidates=candidates.Values.Where(AdmissionPolicy.IsApplication).Take(18).ToArray(),CheckedChildren=children,PdfFailures=pdfFailures,PdfReaderAvailable=PdfAvailable};
         }catch(Exception e)when(!ct.IsCancellationRequested){return old with{Status="unreachable",LastChecked=checkedAt,Error=e.Message,Changed=false,Candidates=old.Candidates.Where(AdmissionPolicy.IsApplication).Select(c=>c with{Stale=true,LastAttempt=checkedAt}).ToArray()};}
@@ -137,7 +146,7 @@ public sealed class ScanWorker(DataStore store, AdmissionScanner scanner) : Back
         await Task.Delay(TimeSpan.FromSeconds(3),stoppingToken);
         while(!stoppingToken.IsCancellationRequested)
         {
-            if(store.LastChecked is null||(scanner.PdfAvailable&&DateTimeOffset.UtcNow-store.LastChecked>TimeSpan.FromHours(6)))await scanner.ScanAsync(stoppingToken);
+            if(store.Sources.Any(s=>s.Enabled&&store.State(s.Id).LastChecked is null)||store.LastChecked is null||(scanner.PdfAvailable&&DateTimeOffset.UtcNow-store.LastChecked>TimeSpan.FromHours(6)))await scanner.ScanAsync(stoppingToken);
             await Task.Delay(TimeSpan.FromHours(6),stoppingToken);
         }
     }
