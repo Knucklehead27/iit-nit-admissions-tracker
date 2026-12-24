@@ -1,5 +1,14 @@
 [
   {
+    "id": "iitropar-admissions-feed",
+    "name": "IIT Ropar — Admissions application feed",
+    "url": "https://www.iitrpr.ac.in/api/admissions/active?status=1",
+    "institution": "IIT Ropar",
+    "type": "Official admissions feed",
+    "enabled": true,
+    "scope": "structured-admissions"
+  },
+  {
     "id": "iitropar-phd",
     "name": "IIT Ropar — PhD admissions",
     "url": "https://www.iitrpr.ac.in/phd",
