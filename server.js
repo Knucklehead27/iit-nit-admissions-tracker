@@ -16,15 +16,15 @@ const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8
 function send(res, status, body, type='application/json; charset=utf-8') { res.writeHead(status, {'Content-Type':type,'Cache-Control':'no-store','Access-Control-Allow-Origin':'*'}); res.end(type.startsWith('application/json') ? JSON.stringify(body) : body); }
 
 function decodeHtml(value) {
-  return String(value||'').replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&#(\\d+);/g,(_,n)=>String.fromCodePoint(Number(n)));
+  return String(value||'').replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n)));
 }
-const ADMISSION_TERMS = /admission|admissions|m\\.?tech|ph\\.?d|doctoral|research programme|research program|postgraduate|post graduate|pg admission|application form|brochure|advertisement|notice|circular|2026.?27|2027.?28/i;
+const ADMISSION_TERMS = /admission|admissions|m\.?tech|ph\.?d|doctoral|research programme|research program|postgraduate|post graduate|pg admission|application form|brochure|advertisement|notice|circular|2026.?27|2027.?28/i;
 function extractAdmissionLinks(html, baseUrl) {
   const found = new Map();
-  const anchors = html.matchAll(/<a\\b([^>]*?)href\\s*=\\s*["']([^"']+)["']([^>]*)>([\\s\\S]*?)<\\/a>/gi);
+  const anchors = html.matchAll(/<a\b([^>]*?)href\s*=\s*["']([^"']+)["']([^>]*)>([\s\S]*?)<\/a>/gi);
   for (const match of anchors) {
     const href = decodeHtml(match[2]).trim();
-    const label = decodeHtml(match[4].replace(/<[^>]*>/g,' ').replace(/\\s+/g,' ')).trim();
+    const label = decodeHtml(match[4].replace(/<[^>]*>/g,' ').replace(/\s+/g,' ')).trim();
     if (!href || /^(javascript:|mailto:|tel:|#)/i.test(href)) continue;
     let absolute;
     try { absolute = new URL(href, baseUrl); } catch { continue; }
@@ -32,7 +32,7 @@ function extractAdmissionLinks(html, baseUrl) {
     const text = label + ' ' + absolute.pathname + ' ' + absolute.search;
     if (!ADMISSION_TERMS.test(text)) continue;
     const url = absolute.href;
-    if (!found.has(url)) found.set(url, {title:label || absolute.pathname.split('/').pop() || url, url, isPdf:/\\.pdf(?:$|[?#])/i.test(url), matchedTerms:[...new Set((text.match(/admission|admissions|m\\.?tech|ph\\.?d|doctoral|research|postgraduate|application|brochure|advertisement|notice|2026.?27|2027.?28/gi)||[]).map(x=>x.toLowerCase()))].slice(0,8)});
+    if (!found.has(url)) found.set(url, {title:label || absolute.pathname.split('/').pop() || url, url, isPdf:/\.pdf(?:$|[?#])/i.test(url), matchedTerms:[...new Set((text.match(/admission|admissions|m\.?tech|ph\.?d|doctoral|research|postgraduate|application|brochure|advertisement|notice|2026.?27|2027.?28/gi)||[]).map(x=>x.toLowerCase()))].slice(0,8)});
     if (found.size >= 40) break;
   }
   return [...found.values()];
@@ -55,7 +55,7 @@ async function checkSources() {
       clearTimeout(timer);
       const body = await response.text();
       const contentType = response.headers.get('content-type') || '';
-      const isHtml = /html|xhtml/i.test(contentType) || /<html|<a\\b/i.test(body.slice(0,5000));
+      const isHtml = /html|xhtml/i.test(contentType) || /<html|<a\b/i.test(body.slice(0,5000));
       const discoveredLinks = isHtml ? extractAdmissionLinks(body, response.url || s.url) : [];
       const hash = crypto.createHash('sha256').update(body).digest('hex');
       const changed = Boolean(state.hash && state.hash !== hash);
