@@ -7,10 +7,12 @@ RUN npm run build
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
 COPY AdmissionsTracker.csproj ./
-RUN dotnet restore
-COPY Models/ Models/
+COPY Domain/ Domain/
+COPY Application/ Application/
+COPY Infrastructure/ Infrastructure/
+RUN dotnet restore AdmissionsTracker.csproj
 COPY Controllers/ Controllers/
-COPY Services/ Services/
+COPY Tests/ Tests/
 COPY Views/ Views/
 COPY Program.cs ./
 COPY data/ data/

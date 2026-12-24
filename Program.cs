@@ -3,13 +3,14 @@ var builder=WebApplication.CreateBuilder(args.Where(a=>a!="--scan"&&a!="--self-t
 var port=Environment.GetEnvironmentVariable("PORT");
 if(!string.IsNullOrWhiteSpace(port))builder.WebHost.UseUrls($"http://0.0.0.0:{port}");
 builder.Services.AddControllersWithViews();
-builder.Services.AddSingleton<DataStore>();
+builder.Services.AddSingleton<IAdmissionRepository,DataStore>();
+builder.Services.AddSingleton<AdmissionsService>();
 builder.Services.AddSingleton<NoticeExtractor>();
-builder.Services.AddSingleton<AdmissionScanner>();
+builder.Services.AddSingleton<IAdmissionScanner,AdmissionScanner>();
 if(!args.Contains("--scan")&&!args.Contains("--self-test"))builder.Services.AddHostedService<ScanWorker>();
 var app=builder.Build();
 if(args.Contains("--self-test")) { SelfTest.Run(); return; }
-if(args.Contains("--scan")) { await app.Services.GetRequiredService<AdmissionScanner>().ScanAsync(CancellationToken.None); return; }
+if(args.Contains("--scan")) { await app.Services.GetRequiredService<IAdmissionScanner>().ScanAsync(CancellationToken.None); return; }
 app.Use(async (ctx,next)=>{
     ctx.Response.Headers["X-Content-Type-Options"]="nosniff";
     ctx.Response.Headers["Referrer-Policy"]="strict-origin-when-cross-origin";
