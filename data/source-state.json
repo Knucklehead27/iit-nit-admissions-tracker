@@ -1,7 +1,7 @@
 {
   "iitropar-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:53.842Z",
+    "lastChecked": "2026-12-24T11:52:31.326Z",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -15,21 +15,21 @@
   },
   "iit-directory": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:32:53.873Z",
+    "lastChecked": "2026-12-24T11:52:31.467Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "nit-directory": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:32:53.874Z",
+    "lastChecked": "2026-12-24T11:52:31.468Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "iitropar-cse": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:55.067Z",
+    "lastChecked": "2026-12-24T11:52:32.892Z",
     "hash": "c68fc5aa0501ad468e5a1dd62e74b67152b2e59c7737ced4c437e87bf52fc948",
     "changed": false,
     "changes": 0,
@@ -43,7 +43,7 @@
   },
   "iitropar-mtech": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:56.043Z",
+    "lastChecked": "2026-12-24T11:52:33.925Z",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -57,14 +57,14 @@
   },
   "nit-datahub": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:32:54.882Z",
+    "lastChecked": "2026-12-24T11:52:32.744Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-iit-ropar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:56.278Z",
+    "lastChecked": "2026-12-24T11:52:34.201Z",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -78,16 +78,16 @@
   },
   "inst-iit-bhilai": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:32:55.652Z",
+    "lastChecked": "2026-12-24T11:52:33.565Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-iit-ism-dhanbad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:54.959Z",
+    "lastChecked": "2026-12-24T11:52:32.660Z",
     "hash": "3205fd03355b13ec8efecafdfb34fb11c5c2ec347999edf9459e858a83c0ce41",
-    "changed": true,
+    "changed": false,
     "changes": 1,
     "discoveredLinks": [
       {
@@ -175,28 +175,6 @@
     ],
     "candidates": [
       {
-        "id": "edadd8d47b15d434063df8b1",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad — official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://www.iitism.ac.in/storage/notice-documents/notice_6b150eb78e3cc1796542135.pdf",
-        "title": "List of Shortlisted Candidates for Ph.D. Admission in the Department of Humanities and Social Sciences_04.12.2026",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:32:57.814Z"
-      },
-      {
         "id": "73ce0b4b0505cbfaa9ca65c4",
         "institution": "IIT (ISM) Dhanbad",
         "sourceName": "IIT (ISM) Dhanbad — official institute website",
@@ -216,7 +194,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:32:59.013Z",
+        "checkedAt": "2026-12-24T11:52:37.206Z",
         "parseError": "No readable text; scanned PDF may require OCR"
       }
     ],
@@ -226,14 +204,14 @@
   },
   "iitbhilai-phd": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:32:56.669Z",
+    "lastChecked": "2026-12-24T11:52:36.004Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-iit-bhubaneswar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:56.513Z",
+    "lastChecked": "2026-12-24T11:52:34.475Z",
     "hash": "d9062ffbce2ac5efbb5f0d87e344a90c40fa114b9803fd31826d9555e8108613",
     "changed": false,
     "changes": 0,
@@ -326,10 +304,10 @@
   },
   "inst-iit-delhi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:59.279Z",
-    "hash": "1a40c703547c9a5f7f7398df07ee0742625e9273c132b1ecd383f43fbb00138d",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T11:52:37.504Z",
+    "hash": "d4b397417fe8c186c0ab317f293cce2d12c5b2414b3fd2cea5f18af6fdc89a60",
+    "changed": true,
+    "changes": 1,
     "discoveredLinks": [
       {
         "url": "https://academics.iitd.ac.in/pg-admissions/",
@@ -408,106 +386,89 @@
     "dateMentions": [],
     "candidates": [
       {
-        "id": "753966e76e42190e5c2b472b",
-        "institution": "IIT Delhi",
-        "sourceName": "IIT Delhi — official institute website",
-        "sourceUrl": "https://home.iitd.ac.in/",
-        "noticeUrl": "https://academics.iitd.ac.in/pg-admissions/",
-        "title": "Academic Unit wise shortlisting criteria for Ph.D. and M.S. (R) Programmes for admission to 2nd Semester 2026-27",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "M.Tech"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time",
-          "Sponsored",
-          "External"
-        ],
-        "departmentEvidence": [
-          "Computer Science and Engineering CSY, CSZ IIA-501, 4th Floor, Bharti Building",
-          "School of Artificial Intelligence AIY, AIZ ScAI Committee Room, 5th Floor, Academic Complex East",
-          "Computer Science and Engineering Click here to view ➜"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2027-01-01",
-            "asPublished": "1st January 2027",
-            "evidence": "Orientation-cum-Registration Ph.D. and M.S.(R) Students, 2nd Semester 2026-27 · Friday, 1st January 2027",
-            "ambiguous": false
-          },
-          {
-            "event": "Registration",
-            "date": "2026-12-30",
-            "asPublished": "30th December 2026",
-            "evidence": "No Entry Number by 30th December 2026? Report for late registration on Tuesday, 12th January 2027, at 11:00 AM in the Academic Section (LH-301). Attend cla",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2027-01-12",
-            "asPublished": "12th January 2027",
-            "evidence": "er 2026? Report for late registration on Tuesday, 12th January 2027, at 11:00 AM in the Academic Section (LH-301). Attend classes from 4th January 202",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2027-01-04",
-            "asPublished": "4th January 2027",
-            "evidence": "er 2026? Report for late registration on Tuesday, 12th January 2027, at 11:00 AM in the Academic Section (LH-301). Attend classes from 4th January 2027.",
-            "ambiguous": true
-          },
-          {
-            "event": "Shortlist",
-            "date": "2026-12-01",
-            "asPublished": "1st December 2026",
-            "evidence": "ester Programmes offered Shortlisting / Selection Procedure completion Issuance of admission offers by date 1st December 2026 *",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "n India will have to meet additional requirements of qualifying national exams (GATE, JAM etc). Visit https://international.iitd.ac.in/application-process-for-graduate-studies/ for more details."
-        ],
-        "eligibilityEvidence": [
-          "Mechanical Engineering MEY, MEZ ME Committee Room, Block II-265",
-          "to 31st January 2027 1st Semester Ph.D., M.S.(R), M.Tech., all PG and PG Diploma Programmes 20th February, 2027 28th February, 2027",
-          "1st February 2027 to 30th April 2027 1st Semester Ph.D., M.S.(R), M.Tech., all PG and PG Diploma Programmes 20th May, 2027 31st May, 2027",
-          "* From Academic year 2028-29, the date will be 01st September, 2027.",
-          "Non-Indian nationals (including persons with OCI or PIO cards) are eligible to apply for admission to graduate programs as foreign candidates with financial support. However, candidates who have obtained their qualifying degree from an Institute/University in India will have to meet additional re",
-          " teaching/research assistance. The maximum duration for which assistantship can be awarded to a Ph.D. student is 5 years.",
-          "lhi offers part-time and sponsored PhD programs for working professionals, with work experience. The key requirements include, a minimum work experience, having a no-objection certificate from your employer. Only employees of Public Sector Undertakings or Government Departments or Research and Development Org",
-          "Sponsored Research Projects : PhD students admitted on full-time basis can also be supported through sponsored research projects managed by Industrial Research & Development (IRD) Unit and Foundation for Innovation and Technology Transfer (FITT). The Academics Units advertise the funding opportunities on spon"
-        ],
-        "modeEvidence": [
-          "No. 6 Issuance of Medical Booklet (full-time students only) and Temporary ID Card",
-          "Full-time Institute Assistantship (FIA) : Non-sponsored students who are admitted on full-time basis are considered for the award of Half Time Teaching/Research Assistantship. The assistantship amount is Rs. 37,000 per month + 27%",
-          "Part Time and Sponsored PhD : IIT Delhi offers part-time and sponsored PhD programs for working professionals, with work experience. The key requirements include, a minimum work experience, having a no-objection certificate from y",
-          "Sponsored Research Projects : PhD students admitted on full-time basis can also be supported through sponsored research projects managed by Industrial Research & Development (IRD) Unit and Foundation for Innovation and Technology ",
-          " the number of PhDs in critical areas of Electronics and IT. Under this scheme, full-time PhD scholars receive ₹38,750 per month in the 1st and 2nd years, and ₹43,750 per month in the 3rd to 5th years, along with contingency grants. The scheme also extends support to part-time PhD candidates with one time inc"
-        ],
-        "applyLinks": [
-          {
-            "title": "Application-related URL in notice",
-            "url": "https://international.iitd.ac.in/application-process-for-graduate-studies/"
-          },
-          {
-            "title": "Application-related URL in notice",
-            "url": "https://iccr.gov.in/"
-          }
-        ],
-        "checkedAt": "2026-12-24T11:33:03.128Z"
-      },
-      {
         "id": "da5450d6e4c6620822b43f3b",
         "institution": "IIT Delhi",
         "sourceName": "IIT Delhi — official institute website",
         "sourceUrl": "https://home.iitd.ac.in/",
         "noticeUrl": "https://home.iitd.ac.in/show.php?id=1000&in_sections=News",
         "title": "IIT Delhi and the University of Queensland Open Applications for Joint PhD Program Commencing July 2027",
+        "kind": "HTML",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech",
+          "MS Research"
+        ],
+        "modes": [
+          "Full-time",
+          "Sponsored"
+        ],
+        "departmentEvidence": [
+          "Certificate Programme in Applied Data Science & Artificial Intelligence: From Fundamentals to Deployment (Batch 05)",
+          "IIT Delhi's Yardi School of Artificial Intelligence Partners with Walmart Global Tech to Advance AI Research, Education and Talent",
+          "Artificial Intelligence and Machine Learning for Industry (Batch 09)"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2023-11-30",
+            "asPublished": "November 30, 2023",
+            "evidence": "OR THE ABU DHABI CAMPUS: Last date extended to November 30, 2023",
+            "ambiguous": false
+          },
+          {
+            "event": "Application deadline",
+            "date": "2023-04-19",
+            "asPublished": "19.04.2023",
+            "evidence": "Deadline of Submission of Online Applications for SRFP - 2023 extended upto 19.04.2023 till 11:59 PM",
+            "ambiguous": false
+          },
+          {
+            "event": "Result",
+            "date": "2022-05-13",
+            "asPublished": "13th May, 2022",
+            "evidence": "Result- UG - Summer Research Fellowship Programme - 2022 ( IN CONTINUATION TO THE LIST OF STUDENTS PUBLISHED on 13th May, 2022 )",
+            "ambiguous": false
+          },
+          {
+            "event": "Application deadline",
+            "date": "2022-04-17",
+            "asPublished": "April 17, 2022",
+            "evidence": "ission including Ph.D. - Last date for submission of online application and application fee has been extended to April 17, 2022 (4 pm). No further extension will be made.",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [
+          "on of Interest through the program website. Details of the application process, eligibility criteria, and available research projects can be found at https://uqiitd.org/study/ .",
+          "Shortlisted candidates will be invited for interviews in April 2027. The offer will be given to the successful candidates in May 2027.",
+          "12, 2027, for prospective applicants to learn more about the program structure, eligibility criteria, and application process. Details are available at https://uqiitd.org/events/",
+          "The program is designed to be completed in up to four years of full-time study. Indian scholars begin their research at IIT Delhi and spend at least one year at UQ before returning to IIT Delhi to complete the program. Australian scholars follow the reverse",
+          "In Photos: 3036 Students, including 587 Ph.D., 567 M.Tech., 1039 B.Tech., Awarded Degrees at the 57th Convocation",
+          "Hon’ble Prime Minister Shri Narendra Modi to be the Chief Guest at 57th Convocation of IIT Delhi",
+          "elhi Further Improves its Global Ranking, Achieves 118th Position; Continues to be No. 1 Indian Institute",
+          "IIT Delhi’s First-Year B.Tech. Students Showcase Their Skills to Tackle Real-World Problems"
+        ],
+        "modeEvidence": [
+          "The program is designed to be completed in up to four years of full-time study. Indian scholars begin their research at IIT Delhi and spend at least one year at UQ before returning to IIT Delhi to complete the program. Australian scholars follow the reverse arrangement. International scholars",
+          "IITs in Delhi, Bombay and Kanpur Offer Internship and Sponsored M. Tech. Programmes to Students from Ladakh"
+        ],
+        "applyLinks": [
+          {
+            "title": "Application-related URL in notice",
+            "url": "https://uqiitd.org/study/"
+          }
+        ],
+        "checkedAt": "2026-12-24T11:52:53.807Z"
+      },
+      {
+        "id": "190b15ac0448faaf140d7a72",
+        "institution": "IIT Delhi",
+        "sourceName": "IIT Delhi — official institute website",
+        "sourceUrl": "https://home.iitd.ac.in/",
+        "noticeUrl": "https://ecampus.iitd.ac.in/PGADM/",
+        "title": "Ph.D. and PG Programmes admission",
         "kind": "HTML",
         "parseStatus": "link-only",
         "reviewStatus": "Needs verification",
@@ -521,33 +482,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:13.607Z",
+        "checkedAt": "2026-12-24T11:52:54.780Z",
         "parseError": "fetch failed"
-      },
-      {
-        "id": "dbc204a241da0c42c25db15c",
-        "institution": "IIT Delhi",
-        "sourceName": "IIT Delhi — official institute website",
-        "sourceUrl": "https://home.iitd.ac.in/",
-        "noticeUrl": "https://home.iitd.ac.in/show-event.php?id=128",
-        "title": "Call for applications for their Joint Doctor of Philosophy (PhD) Programme, commencing in July 2027",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [
-          "e experiencing the academic environments of India and Australia. Graduates will be awarded a joint PhD degree from UQ and IIT Delhi upon successful completion.",
-          "The EOIs can be submitted online until 7:00 PM (IST) on Friday, 29 January 2027 , via the official website: https://uqiitd.org/study ."
-        ],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:14.749Z"
       }
     ],
     "checkedChildren": 4,
@@ -556,14 +492,14 @@
   },
   "inst-iit-gandhinagar": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:33:01.866Z",
+    "lastChecked": "2026-12-24T11:52:42.400Z",
     "error": "HTTP 403",
     "changed": false,
     "candidates": []
   },
   "inst-iit-bhu-varanasi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:53.875Z",
+    "lastChecked": "2026-12-24T11:52:31.470Z",
     "hash": "6d70e06ae5d83d7e408e68ca40e6bc8fb694d0ac9364b54499fd03ec687d41b7",
     "changed": false,
     "changes": 0,
@@ -697,7 +633,7 @@
           "scholarships and part-time for aspiring scholars. The Department has"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:00.589Z"
+        "checkedAt": "2026-12-24T11:52:40.756Z"
       },
       {
         "id": "b94566d1babc7c187d4ed570",
@@ -756,7 +692,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.859Z"
+        "checkedAt": "2026-12-24T11:52:42.393Z"
       }
     ],
     "checkedChildren": 3,
@@ -765,9 +701,9 @@
   },
   "inst-iit-bombay": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:32:57.718Z",
+    "lastChecked": "2026-12-24T11:52:36.996Z",
     "hash": "1741140503b10cbaec80bbe6553a2d3533f12ef0e36afd20727a4df4d1d80041",
-    "changed": true,
+    "changed": false,
     "changes": 1,
     "discoveredLinks": [
       {
@@ -862,7 +798,7 @@
             "url": "http://portal.iitb.ac.in/"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:00.764Z"
+        "checkedAt": "2026-12-24T11:52:40.014Z"
       },
       {
         "id": "e8b565769f8a9b3426ae2c62",
@@ -938,7 +874,33 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.199Z"
+        "checkedAt": "2026-12-24T11:52:40.419Z"
+      },
+      {
+        "id": "78c9fff8cac8c631c2afddc3",
+        "institution": "IIT Bombay",
+        "sourceName": "IIT Bombay — official institute website",
+        "sourceUrl": "https://www.iitb.ac.in/",
+        "noticeUrl": "https://acad.iitb.ac.in/sites/default/files/PhD%20Spring%20Semester%20Advertisement%202026-27.pdf",
+        "title": "Detailed Advertisement",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [],
+        "gateEvidence": [],
+        "eligibilityEvidence": [
+          "Degree/ Programme Minimum Eligibility criterion",
+          "Ph.D. Pls. click link for eligibity :",
+          "IIT Bombay – Tohoku Pls. click link for eligibility :"
+        ],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T11:52:40.822Z"
       },
       {
         "id": "8cd2235a54efd8703fe1369e",
@@ -960,7 +922,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.619Z",
+        "checkedAt": "2026-12-24T11:52:40.822Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -981,7 +943,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.619Z",
+        "checkedAt": "2026-12-24T11:52:40.822Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -1002,7 +964,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.619Z",
+        "checkedAt": "2026-12-24T11:52:40.822Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -1023,7 +985,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.619Z",
+        "checkedAt": "2026-12-24T11:52:40.822Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -1044,7 +1006,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.619Z",
+        "checkedAt": "2026-12-24T11:52:40.822Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -1090,7 +1052,7 @@
             "url": "http://portal.iitb.ac.in/"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:01.837Z"
+        "checkedAt": "2026-12-24T11:52:41.038Z"
       },
       {
         "id": "e92876fe2c8c75edda72ddd3",
@@ -1112,7 +1074,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:01.837Z",
+        "checkedAt": "2026-12-24T11:52:41.039Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -1122,7 +1084,7 @@
   },
   "iitb-cse-mtech": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:01.843Z",
+    "lastChecked": "2026-12-24T11:52:41.047Z",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -1136,10 +1098,10 @@
   },
   "iitgn-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:01.965Z",
-    "hash": "b0bdbac43f50362ef4ba0432b7296ba4856f3626564a61ec5ad959c5cf04c5db",
+    "lastChecked": "2026-12-24T11:52:42.484Z",
+    "hash": "dd1d624fa4ea312f10b510a886ca16fb35b6992dc72f65a2c69da79f0b981aca",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://iitgn.ac.in/admissions/phd",
@@ -1227,7 +1189,7 @@
             "url": "https://iitgn.ac.in/admissions/phd"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:02.824Z"
+        "checkedAt": "2026-12-24T11:52:43.341Z"
       },
       {
         "id": "5b4772f94cca1b7ae38bc5f8",
@@ -1284,7 +1246,7 @@
           "Regular(RR): Fulltime residential research candidate."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:03.687Z"
+        "checkedAt": "2026-12-24T11:52:44.144Z"
       },
       {
         "id": "7866548307b5398700ce2fa0",
@@ -1325,7 +1287,7 @@
           "considered for full time PhD students for » Study a diverse range of courses that"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:04.553Z"
+        "checkedAt": "2026-12-24T11:52:45.881Z"
       },
       {
         "id": "0c0d4de0abf9cd89ae33cece",
@@ -1382,7 +1344,7 @@
           "Regular(RR): Fulltime residential research candidate."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:04.931Z"
+        "checkedAt": "2026-12-24T11:52:46.792Z"
       },
       {
         "id": "3734dbb698788be081049377",
@@ -1432,7 +1394,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:05.752Z"
+        "checkedAt": "2026-12-24T11:52:47.620Z"
       }
     ],
     "checkedChildren": 4,
@@ -1441,7 +1403,7 @@
   },
   "iitb-cse-pg": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:03.026Z",
+    "lastChecked": "2026-12-24T11:52:42.101Z",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -1455,7 +1417,7 @@
   },
   "iitb-cse-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:03.247Z",
+    "lastChecked": "2026-12-24T11:52:42.311Z",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -1469,7 +1431,7 @@
   },
   "inst-iit-hyderabad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:11.861Z",
+    "lastChecked": "2026-12-24T11:52:47.885Z",
     "hash": "32ed8a6883e0c94dfb2d90e072dd2bb4db31fcf19e6aedb57846873f74f36ae8",
     "changed": false,
     "changes": 0,
@@ -1551,7 +1513,7 @@
             "url": "https://admissions.iith.ac.in/"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:13.472Z"
+        "checkedAt": "2026-12-24T11:52:49.680Z"
       },
       {
         "id": "54d2499f4b94a89082a27a17",
@@ -1582,7 +1544,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:14.254Z"
+        "checkedAt": "2026-12-24T11:52:50.537Z"
       }
     ],
     "checkedChildren": 3,
@@ -1590,15 +1552,453 @@
     "pdfReaderAvailable": true
   },
   "inst-iit-dharwad": {
-    "status": "unreachable",
-    "lastChecked": "2026-12-24T11:33:01.600Z",
-    "error": "fetch failed",
+    "status": "healthy",
+    "lastChecked": "2026-12-24T11:52:39.215Z",
+    "hash": "5b844ef0d443f16bc1e5d68931fe2f3a8b588b75477f5b9ea079837b7cb8580d",
     "changed": false,
-    "candidates": []
+    "changes": 0,
+    "discoveredLinks": [
+      {
+        "url": "https://www.iitdh.ac.in/sites/default/files/2026-02/PhD%20Rulebook%20_Rulebook_27Jul25%20%281%29_0.pdf",
+        "title": "Ph.D",
+        "isPdf": true,
+        "score": 11
+      },
+      {
+        "url": "https://www.iitdh.ac.in/mtech-research",
+        "title": "M.Tech(R) Admissions",
+        "isPdf": false,
+        "score": 11
+      },
+      {
+        "url": "https://www.iitdh.ac.in/phd",
+        "title": "Ph.D Admissions",
+        "isPdf": false,
+        "score": 11
+      },
+      {
+        "url": "https://www.iitdh.ac.in/mtech",
+        "title": "M.Tech Admissions",
+        "isPdf": false,
+        "score": 11
+      },
+      {
+        "url": "https://iitdh.ac.in/iit-dharwad-phd-scholar-presents-research-ieee-sensors-2026-netherlands-0",
+        "title": "IIT Dharwad Ph.D. Scholar Presents Research at IEEE Sensors 2026 in the Netherlands",
+        "isPdf": false,
+        "score": 9
+      },
+      {
+        "url": "https://iitdh.ac.in/iit-dharwad-phd-scholar-presents-research-2nd-international-jetnet-annual-conference-2026",
+        "title": "IIT Dharwad Ph.D. Scholar Presents Research at 2nd International JETNET Annual Conference 2026",
+        "isPdf": false,
+        "score": 9
+      },
+      {
+        "url": "https://iitdh.ac.in/iit-dharwad-phd-scholar-presents-research-ieee-sensors-2026-netherlands",
+        "title": "IIT Dharwad Ph.D. Scholar Presents Research at IEEE Sensors 2026 in the Netherlands",
+        "isPdf": false,
+        "score": 9
+      },
+      {
+        "url": "https://iitdh.ac.in//sites/default/files/2023-10/Senate%20Approved%20MS%20Ordinances.pdf",
+        "title": "M.Tech by Research (PG)",
+        "isPdf": true,
+        "score": 8
+      },
+      {
+        "url": "https://www.iitdh.ac.in//sites/default/files/2023-10/Rules_PhD_2021_v2.0.1.pdf",
+        "title": "PhD (PG)",
+        "isPdf": true,
+        "score": 8
+      },
+      {
+        "url": "https://iitdh.ac.in/sanskrit-certificate-and-diploma-courses-admissions-2026-27",
+        "title": "Sanskrit Certificate and Diploma Courses – Admissions 2026–27",
+        "isPdf": false,
+        "score": 8
+      },
+      {
+        "url": "https://www.iitdh.ac.in/sanskrit-certificate-and-diploma-courses-admissions-2026-27",
+        "title": "Sanskrit Certificate & Diploma Courses Academic Session 2026–27",
+        "isPdf": false,
+        "score": 8
+      },
+      {
+        "url": "https://www.iitdh.ac.in/mtech-computer-science-engineering",
+        "title": "Computer Science Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://www.iitdh.ac.in/mtech-electrical-engineering-specializations",
+        "title": "Electrical Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://www.iitdh.ac.in/mtech-mechanical-engineering",
+        "title": "Mechanical Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/mtech-research-computer-science-and-engineering",
+        "title": "Computer Science and Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/mtech-research-electrical-electronics-communication-engineering",
+        "title": "Electrical, Electronics & Communication Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/mtech-research-mechanical-materials-aerospace-engineering",
+        "title": "Mechanical, Materials and Aerospace Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-biosciences-and-bioengineering",
+        "title": "Biosciences and Bioengineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-chemical-engineering",
+        "title": "Chemical Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-chemistry",
+        "title": "Chemistry",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-civil-and-infrastructure-engineering",
+        "title": "Civil and Infrastructure Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-computer-science-and-engineering",
+        "title": "Computer Science and Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-electrical-electronics-and-communication-engineering",
+        "title": "Electrical, Electronics and Communication Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-humanities-economics-arts-and-rural-technologies",
+        "title": "Humanities, Economics, Arts and Rural Technologies",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-mathematics",
+        "title": "Mathematics",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-mechanical-materials-and-aerospace-engineering",
+        "title": "Mechanical, Materials and Aerospace Engineering",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/mtech",
+        "title": "MTECH (PG)",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/mtech-research",
+        "title": "M.Tech by Research (PG)",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd",
+        "title": "PhD (PG)",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/phd-physics",
+        "title": "Physics",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/mtech-curriculum",
+        "title": "M.Tech. Curriculum",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/visvesvaraya-phd-scheme",
+        "title": "Visvesvaraya PhD Scheme",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/full-time-phd",
+        "title": "Full Time Ph.D",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/part-time-phd",
+        "title": "Part Time Ph.D",
+        "isPdf": false,
+        "score": 6
+      },
+      {
+        "url": "https://iitdh.ac.in/iit-dharwad-phd-scholar-wins-best-oral-presentation-award-international-seminar-green-chemistry",
+        "title": "IIT DHARWAD Ph.D. Scholar Wins Best Oral Presentation Award at International Seminar on Green Chemistry",
+        "isPdf": false,
+        "score": 6
+      }
+    ],
+    "discoveredLinkCount": 35,
+    "dateMentions": [
+      "Declaration Result for the post of Sports Coaches [on contract] [Date: 9th September 2026]",
+      "Declaration Result for the post of Nursing Superintendent [on contract] [Date: 9th September 2026]"
+    ],
+    "candidates": [
+      {
+        "id": "6545ed35983952af7c5e1ec6",
+        "institution": "IIT Dharwad",
+        "sourceName": "IIT Dharwad — official institute website",
+        "sourceUrl": "https://iitdh.ac.in/",
+        "noticeUrl": "https://www.iitdh.ac.in/mtech-research",
+        "title": "M.Tech(R) Admissions",
+        "kind": "HTML",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech"
+        ],
+        "modes": [
+          "Full-time",
+          "Part-time"
+        ],
+        "departmentEvidence": [
+          "Computer Science & Engineering",
+          "Computer Science Engineering",
+          "Data Science & Artificial Intelligence"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application opens",
+            "date": "2026-10-13",
+            "asPublished": "13/10/2026",
+            "evidence": "Activities Start date Finish date M.Tech.(R) applications window 13/10/2026 16/11/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Application opens",
+            "date": "2026-11-16",
+            "asPublished": "16/11/2026",
+            "evidence": "Activities Start date Finish date M.Tech.(R) applications window 13/10/2026 16/11/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Interview",
+            "date": "2026-11-18",
+            "asPublished": "18/11/2026",
+            "evidence": "EXAMS/INTERVIEW TIMELINE 18/11/2026 02/12/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Interview",
+            "date": "2026-12-02",
+            "asPublished": "02/12/2026",
+            "evidence": "EXAMS/INTERVIEW TIMELINE 18/11/2026 02/12/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Registration",
+            "date": "2027-01-01",
+            "asPublished": "01/01/2027",
+            "evidence": "Online Course Registration 01/01/2027 01/01/2027",
+            "ambiguous": true
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [
+          "M.Tech by Research | IIT Dharwad",
+          "B.Tech.",
+          "Minor Program for UG (BTECH)",
+          "M.Tech.",
+          "Executive M.Tech.",
+          "M.Tech. by Research",
+          "B.Tech. Curriculum",
+          "M.Tech. Curriculum"
+        ],
+        "modeEvidence": [
+          "Full Time Ph.D",
+          "Part Time Ph.D"
+        ],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T11:52:46.761Z"
+      },
+      {
+        "id": "5acff48fddd9f7d09590fc9a",
+        "institution": "IIT Dharwad",
+        "sourceName": "IIT Dharwad — official institute website",
+        "sourceUrl": "https://iitdh.ac.in/",
+        "noticeUrl": "https://www.iitdh.ac.in/sites/default/files/2026-10/M.Tech_.%5BR%5D_Admission%20Brochure_Spring%202026-27%20%281%29.pdf",
+        "title": "M.Tech.(R) Admission brochure for Spring 2026-27",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech"
+        ],
+        "modes": [
+          "Full-time",
+          "Sponsored",
+          "External"
+        ],
+        "departmentEvidence": [
+          "F. DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING (CSE)​ 11",
+          "F.5. Syllabus – Computer Science and Engineering​ 13",
+          "F. DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING"
+        ],
+        "dateEvidence": [],
+        "gateEvidence": [
+          "F.1.b.2 Minimum score in GATE​ 11",
+          "(i) GATE Qualified (not necessarily have a valid GATE score) OR Clearing a written test",
+          "●​ NET/GATE/Other relevant qualifying examination details (if applicable).",
+          "A valid GATE score in Computer Science and Engineering or Data Science and AI*",
+          "*Valid GATE score is essential for candidates applying in TA category (except for candidates",
+          "CPI/CGPA of 8.0 on the scale of 10). GATE score is not mandatory for the EX or SP"
+        ],
+        "eligibilityEvidence": [
+          "M.Tech. by Research",
+          "A. SCHEDULE OF M.Tech. by Research (M.Tech[R]) ADMISSION​ 4",
+          "F.1. Eligibility for Admission​ 11",
+          "F.1.b. Minimum eligibility criteria​ 11",
+          "G.1. Eligibility for Admission​ 15",
+          "I. Appendix A: Sponsorship Certificate for M.Tech. [R] External Registration (EX)​ 18",
+          "A.​ SCHEDULE OF M.Tech. by Research (M.Tech[R])",
+          "All the updates regarding the admission process/important dates will be available on the"
+        ],
+        "modeEvidence": [
+          "B.5.Sponsored Candidates (SP)​ 5",
+          "Students getting assistantships from the Institute may join projects sponsored by external",
+          "Funded from projects sponsored by industries and government funding agencies. Under this",
+          "3.​ The candidate is required to be at the Institute as a full-time student for the coursework",
+          "5.​ The M.Tech[R] registration of an external candidate would be reviewed at the end of"
+        ],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T11:52:47.604Z"
+      },
+      {
+        "id": "a1562ff5bce4bb8fc5f68290",
+        "institution": "IIT Dharwad",
+        "sourceName": "IIT Dharwad — official institute website",
+        "sourceUrl": "https://iitdh.ac.in/",
+        "noticeUrl": "https://www.iitdh.ac.in/mtech",
+        "title": "M.Tech Admissions",
+        "kind": "HTML",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech"
+        ],
+        "modes": [
+          "Full-time",
+          "Part-time"
+        ],
+        "departmentEvidence": [
+          "Computer Science & Engineering",
+          "Computer Science Engineering",
+          "Data Science & Artificial Intelligence"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application opens",
+            "date": "2026-03-25",
+            "asPublished": "25/03/2026",
+            "evidence": "Activities Start date Finish date M.Tech. Applications window 25/03/2026 26/04/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Application opens",
+            "date": "2026-04-26",
+            "asPublished": "26/04/2026",
+            "evidence": "Activities Start date Finish date M.Tech. Applications window 25/03/2026 26/04/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Registration",
+            "date": "2026-07-29",
+            "asPublished": "29/07/2026",
+            "evidence": "Online Course Registration 29/07/2026 30/07/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Registration",
+            "date": "2026-07-30",
+            "asPublished": "30/07/2026",
+            "evidence": "Online Course Registration 29/07/2026 30/07/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Registration",
+            "date": "2026-07-31",
+            "asPublished": "31/07/2026",
+            "evidence": "Physical Course Registration 31/07/2026 03/08/2026",
+            "ambiguous": true
+          },
+          {
+            "event": "Registration",
+            "date": "2026-08-03",
+            "asPublished": "03/08/2026",
+            "evidence": "Physical Course Registration 31/07/2026 03/08/2026",
+            "ambiguous": true
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [
+          "M.TECH | IIT Dharwad",
+          "B.Tech.",
+          "Minor Program for UG (BTECH)",
+          "M.Tech.",
+          "Executive M.Tech.",
+          "M.Tech. by Research",
+          "B.Tech. Curriculum",
+          "M.Tech. Curriculum"
+        ],
+        "modeEvidence": [
+          "Full Time Ph.D",
+          "Part Time Ph.D"
+        ],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T11:52:47.878Z"
+      }
+    ],
+    "checkedChildren": 4,
+    "pdfFailures": 0,
+    "pdfReaderAvailable": true
   },
   "iith-cse-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:14.530Z",
+    "lastChecked": "2026-12-24T11:52:50.840Z",
     "hash": "460801fc9dcb7cbd14c01d79dfc20ce4e8b6c10cdb73aab1fabe2db50efd160f",
     "changed": false,
     "changes": 0,
@@ -1767,7 +2167,7 @@
             "url": "https://phd.digitalindiacorporation.in/home"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:15.792Z"
+        "checkedAt": "2026-12-24T11:52:52.081Z"
       },
       {
         "id": "f2afc2acaa61f39a7dac8ccc",
@@ -1789,7 +2189,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:16.051Z",
+        "checkedAt": "2026-12-24T11:52:52.337Z",
         "parseError": "Document exceeds size limit"
       },
       {
@@ -1890,7 +2290,7 @@
           "For M.Tech (RA), M.Tech (Self-Sponsored), and M.Tech (Govt./Industry-Sponsored) programs, the information related to the written test and interview is important."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:17.175Z"
+        "checkedAt": "2026-12-24T11:52:53.321Z"
       },
       {
         "id": "6455684bcfb87304b3bfc200",
@@ -1941,7 +2341,7 @@
           "a.​ Project Sponsored (GATE qualification necessary)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:18.604Z"
+        "checkedAt": "2026-12-24T11:52:54.753Z"
       },
       {
         "id": "6352693c9dde3a96a408079b",
@@ -1992,7 +2392,7 @@
           "●​ Students admitted under the MoE-sponsored mode into any of the above"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.110Z"
+        "checkedAt": "2026-12-24T11:52:55.354Z"
       },
       {
         "id": "8acc667278a59dc040958611",
@@ -2012,49 +2412,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.110Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "5d0aed1b45de2952b7e3d8d5",
-        "institution": "IIT Hyderabad",
-        "sourceName": "IIT Hyderabad — CSE PhD admissions",
-        "sourceUrl": "https://www.cse.iith.ac.in/admissions/phd.html",
-        "noticeUrl": "https://www.cse.iith.ac.in/assets/pdf/MTECH-Files/RA-Selection-List-January-2027.pdf",
-        "title": "here",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.110Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "1b7ffff184acdd3aa5d124c3",
-        "institution": "IIT Hyderabad",
-        "sourceName": "IIT Hyderabad — CSE PhD admissions",
-        "sourceUrl": "https://www.cse.iith.ac.in/admissions/phd.html",
-        "noticeUrl": "https://www.cse.iith.ac.in/assets/pdf/MTECH-Files/MTechWrittenTestShortlist-Jul-2026.pdf",
-        "title": "here",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.110Z",
+        "checkedAt": "2026-12-24T11:52:55.354Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -2064,7 +2422,7 @@
   },
   "inst-iit-indore": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:13.858Z",
+    "lastChecked": "2026-12-24T11:52:54.800Z",
     "hash": "fc28dbf555fa10ee73f2262eb2c689cd5c127a3428d406f3f52b0634d1b37194",
     "changed": false,
     "changes": 0,
@@ -2139,7 +2497,7 @@
   },
   "inst-iit-jammu": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:14.755Z",
+    "lastChecked": "2026-12-24T11:52:55.377Z",
     "hash": "abb282f6102a7c7fd0b18371243a23e5c4fe044d6bdde68e2beda5368766cb4b",
     "changed": false,
     "changes": 0,
@@ -2153,10 +2511,10 @@
   },
   "inst-iit-guwahati": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:05.757Z",
-    "hash": "f94378682e840518896b06b5eb9c4924843df029a34a855a1b6e0d2be92a9a69",
+    "lastChecked": "2026-12-24T11:52:47.628Z",
+    "hash": "a9ef328d16163cfba43544e53e1de40ac046eca1f319a6cb9067bcba06c5af9f",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://iitg.ac.in/acad/admission/",
@@ -2341,7 +2699,7 @@
             "url": "https://www.iitg.ac.in/admission-fr"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:09.517Z"
+        "checkedAt": "2026-12-24T11:52:51.366Z"
       },
       {
         "id": "16733abb39b8222fd5f85ba2",
@@ -2386,7 +2744,7 @@
           "3. The criterion stated in (2) may be relaxed in case of sponsored candidates."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:11.599Z"
+        "checkedAt": "2026-12-24T11:52:53.751Z"
       },
       {
         "id": "0563e2ef0298a082dce7b45e",
@@ -2417,7 +2775,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:13.170Z"
+        "checkedAt": "2026-12-24T11:52:55.316Z"
       },
       {
         "id": "e046f6af96610e7ecd5d1933",
@@ -2437,7 +2795,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:13.170Z",
+        "checkedAt": "2026-12-24T11:52:55.316Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -2447,7 +2805,7 @@
   },
   "iitg-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:14.360Z",
+    "lastChecked": "2026-12-24T11:52:56.479Z",
     "hash": "ef1a41f7ebc3355226b73924ae5fcbbf9388f362bd41de4159ed7b0c94cb4efb",
     "changed": false,
     "changes": 0,
@@ -2601,7 +2959,7 @@
             "url": "https://iitg.ac.in/acad/admission/doctoral/disciplines.php/"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:15.542Z"
+        "checkedAt": "2026-12-24T11:52:57.682Z"
       },
       {
         "id": "fd2a2bcfd8332153c142d85d",
@@ -2634,7 +2992,7 @@
             "url": "https://www.iitg.ac.in/admission"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:16.055Z"
+        "checkedAt": "2026-12-24T11:52:58.190Z"
       },
       {
         "id": "16733abb39b8222fd5f85ba2",
@@ -2679,7 +3037,7 @@
           "3. The criterion stated in (2) may be relaxed in case of sponsored candidates."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:18.165Z"
+        "checkedAt": "2026-12-24T11:53:00.528Z"
       },
       {
         "id": "0563e2ef0298a082dce7b45e",
@@ -2710,7 +3068,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.737Z"
+        "checkedAt": "2026-12-24T11:53:02.095Z"
       },
       {
         "id": "e046f6af96610e7ecd5d1933",
@@ -2730,7 +3088,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.997Z",
+        "checkedAt": "2026-12-24T11:53:02.354Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -2788,7 +3146,7 @@
             "url": "https://www.iitg.ac.in/admission"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:19.997Z"
+        "checkedAt": "2026-12-24T11:53:02.353Z"
       },
       {
         "id": "8e84036e600ddc29092f2c4d",
@@ -2808,7 +3166,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:19.997Z",
+        "checkedAt": "2026-12-24T11:53:02.354Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -2818,17 +3176,17 @@
   },
   "inst-iit-kharagpur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:33:19.115Z",
+    "lastChecked": "2026-12-24T11:53:02.360Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-iit-kanpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:15.787Z",
-    "hash": "3469ddedd4ef445b8b782caa46192f4055bf77efe1f256e70e31c9fd128a18f9",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T11:52:58.269Z",
+    "hash": "c24acfa62970ac1a14cab8714a572d8298e63d355edaca67e7339aed8728d599",
+    "changed": true,
+    "changes": 1,
     "discoveredLinks": [
       {
         "url": "https://www.iitk.ac.in/data/Advertisement-Notice-PhD-MTech-Ladakh-Applications-2026-27-11-04-26.pdf",
@@ -2971,7 +3329,7 @@
           "Sponsored Ph.D. Program Opportunity for Students from Ladakh at IIT"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:22.340Z"
+        "checkedAt": "2026-12-24T11:53:05.517Z"
       },
       {
         "id": "7d0281f6d2f5ff41beb90cbe",
@@ -3040,69 +3398,7 @@
             "url": "https://www.iitk.ac.in/doaa/pgadmission/apply-online.php"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:22.582Z"
-      },
-      {
-        "id": "062d2f48f39a951c6293a123",
-        "institution": "IIT Kanpur",
-        "sourceName": "IIT Kanpur — official institute website",
-        "sourceUrl": "https://www.iitk.ac.in/",
-        "noticeUrl": "https://www.iitk.ac.in/kss/data/KSS_PhD_Walk_in_interview_Advertisement-27-11-25.pdf",
-        "title": "Ph.D Admissions in Kotak School of Sustainability: Walk-in Interviews",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [
-          "6. AI and Data Science for Sectoral Sustainability Analysis",
-          "Computer Science & Engineering, Data Science and AI with a minimum of 55 percent",
-          "Science & Engineering, Data Science and AI."
-        ],
-        "dateEvidence": [
-          {
-            "event": "Interview",
-            "date": "2025-12-17",
-            "asPublished": "17/12/2025",
-            "evidence": "Walk-in Interview Date: 17/12/2025 and 18/12/2025",
-            "ambiguous": true
-          },
-          {
-            "event": "Interview",
-            "date": "2025-12-18",
-            "asPublished": "18/12/2025",
-            "evidence": "Walk-in Interview Date: 17/12/2025 and 18/12/2025",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2025-12-31",
-            "asPublished": "31st December 2025",
-            "evidence": "Tentative reporting Date to IIT Kanpur 31st December 2025",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "(c) valid JRF / GATE score.",
-          "marks/7.5 CPI and a valid GATE score (the requirement of GATE score is waived for",
-          "marks/7.5 CPI and a valid GATE score (requirement waived for CFTI graduates).",
-          "(Candidates must bring all original certificates, mark sheets, GATE/JRF scorecards,"
-        ],
-        "eligibilityEvidence": [
-          "KSS invites eligible and motivated candidates to appear for a walk-in interview for",
-          "Eligibility",
-          "marks/CPI.",
-          "(a) a minimum of 65 percent marks/6.5 CPI in the Master’s degree,",
-          "marks/7.5 CPI and a valid GATE score (the requirement of GATE score is waived for",
-          "marks/7.5 CPI and a valid GATE score (requirement waived for CFTI graduates).",
-          "All submitted applications will undergo an initial shortlisting based on eligibility",
-          "impose additional criteria beyond the minimum eligibility requirements depending"
-        ],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:22.868Z"
+        "checkedAt": "2026-12-24T11:53:06.077Z"
       }
     ],
     "checkedChildren": 3,
@@ -3110,8 +3406,8 @@
     "pdfReaderAvailable": true
   },
   "inst-iit-jodhpur": {
-    "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:15.131Z",
+    "status": "unreachable",
+    "lastChecked": "2026-12-24T11:52:56.034Z",
     "hash": "0cff00924089dbec011788a7f235aa86514bd8da4fd6e8aef84eaa7b4288a963",
     "changed": false,
     "changes": 0,
@@ -3195,7 +3491,9 @@
         "modeEvidence": [],
         "applyLinks": [],
         "checkedAt": "2026-12-24T11:33:28.334Z",
-        "parseError": "fetch failed"
+        "parseError": "fetch failed",
+        "stale": true,
+        "lastAttempt": "2026-12-24T11:52:56.034Z"
       },
       {
         "id": "9963c086c0d9eb2d9045352f",
@@ -3243,7 +3541,9 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:30.846Z"
+        "checkedAt": "2026-12-24T11:33:30.846Z",
+        "stale": true,
+        "lastAttempt": "2026-12-24T11:52:56.034Z"
       },
       {
         "id": "f60d006a86efa022ee7b7f99",
@@ -3291,19 +3591,22 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:34.365Z"
+        "checkedAt": "2026-12-24T11:33:34.365Z",
+        "stale": true,
+        "lastAttempt": "2026-12-24T11:52:56.034Z"
       }
     ],
     "checkedChildren": 4,
     "pdfFailures": 0,
-    "pdfReaderAvailable": true
+    "pdfReaderAvailable": true,
+    "error": "fetch failed"
   },
   "inst-iit-madras": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:19.881Z",
-    "hash": "d789142218d728e38ad5016919bf65f7b96602c6d1241e7e0f1ba37b1bcb2cfc",
+    "lastChecked": "2026-12-24T11:53:03.106Z",
+    "hash": "19cede57c0c2e72dc35558d29ac4476c552be1788516082df3bb30eba03d169b",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.iitm.ac.in/sites/default/files/Others/PG_Admissions_2026_updated.pdf",
@@ -3414,7 +3717,7 @@
           "To  M.Tech Sponsored and QIP, All Dept."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:24.221Z"
+        "checkedAt": "2026-12-24T11:53:07.745Z"
       }
     ],
     "checkedChildren": 2,
@@ -3423,10 +3726,10 @@
   },
   "iitm-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:25.727Z",
-    "hash": "c02569794fbada5217ef4cfa0a6527cf2a537971e1fc9e212e03df4de42c5b19",
+    "lastChecked": "2026-12-24T11:53:09.151Z",
+    "hash": "598564f3cb295293e358c692a3ee5a932e959a9593bb3b3c7d81cdc094f6f6d8",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://cse.iitm.ac.in/pdf/admission/phd-process.pdf",
@@ -3577,7 +3880,7 @@
           "candidates working in IITM-RP, on a case-by-case basis. External Candidates"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:27.266Z"
+        "checkedAt": "2026-12-24T11:53:10.624Z"
       },
       {
         "id": "16e2bd8e202230522ca4b8bc",
@@ -3599,7 +3902,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:28.683Z",
+        "checkedAt": "2026-12-24T11:53:12.166Z",
         "parseError": "No clear programme admission evidence in readable text"
       },
       {
@@ -3622,7 +3925,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:29.391Z",
+        "checkedAt": "2026-12-24T11:53:12.880Z",
         "parseError": "No clear programme admission evidence in readable text"
       }
     ],
@@ -3631,11 +3934,11 @@
     "pdfReaderAvailable": true
   },
   "inst-iit-goa": {
-    "status": "unreachable",
-    "lastChecked": "2026-12-24T11:33:03.468Z",
-    "hash": "6ed014f4e86041bda9119bbad34815ba05df320e0aedb83c70b7d3adff3e003d",
-    "changed": false,
-    "changes": 0,
+    "status": "healthy",
+    "lastChecked": "2026-12-24T11:52:42.521Z",
+    "hash": "51095bd453848012456925a14043d4fb0c0ad0c775f330d347933c25d951fad4",
+    "changed": true,
+    "changes": 1,
     "discoveredLinks": [
       {
         "url": "https://iitgoa.ac.in/phd-admissions/",
@@ -3775,10 +4078,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:07:00.726Z",
-        "parseError": "fetch failed",
-        "stale": true,
-        "lastAttempt": "2026-12-24T11:33:03.468Z"
+        "checkedAt": "2026-12-24T11:52:55.493Z",
+        "parseError": "fetch failed"
       },
       {
         "id": "abe0b0da1e05b704412bc94d",
@@ -3816,20 +4117,21 @@
         ],
         "checkedAt": "2026-12-24T11:07:03.472Z",
         "stale": true,
-        "lastAttempt": "2026-12-24T11:33:03.468Z"
+        "lastAttempt": "2026-12-24T11:52:42.521Z",
+        "parseError": "fetch failed"
       },
       {
-        "id": "0db6c3a62af399f7f997522e",
+        "id": "772d1ef339e847b3ad578e14",
         "institution": "IIT Goa",
         "sourceName": "IIT Goa — official institute website",
         "sourceUrl": "https://iitgoa.ac.in/",
-        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/mtech_Spot-admission-2026.pdf",
-        "title": "SPOT round for admission into M.Tech. program",
-        "kind": "PDF",
+        "noticeUrl": "https://iitgoa.ac.in/master-of-science-by-research-programs/",
+        "title": "M.S. by Research Admission",
+        "kind": "HTML",
         "parseStatus": "link-only",
         "reviewStatus": "Needs verification",
         "programmes": [
-          "M.Tech"
+          "MS Research"
         ],
         "modes": [],
         "departmentEvidence": [],
@@ -3838,105 +4140,20 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:07:13.712Z",
-        "parseError": "fetch failed",
-        "stale": true,
-        "lastAttempt": "2026-12-24T11:33:03.468Z"
-      },
-      {
-        "id": "4a029a7108e116e5bb46c47e",
-        "institution": "IIT Goa",
-        "sourceName": "IIT Goa — official institute website",
-        "sourceUrl": "https://iitgoa.ac.in/",
-        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Advertisement_Spot-admission-2026-Round-II.pdf",
-        "title": "SPOT round for admission into M.Tech. program (Phase-II)",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [
-          "2.​ Additionally, for the M.Tech in EE program, the following category-wise GATE-score cutoff",
-          "a.​ UR: GATE score should be greater than or equal to 471 for Gender Neutral seats."
-        ],
-        "eligibilityEvidence": [
-          "ONLINE SPOT ADMISSIONS TO THE M. TECH PROGRAM",
-          "ME (DM) 1 0 2 0 1 4",
-          "ME (FT) 1 1 1+1* 1 0 5",
-          "Spot Admission and Eligibility Requirements:",
-          "1.​ Only the candidates that satisfy both criteria A and B below are ELIGIBLE for ‘the Spot",
-          "A: Candidates who have applied for M.Tech. Program at IIT Goa (i.e., candidate having IIT",
-          "2.​ Additionally, for the M.Tech in EE program, the following category-wise GATE-score cutoff",
-          "needs to be met for eligibility in the spot round:"
-        ],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:07:16.077Z",
-        "stale": true,
-        "lastAttempt": "2026-12-24T11:33:03.468Z"
-      },
-      {
-        "id": "6ecabff8507fddff32840c4c",
-        "institution": "IIT Goa",
-        "sourceName": "IIT Goa — official institute website",
-        "sourceUrl": "https://iitgoa.ac.in/",
-        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Admission-Brochure-M.Tech_.-1.pdf",
-        "title": "Admission Brochure for 2026-27",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:07:16.077Z",
-        "parseError": "Queued for future scan or manual review",
-        "stale": true,
-        "lastAttempt": "2026-12-24T11:33:03.468Z"
-      },
-      {
-        "id": "357e4fef98b10bbd1e1cc234",
-        "institution": "IIT Goa",
-        "sourceName": "IIT Goa — official institute website",
-        "sourceUrl": "https://iitgoa.ac.in/",
-        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Admission-Brochure-M.Tech_.-2026.pdf",
-        "title": "Important Information Related to Admission",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:07:16.077Z",
-        "parseError": "Queued for future scan or manual review",
-        "stale": true,
-        "lastAttempt": "2026-12-24T11:33:03.468Z"
+        "checkedAt": "2026-12-24T11:53:16.482Z",
+        "parseError": "fetch failed"
       }
     ],
-    "checkedChildren": 4,
+    "checkedChildren": 3,
     "pdfFailures": 0,
-    "pdfReaderAvailable": true,
-    "error": "fetch failed"
+    "pdfReaderAvailable": true
   },
   "inst-iit-palakkad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:29.396Z",
-    "hash": "45bedbed8a456b6dab2d995004960e91065350cc7acfbda5ee784b31536983eb",
+    "lastChecked": "2026-12-24T11:53:10.051Z",
+    "hash": "c0c4f208b2fe166f2dfb3d06b320343cc868558f2c57b02d9c15b0fc718f6de8",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://iitpkd.ac.in/notifications/notification-ms-research-phd-admissions-january-2027",
@@ -4096,7 +4313,7 @@
             "url": "https://facap.iitpkd.ac.in/"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:33.543Z"
+        "checkedAt": "2026-12-24T11:53:13.865Z"
       },
       {
         "id": "44c955e00028c607ca3562ea",
@@ -4145,7 +4362,7 @@
             "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQifMUgo4Plbt939vH72YSn-aLTq8ee_4IzjYDsGAZk1Yvzg/viewform?usp=sf_link"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:40.483Z"
+        "checkedAt": "2026-12-24T11:53:18.501Z"
       }
     ],
     "checkedChildren": 4,
@@ -4154,7 +4371,7 @@
   },
   "inst-iit-patna": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:34.370Z",
+    "lastChecked": "2026-12-24T11:53:12.899Z",
     "hash": "7de9ffdf609da8545f477fe47d8ed8529c9e56e98167fbb59963549c4c9fa0e4",
     "changed": false,
     "changes": 0,
@@ -4175,10 +4392,10 @@
   },
   "inst-iit-roorkee": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:36.380Z",
-    "hash": "590adb7f16528c487ffdfd570086e536424140f50e6df8e1a5e0b06ac641ddac",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T11:53:15.072Z",
+    "hash": "2cf009c58244e7f2a55061baba7ca782ac7f721b664e3331ef3d490e24d0b790",
+    "changed": true,
+    "changes": 1,
     "discoveredLinks": [
       {
         "url": "https://iitr.ac.in/Academics/Admission%20To%20Doctoral%20Programmes.html",
@@ -4265,7 +4482,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:39.175Z"
+        "checkedAt": "2026-12-24T11:53:18.389Z"
       }
     ],
     "checkedChildren": 1,
@@ -4274,7 +4491,7 @@
   },
   "inst-dr-b-r-ambedkar-nit-jalandhar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:39.182Z",
+    "lastChecked": "2026-12-24T11:53:18.399Z",
     "hash": "fb01f7188e8380fc3edfb8aa0493cad73667c0b5b6bb6ed8de8116266777032f",
     "changed": false,
     "changes": 0,
@@ -4301,10 +4518,10 @@
   },
   "inst-manit-bhopal": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:40.487Z",
-    "hash": "e67e19527ef282c367c098115d26661e94ee20e229a1e74bca1b943ffec32528",
+    "lastChecked": "2026-12-24T11:53:18.506Z",
+    "hash": "cd14839c9aaa0fb52d43d07e5857f19d120ce6d8d87789e96c03fecf8472d995",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.manit.ac.in/sites/default/files/addmissionsection/Design_Ph.D%20_FT_PT_Admission_Brochure.pdf",
@@ -4615,7 +4832,7 @@
           "B) Part Time (PT)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:43.157Z"
+        "checkedAt": "2026-12-24T11:53:20.958Z"
       },
       {
         "id": "900f8b91c4123c764eb31724",
@@ -4693,54 +4910,7 @@
           "any other academic program in India or abroad and shall not be a full-time or"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:43.706Z"
-      },
-      {
-        "id": "67c57a84ffae55ce65a1eab7",
-        "institution": "MANIT Bhopal",
-        "sourceName": "MANIT Bhopal — official institute website",
-        "sourceUrl": "https://www.manit.ac.in/",
-        "noticeUrl": "https://www.manit.ac.in/sites/default/files/addmissionsection/Ph.D_PT_Mechanical_List_2026.pdf",
-        "title": "Ph.D. (PT) Mechanical Engg. Provisionally Selected Candidate List , Admission Notice & Information related to CSE Deptt. Candidates for Admission July 2026",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time",
-          "Sponsored"
-        ],
-        "departmentEvidence": [
-          "ovisionally Selected Candidate List , Admission Notice & Information related to CSE Deptt. Candidates for Admission July 2026",
-          "The Provisionally selected Ph.D. Part Time list of Computer Science"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [
-          "4. GATE/NET Score card.",
-          "5. GATE/NET Score (for Full Time Candidates)"
-        ],
-        "eligibilityEvidence": [
-          "Engineering will be uploaded upto 29.06.2026 at 05:30 PM.",
-          "Note: - Admission for full-time and part-time courses will be scheduled above",
-          "Admission to be",
-          "along with recent Admission to be",
-          "8. Medical examination will be done at the Institute by Institute Medical Officer of MANIT,",
-          "9. Certificate from the Employer for Part time/Executive Ph.D Candidates to be issued on",
-          "Employer’s Letter Head. Annexure - G",
-          "(TO BE FILLED BY Ph.D. CANDIDATE - with Fellowship)"
-        ],
-        "modeEvidence": [
-          "Subject:- Provisional List of Selected candidate for (Part Time ) Ph.D. Admission",
-          "ii) Entrance exam &Personal Interview for Ph.D. admission Full Time & Part Time",
-          "The Provisionally selected Ph.D. Part Time list of Computer Science",
-          "Selected Candidate in Part Time – Without Fellowship (Applied Category B1, B2, B3, B4)",
-          "Applied Category B3 PT-Sponsored (Without Institute Fellowship)"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z"
+        "checkedAt": "2026-12-24T11:53:21.460Z"
       },
       {
         "id": "0e9afceb25ed7ab6eb28a36e",
@@ -4762,32 +4932,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "5a562bcf941fea32df304598",
-        "institution": "MANIT Bhopal",
-        "sourceName": "MANIT Bhopal — official institute website",
-        "sourceUrl": "https://www.manit.ac.in/",
-        "noticeUrl": "https://www.manit.ac.in/sites/default/files/addmissionsection/PH.D_Eligible_list_and_Notice_2026.pdf",
-        "title": "Ph.D. Provisionally Selected Candidate List & Admission Notice for Ph.D. (Full / Part Time) July 2026",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Part-time"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z",
+        "checkedAt": "2026-12-24T11:53:22.654Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -4813,7 +4958,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z",
+        "checkedAt": "2026-12-24T11:53:22.654Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -4839,7 +4984,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z",
+        "checkedAt": "2026-12-24T11:53:22.654Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -4862,7 +5007,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z",
+        "checkedAt": "2026-12-24T11:53:22.654Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -4885,7 +5030,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.789Z",
+        "checkedAt": "2026-12-24T11:53:22.654Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -4895,14 +5040,14 @@
   },
   "inst-iit-tirupati": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:33:36.893Z",
+    "lastChecked": "2026-12-24T11:53:16.516Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-iit-mandi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:20.002Z",
+    "lastChecked": "2026-12-24T11:53:06.489Z",
     "hash": "5ed81dde6858f74a3977449ccdb4d7f2f74445eed9a248ccacacf2c0a0807b40",
     "changed": false,
     "changes": 0,
@@ -5079,124 +5224,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:32.326Z",
+        "checkedAt": "2026-12-24T11:53:18.981Z",
         "parseError": "fetch failed"
-      },
-      {
-        "id": "8d97e73f9e2f22561e19f6d3",
-        "institution": "IIT Mandi",
-        "sourceName": "IIT Mandi — official institute website",
-        "sourceUrl": "https://www.iitmandi.ac.in/",
-        "noticeUrl": "http://iitmandi.ac.in/pdf/admissions/SOM_MS_R_PhD_2026_27.pdf",
-        "title": "MS(Research) and PhD Admission for AY 2026-27,Final Selection Announcement -School of Management.",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "MS Research"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:42.811Z",
-        "parseError": "fetch failed"
-      },
-      {
-        "id": "5509daab9a3a7035f11e0b0d",
-        "institution": "IIT Mandi",
-        "sourceName": "IIT Mandi — official institute website",
-        "sourceUrl": "https://www.iitmandi.ac.in/",
-        "noticeUrl": "http://iitmandi.ac.in/pdf/admissions/Result_Ph.D_%20Mathematics_Selected.pdf",
-        "title": "List of candidates provisionally selected for Ph.D. admission in the School of Mathematics & Statistics program during EVEN Semester - Academic Year 2026-27-School of Mathematical & Statistical Sciences.",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:53.298Z",
-        "parseError": "fetch failed"
-      },
-      {
-        "id": "58947342f4c17314cab3cea7",
-        "institution": "IIT Mandi",
-        "sourceName": "IIT Mandi — official institute website",
-        "sourceUrl": "https://www.iitmandi.ac.in/",
-        "noticeUrl": "http://iitmandi.ac.in/pdf/admissions/SPS_2026_27_result.pdf",
-        "title": "List of Provisionally Selected Candidates for Admission in PhD Physics (Even Semester 2026-27)-School of Physical Sciences.",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:53.299Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "2266e9e59e45d480c2e4a922",
-        "institution": "IIT Mandi",
-        "sourceName": "IIT Mandi — official institute website",
-        "sourceUrl": "https://www.iitmandi.ac.in/",
-        "noticeUrl": "http://iitmandi.ac.in/pdf/admissions/Final_Result_PhD_Regular_January_2027.pdf",
-        "title": "List of Selected Candidates for the Ph.D. Programme (Regular Mode)-School of Humanities and Social Sciences (SHSS).",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:53.299Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "c8c7742c04e8861fe1661098",
-        "institution": "IIT Mandi",
-        "sourceName": "IIT Mandi — official institute website",
-        "sourceUrl": "https://www.iitmandi.ac.in/",
-        "noticeUrl": "http://iitmandi.ac.in/pdf/admissions/PhD_Chemistry_Selection_Final_Result_2026_EVEN_Sem.pdf",
-        "title": "List of candidates selected for admission in Ph.D. (Chemistry) program during EVEN Semester - Academic Year 2026-27-School of Chemical Sciences.",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:53.299Z",
-        "parseError": "Queued for future scan or manual review"
       },
       {
         "id": "ae1aae044e8bf45f08edfe34",
@@ -5219,7 +5248,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:53.299Z",
+        "checkedAt": "2026-12-24T11:53:39.979Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -5229,10 +5258,10 @@
   },
   "inst-mnit-jaipur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:41.557Z",
-    "hash": "a12ba94d90e96457ea607ec88af2d5bf777b71cbd0f6dd827b5cb03b6144f0b9",
+    "lastChecked": "2026-12-24T11:53:20.942Z",
+    "hash": "0d9d651466c41c05f8220d893615d6762cfdd13862c2c3ec0f778e6ff92cb70c",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://mnit.ac.in/news/news.php?newsid=Q6qE2Q==",
@@ -5311,80 +5340,6 @@
     "dateMentions": [],
     "candidates": [
       {
-        "id": "8af966f8c283735b067c64a0",
-        "institution": "MNIT Jaipur",
-        "sourceName": "MNIT Jaipur — official institute website",
-        "sourceUrl": "https://mnit.ac.in/",
-        "noticeUrl": "https://mnit.ac.in/news/news?newsid=Q6qE2Q==",
-        "title": "List of candidates provisionally selected for Admission in Ph.D. Programme Even Semester 2026-27",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:44.469Z"
-      },
-      {
-        "id": "1b6826776ca146a1f988d435",
-        "institution": "MNIT Jaipur",
-        "sourceName": "MNIT Jaipur — official institute website",
-        "sourceUrl": "https://mnit.ac.in/",
-        "noticeUrl": "https://mnit.ac.in/cms/uploads/2026/12/Provselected_for_Admission_in_Ph.D_._Programme_Even_Semester_2026-27_.pdf",
-        "title": "List of candidates provisionally selected for Ph.D. Admission Even Semester 2026-27",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "M.Tech"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time"
-        ],
-        "departmentEvidence": [
-          "COMPUTER SCIENCE Dr. Satyendra Singh",
-          "COMPUTER SCIENCE",
-          "COMPUTER SCIENCE Dr. Arka Prokash NOC required at the time"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [
-          "8 PHD/2026/7626 AYUSHI Full Time ENERGY AND Dr. Amartya Chowdhury NO YES NET-JRF",
-          "12 PHD/2026/7518 MAYANK BHARDWAJ Full Time Dr. Vikas Kumar Sangal NO YES NET-JRF",
-          "17 PHD/2026/7344 DEEPAK SINGH Full Time CHEMISTRY Dr. Meena Nemiwal NO YES NET-JRF",
-          "18 PHD/2026/7354 SHIVANI MEENA Full Time CHEMISTRY Dr. Manviri Rani NO YES NET-JRF",
-          "PG with GATE",
-          "54 PHD/2026/7828 Full Time Dr. Preeti Bhatt NO YES NET-JRF"
-        ],
-        "eligibilityEvidence": [
-          "ENGINEERING be submitted",
-          "ROHIT MANISHKUMAR CHEMICAL NOC required at the time",
-          "KRISHNA KUMAR NOC required at the time",
-          "NOC required at the time",
-          "HD/2026/7466 SAURABH ALNEWAR Part Time CIVIL ENGINEERING Dr. Ruchi Sharma NO NO M.E./M.Tech. from AIU,",
-          "COMPUTER SCIENCE Dr. Arka Prokash NOC required at the time",
-          "COMPUTER SCIENCE Dr. Nand Kumar NOC required at the time",
-          "COMPUTER SCIENCE NOC required at the time"
-        ],
-        "modeEvidence": [
-          "1 PHD/2026/7018 NEHA SAXENA Full Time Prof. Satish Pipralia Dr. Gireendra Kumar YES NO",
-          "2 PHD/2026/7550 MANISH SUTHAR Full Time Dr. Yash Kumar Mittal YES NO",
-          "3 PHD/2026/7041 VIPUL KUMAR PALI Full Time ENERGY AND Dr. Parul Mathuria YES NO",
-          "4 PHD/2026/7184 NEHA BAGRI Full Time ENERGY AND Dr. Vivekanand YES NO",
-          "5 PHD/2026/7816 Full Time ENERGY AND Dr. Kapil Pareek YES NO"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:45.655Z"
-      },
-      {
         "id": "0ee467906ea99f3718cc67a6",
         "institution": "MNIT Jaipur",
         "sourceName": "MNIT Jaipur — official institute website",
@@ -5433,7 +5388,7 @@
           "residing for the last two years (For part-time course applicants only)."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:46.142Z"
+        "checkedAt": "2026-12-24T11:53:26.828Z"
       }
     ],
     "checkedChildren": 4,
@@ -5442,7 +5397,7 @@
   },
   "inst-nit-andhra-pradesh": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:47.309Z",
+    "lastChecked": "2026-12-24T11:53:26.999Z",
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "changed": false,
     "changes": 0,
@@ -5456,7 +5411,7 @@
   },
   "inst-mnnit-allahabad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:44.795Z",
+    "lastChecked": "2026-12-24T11:53:22.661Z",
     "hash": "f5858b5a0ca4c156d3673eb8a77dbee50d89549af04d63ca962acaa750f0f72a",
     "changed": false,
     "changes": 0,
@@ -5609,7 +5564,7 @@
   },
   "iitk-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:22.872Z",
+    "lastChecked": "2026-12-24T11:53:06.569Z",
     "hash": "ce27a0050a3681e488a1f13be5d4bb99cb363072a24234b236380bbb9ccbdae5",
     "changed": false,
     "changes": 0,
@@ -5712,7 +5667,7 @@
           "for its academic rigor and excellence and cutting edge research with several sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:24.119Z"
+        "checkedAt": "2026-12-24T11:53:07.862Z"
       },
       {
         "id": "1cfd142f43bbd9f2f6038171",
@@ -5722,20 +5677,39 @@
         "noticeUrl": "https://www.cse.iitk.ac.in/users/admissions/phd/",
         "title": "PhD",
         "kind": "HTML",
-        "parseStatus": "link-only",
+        "parseStatus": "parsed",
         "reviewStatus": "Needs verification",
         "programmes": [
-          "PhD"
+          "PhD",
+          "M.Tech"
         ],
-        "modes": [],
-        "departmentEvidence": [],
+        "modes": [
+          "Part-time",
+          "Sponsored"
+        ],
+        "departmentEvidence": [
+          "ete application along with the required testimonials to the departments at dpgc@cse.iitk.ac.in (CC: admissions@cse.iitk.ac.in).",
+          "Walk-in candidates have to visit the CSE department at the IIT Kanpur campus to undergo the selection process."
+        ],
         "dateEvidence": [],
         "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
+        "eligibilityEvidence": [
+          "Science. Admission to PhD is open to candidates holding MTech/ME degree or equivalent.",
+          "Outstanding candidates with strong CS background and having BTech/BE or equivalent",
+          "Excellent candidatures among the Ph.D. applicants may also be entitled for the prestigious Google, IBM, MSR, Qualcomm, TCS, Visvesvaraya etc. PhD scheme. For more information, visit https://phd.dic.gov.in/ .",
+          "Minimum Eligibility Requirements",
+          "Admission to the PhD program is open to candidates with an MTech/ME degree or equivalent in any discipline. However, candidates without a master's degree may also be considered provided they have a strong CS background, as well as a BTech/BE or equivalent degree in any discipline or an M.",
+          "Institute minimum eligibility requirements click here .",
+          "Eligibility requirements for Sponsored candidate click here .",
+          "Eligibility requirements for Part-Time candidate click here ."
+        ],
+        "modeEvidence": [
+          "Institute funded/Sponsored/Part-Time",
+          "Eligibility requirements for Sponsored candidate click here .",
+          "Eligibility requirements for Part-Time candidate click here ."
+        ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:34.324Z",
-        "parseError": "fetch failed"
+        "checkedAt": "2026-12-24T11:53:09.093Z"
       },
       {
         "id": "fa0620631666b5e88fc50d7f",
@@ -5786,14 +5760,14 @@
           "The shortlisting for admission written test and a programming test to the MTech sponsored program is currently prepared based on eligibility requirements."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:35.602Z"
+        "checkedAt": "2026-12-24T11:53:10.046Z"
       },
       {
-        "id": "45e1ac069ccdc54d1002bf5d",
+        "id": "9a163a5d9e9e4edfdaa8a3d5",
         "institution": "IIT Kanpur",
         "sourceName": "IIT Kanpur — CSE postgraduate admissions",
         "sourceUrl": "https://www.cse.iitk.ac.in/users/admissions/index.html",
-        "noticeUrl": "https://www.cse.iitk.ac.in/users/admissions/mtech/syllabus.html",
+        "noticeUrl": "https://www.cse.iitk.ac.in/users/admissions/phd/syllabus.html",
         "title": "written",
         "kind": "HTML",
         "parseStatus": "link-only",
@@ -5806,28 +5780,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:36.652Z",
-        "parseError": "HTTP 404"
-      },
-      {
-        "id": "41a19fd5364a7eee4bb81bb6",
-        "institution": "IIT Kanpur",
-        "sourceName": "IIT Kanpur — CSE postgraduate admissions",
-        "sourceUrl": "https://www.cse.iitk.ac.in/users/admissions/index.html",
-        "noticeUrl": "https://www.cse.iitk.ac.in/users/admissions/mtech/programming.html",
-        "title": "programming",
-        "kind": "HTML",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:36.889Z",
+        "checkedAt": "2026-12-24T11:53:09.805Z",
         "parseError": "HTTP 404"
       }
     ],
@@ -5837,7 +5790,7 @@
   },
   "inst-nit-delhi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:51.737Z",
+    "lastChecked": "2026-12-24T11:53:30.487Z",
     "hash": "5439206b3d58e32c2b2dda0b5888ddcf76110c8aa47c560261ac1fce3a0c82e7",
     "changed": false,
     "changes": 0,
@@ -5930,10 +5883,10 @@
   },
   "inst-nit-agartala": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:46.698Z",
-    "hash": "26c6c8e380d39310a0f0fa352c51cf1192e41a3e90ced3f6f5f83a5cf0f2e4cf",
+    "lastChecked": "2026-12-24T11:53:26.945Z",
+    "hash": "8e467a154a5f58074465c16d83df8689f590ce299dd118e7da76f390fbc26141",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nita.ac.in/Notice_21-12-2026_Shortlisted-PhD-Jan-2027_admin.pdf",
@@ -6114,28 +6067,6 @@
     "dateMentions": [],
     "candidates": [
       {
-        "id": "a9ec1c8dbe83abc02454b5d1",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://www.nita.ac.in/Notice_21-12-2026_Shortlisted-PhD-Jan-2027_admin.pdf",
-        "title": "List of selected candidates for the provisional admission in Ph.D programme for January-June 2027 academic session at NIT Agartala.",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:49.931Z"
-      },
-      {
         "id": "d4813d6803bc37b890fd462e",
         "institution": "NIT Agartala",
         "sourceName": "NIT Agartala — official institute website",
@@ -6172,145 +6103,7 @@
           "visionally for admission in M.Tech programme for 2026-27 academic session under sponsored category."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:50.171Z"
-      },
-      {
-        "id": "1c0e8a97af090fdf03d577ce",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://nita.ac.in/SN_09-09-2026_Corrigendum-Sponsored-Sept2026_admin.pdf",
-        "title": "List of the candidates provisionally selected for admission in M.Tech programme for 2024-25 academic session under Non-CCMT category against the vacant seats.",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.520Z"
-      },
-      {
-        "id": "7897155f30114080fff40a90",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://nita.ac.in/SN_31-08-2026_SelectedList-Mtech-Sponsored-Aug2026_admin.pdf",
-        "title": "List of candidates selected provisionally for admission in M.Tech programme for 2026-27 academic session under sponsored category.",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [
-          "Sponsored"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z"
-      },
-      {
-        "id": "884b45eb5c0bbbafcfd191df",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://nita.ac.in/SN_27-08-2026_SelectedList-NonCCMT-NonCCMN-2026_admin.pdf",
-        "title": "List of the candidates provisionally selected for admission in M.Tech & M.Sc programme for 2026-27 academic session under Non-CCMT and Non-CCMN category against the vacant seats.",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "9de7c9ecb12e9ca26c16e25e",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://nita.ac.in/SN_12-08-2026_Addendum-NonCCMT-NonCCMN-Aug2026_admin.pdf",
-        "title": "Addendum to the notification for provisionally shortlisted candidates for admission in M. Tech and M.Sc programme against vacant seats, if any, after admission through CCMT and CCMN- 2026, for the academic session 2026-2",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "07c85201b35b4577008e1b8e",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://nita.ac.in/SN_07-08-2026_Shortlisted-NonCCMT-NonCCMN-Aug2026_admin.pdf",
-        "title": "List of provisionally shortlisted candidates for online test and interview for admission in M. Tech and M.Sc programme against vacant seats, if any, after admission through CCMT and CCMN- 2026, for the academic session 2",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "f510e37d2baa5ebdfb5121ef",
-        "institution": "NIT Agartala",
-        "sourceName": "NIT Agartala — official institute website",
-        "sourceUrl": "https://www.nita.ac.in/",
-        "noticeUrl": "https://www.nita.ac.in/Student_Notifications/PG%20Programme/ShortlistedCandidates_NonCCMT_NonCCMNJuly2025.pdf",
-        "title": "Publication of provisionally shortlisted candidates for online test and interview for admission in M.Tech and M.Sc programme against vacant seats, if any, after admission through CCMT and CCMN-2025, for the academic sess",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:30.569Z"
       },
       {
         "id": "cc6681e3862e41f252620b93",
@@ -6332,7 +6125,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z",
+        "checkedAt": "2026-12-24T11:53:32.078Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -6355,7 +6148,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.732Z",
+        "checkedAt": "2026-12-24T11:53:32.078Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -6365,10 +6158,10 @@
   },
   "inst-nit-arunachal-pradesh": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:48.350Z",
-    "hash": "e8f5f2426972315e71bf24aa28629f4c8cd1d71ea1974ea5a1bc6e01381f16c8",
+    "lastChecked": "2026-12-24T11:53:27.522Z",
+    "hash": "5d579b6af217f59ee9a7c5b9bbecc64fc58bfd7cf8465087a6e6ed7f87786530",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nitap.ac.in/notices/provisionally-shortlisted-candidates-for-the-phd-2027-jan-june-written-exam-and-interview/",
@@ -6478,30 +6271,6 @@
     ],
     "candidates": [
       {
-        "id": "977819dffde4a49ba45ea370",
-        "institution": "NIT Arunachal Pradesh",
-        "sourceName": "NIT Arunachal Pradesh — official institute website",
-        "sourceUrl": "https://www.nitap.ac.in/",
-        "noticeUrl": "https://www.nitap.ac.in/notices/provisionally-shortlisted-candidates-for-the-phd-2027-jan-june-written-exam-and-interview/",
-        "title": "Dec 21 2026 List of Provisionally Shortlisted Candidates for the Ph.D. Admission Process (January–June 2027): Written Test and Interview New",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [
-          "Dept. of Computer Science and Engineering"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.351Z"
-      },
-      {
         "id": "e6006a98fba21a6d78657eac",
         "institution": "NIT Arunachal Pradesh",
         "sourceName": "NIT Arunachal Pradesh — official institute website",
@@ -6521,7 +6290,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.723Z"
+        "checkedAt": "2026-12-24T11:53:29.774Z"
       },
       {
         "id": "382cba570248413679326e1d",
@@ -6599,7 +6368,7 @@
           ") Biomedical engineering, phytochemistry, drug Biotechnology or relevant field *Part Time"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.840Z"
+        "checkedAt": "2026-12-24T11:53:29.906Z"
       }
     ],
     "checkedChildren": 4,
@@ -6608,7 +6377,7 @@
   },
   "inst-nit-calicut": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:49.578Z",
+    "lastChecked": "2026-12-24T11:53:27.946Z",
     "hash": "48f8f943d504ed8a3442745274f413883dd8bfb75552f0ca93fc2b6a2574ed0b",
     "changed": false,
     "changes": 0,
@@ -6699,125 +6468,7 @@
             "url": "https://research.nitc.ac.in/login"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:51.197Z"
-      },
-      {
-        "id": "b89486da08f82fa775d08a8b",
-        "institution": "NIT Calicut",
-        "sourceName": "NIT Calicut — official institute website",
-        "sourceUrl": "https://nitc.ac.in/",
-        "noticeUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__ae7e3891-220f-47d5-b2cb-119ca1a3eccf_.pdf",
-        "title": "Addendum to the List of Selected Candidates for the Provisional Admission - Ph.D Winter Semester (December) Admissions 2026-27",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "External"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:51.935Z"
-      },
-      {
-        "id": "de266bc98f00ce5e342c19de",
-        "institution": "NIT Calicut",
-        "sourceName": "NIT Calicut — official institute website",
-        "sourceUrl": "https://nitc.ac.in/",
-        "noticeUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__5e396e0b-1fd8-412d-ad6c-9eb3bf7084c4_.pdf",
-        "title": "Important Instructions for Provisionally Selected Candidates - Ph.D Winter Semester (December) Admissions 2026-27",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Full-time",
-          "Sponsored",
-          "External"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2026-12-16",
-            "asPublished": "16 December 2026",
-            "evidence": "Physical Reporting and Document Verification Candidates must report in person on 16 December 2026 as per the schedule and bring the following",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "5. GATE / UGC / CSIR / KSCSTE / NBHM / NET / INSPIRE or any other Government Scheme I (If applicable)"
-        ],
-        "eligibilityEvidence": [
-          "2. Physical reporting and admission of the selected candidates will be conducted as per the",
-          "3. Email communication regarding admission procedures will be sent to the selected candidates.",
-          "satisfying the minimum eligibility criteria and all other requirements prescribed for Ph.D.",
-          "regard will be communicated to the selected candidates via email from support-ims@nitc.ac.in",
-          "6. Certificate for Economically Weaker Sections (EWS), if applicable, has to be issued by a",
-          "2026). The financial year shown in the EWS certificate should be 2025-26 and the year of validity",
-          "should be 2026-27.",
-          "7. Community Certificate, in the case of OBC candidate, if applicable, has to be issued by a"
-        ],
-        "modeEvidence": [
-          "Category: Full Time",
-          "Category: Full Time Self Sponsored, Other Sponsored (Industry /Organization/ Educational"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z"
-      },
-      {
-        "id": "b5ec31c0eefc4adbe182afd2",
-        "institution": "NIT Calicut",
-        "sourceName": "NIT Calicut — official institute website",
-        "sourceUrl": "https://nitc.ac.in/",
-        "noticeUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__4755ea3f-9432-494b-9798-9c8b9e3b5f1d_.pdf",
-        "title": "List of Selected Candidates for the Provisional Admission - Ph.D Winter Semester (December) Admissions 2026-27",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "3814c4cde663af0d00f3ffb5",
-        "institution": "NIT Calicut",
-        "sourceName": "NIT Calicut — official institute website",
-        "sourceUrl": "https://nitc.ac.in/",
-        "noticeUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__251d2114-47a0-42c0-b15c-4d5fa32a3580_.pdf",
-        "title": "Corrigendum to the List of Shortlisted Candidates for the Selection Process – Ph.D. Winter Semester (December) Admissions 2026–27",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:29.510Z"
       },
       {
         "id": "26a398886e2c655639d4a33f",
@@ -6839,7 +6490,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z",
+        "checkedAt": "2026-12-24T11:53:30.735Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -6862,53 +6513,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "1c169976f1e4d23e6b0e7137",
-        "institution": "NIT Calicut",
-        "sourceName": "NIT Calicut — official institute website",
-        "sourceUrl": "https://nitc.ac.in/",
-        "noticeUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__7d9e5365-2c11-4047-b534-2bd7120e5c9e_.pdf",
-        "title": "List of Shortlisted Candidates for the Ph.D. Selection Process – Winter Semester (December) 2026–27",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "792bfc9cad237c2510126143",
-        "institution": "NIT Calicut",
-        "sourceName": "NIT Calicut — official institute website",
-        "sourceUrl": "https://nitc.ac.in/",
-        "noticeUrl": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__21a73c72-9df6-406d-88eb-354311eb633d_.pdf",
-        "title": "Revised Tentative Schedule for the Selection Process – Ph.D. Winter Semester (December) 2026–27",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:52.438Z",
+        "checkedAt": "2026-12-24T11:53:30.735Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -6918,7 +6523,7 @@
   },
   "inst-nit-jamshedpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:53.303Z",
+    "lastChecked": "2026-12-24T11:53:37.769Z",
     "hash": "520279d4fa4a0405f0784d1de0e0941062a8efe4bced1e68ca2984574da2014a",
     "changed": false,
     "changes": 0,
@@ -6932,7 +6537,7 @@
   },
   "inst-nit-durgapur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:52.207Z",
+    "lastChecked": "2026-12-24T11:53:31.017Z",
     "hash": "4872eeedd3db0dea0e0f83be11b248cbab63305f7a37cd3295f69056deba2a24",
     "changed": false,
     "changes": 0,
@@ -7077,7 +6682,7 @@
           "For part time PhD Candidate:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:56.488Z"
+        "checkedAt": "2026-12-24T11:53:35.022Z"
       },
       {
         "id": "0e642405ff2fffb6d1af52d1",
@@ -7148,7 +6753,7 @@
           " Category-C: Regular Research Scholar working in Externally Funded Sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:58.680Z"
+        "checkedAt": "2026-12-24T11:53:37.158Z"
       },
       {
         "id": "947c713a7c4f9d12bca9fb56",
@@ -7219,7 +6824,7 @@
           " Category-C: Regular Research Scholar working in Externally Funded Sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:59.275Z"
+        "checkedAt": "2026-12-24T11:53:37.764Z"
       },
       {
         "id": "ffa578efe0631d7202c75f26",
@@ -7243,7 +6848,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:59.275Z",
+        "checkedAt": "2026-12-24T11:53:37.764Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -7253,7 +6858,7 @@
   },
   "inst-nit-goa": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:52.719Z",
+    "lastChecked": "2026-12-24T11:53:31.770Z",
     "hash": "5eaa0e65edda073f8184f446b5362edb7f860c24c3ed3b1c8da257687905171d",
     "changed": false,
     "changes": 0,
@@ -7474,133 +7079,6 @@
     ],
     "candidates": [
       {
-        "id": "b992a92a2c88887eb7375c8b",
-        "institution": "NIT Goa",
-        "sourceName": "NIT Goa — official institute website",
-        "sourceUrl": "https://nitgoa.ac.in/",
-        "noticeUrl": "https://nitgoa.ac.in/uploads/PhD%20Selected%20Candidates_26-27_January%20session-23dec2026.pdf",
-        "title": "Results of Ph.D. Admissions AY: 2026-27 (Jan-2027 Session)",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time",
-          "Sponsored"
-        ],
-        "departmentEvidence": [
-          "Department of Computer Science and Engineering"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2027-01-04",
-            "asPublished": "4th January 2027",
-            "evidence": "Date of Physical Reporting at NIT Goa : 4th January 2027 (Monday)",
-            "ambiguous": false
-          },
-          {
-            "event": "Application opens",
-            "date": "2027-01-05",
-            "asPublished": "5th January 2027",
-            "evidence": "Semester Start Date : 5th January 2027 (Tuesday)",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "icants who have applied for Full-Time (with Scholarship) but did not submit the GATE/UGC-NET"
-        ],
-        "eligibilityEvidence": [
-          "will be informed to the selected candidates in the offer letter."
-        ],
-        "modeEvidence": [
-          "provisionally selected candidates in the advertised categories namely, Full-Time (with Scholarship)/ Part-",
-          "Time/ Self-Financed/ Sponsored are provided as below.",
-          "Ph.D. Admission (Full Time with Scholarship)",
-          "Ph.D. Admission (Part Time)",
-          "Ph.D. Admission (Sponsored)"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:57.828Z"
-      },
-      {
-        "id": "ea46091a7804a067bb9cec50",
-        "institution": "NIT Goa",
-        "sourceName": "NIT Goa — official institute website",
-        "sourceUrl": "https://nitgoa.ac.in/",
-        "noticeUrl": "https://nitgoa.ac.in/uploads/Shortlisted-Candidates-phd%2026nov2026.pdf",
-        "title": "Shortlisted Candidates for Written test/Interview in Ph.D. Admissions (Jan-2027)",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time",
-          "Sponsored"
-        ],
-        "departmentEvidence": [
-          "DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING",
-          "Science and Information Technology). Also, questions from the research areas may be",
-          "CSE-1 | P a g e"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Written test",
-            "date": "2026-12-17",
-            "asPublished": "17th December 2026",
-            "evidence": "❖ Date of Written Test: 17th December 2026 (Thursday)",
-            "ambiguous": false
-          },
-          {
-            "event": "Written test",
-            "date": "2026-12-18",
-            "asPublished": "18th December 2026",
-            "evidence": "❖ Date of Written Test: 18th December 2026 (Friday)",
-            "ambiguous": false
-          },
-          {
-            "event": "Written test",
-            "date": "2026-12-16",
-            "asPublished": "16th December 2026",
-            "evidence": "❖ Date of Written Test: 16th December 2026 (Wednesday)",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "❖ The written test will be conducted based on the GATE syllabus of CS (Computer",
-          "certificate, GATE/JRF/UGC/NET/CSIR/DST-INSPIRE qualified certificate/NOC/",
-          "GATE/UGC-NET qualifying certificate are shortlisted under Self-Financed Category. The",
-          "❖ The written test will be conducted based on the GATE syllabus of Electronics &",
-          "❖ The written test will be conducted based on the GATE syllabus of EE (Electrical",
-          "❖ The written test will be conducted based on the GATE syllabus of ME (Mechanical"
-        ],
-        "eligibilityEvidence": [
-          "❖ The written test will be conducted based on the GATE syllabus of CS (Computer",
-          "cience and Information Technology). Also, questions from the research areas may be",
-          "❖ Candidates shortlisted in Written Test will become eligible to attend the interview.",
-          "certificate, GATE/JRF/UGC/NET/CSIR/DST-INSPIRE qualified certificate/NOC/",
-          "documents for all the details specified in the online application form should be",
-          "candidate will not be allowed to appear for the written test. For part-time",
-          "candidates, NOC must be exactly in the Institute format.",
-          "❖ The written test will be conducted based on the GATE syllabus of Electronics &"
-        ],
-        "modeEvidence": [
-          "candidate will not be allowed to appear for the written test. For part-time",
-          "Full-Time (with Scholarship)",
-          "Part-Time",
-          "*NOTE: Applicants who have applied for Full-Time (with Scholarship) but did not submit the",
-          "Sponsored"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:58.807Z"
-      },
-      {
         "id": "6df0a38cd633a52f3b2fdf86",
         "institution": "NIT Goa",
         "sourceName": "NIT Goa — official institute website",
@@ -7631,83 +7109,7 @@
             "url": "https://forms.gle/fN39DLHsSRc5hsZq6"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:59.034Z"
-      },
-      {
-        "id": "12fc7b227c4b80fc9bdd0062",
-        "institution": "NIT Goa",
-        "sourceName": "NIT Goa — official institute website",
-        "sourceUrl": "https://nitgoa.ac.in/",
-        "noticeUrl": "https://www.nitgoa.ac.in/uploads/PhD%20Selected%20Candidates_26-27_January%20session-23dec2026.pdf",
-        "title": "Results of Ph.D. Admissions AY: 2026-27 (Jan-2027 Session)",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time",
-          "Sponsored"
-        ],
-        "departmentEvidence": [
-          "Department of Computer Science and Engineering"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2027-01-04",
-            "asPublished": "4th January 2027",
-            "evidence": "Date of Physical Reporting at NIT Goa : 4th January 2027 (Monday)",
-            "ambiguous": false
-          },
-          {
-            "event": "Application opens",
-            "date": "2027-01-05",
-            "asPublished": "5th January 2027",
-            "evidence": "Semester Start Date : 5th January 2027 (Tuesday)",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "icants who have applied for Full-Time (with Scholarship) but did not submit the GATE/UGC-NET"
-        ],
-        "eligibilityEvidence": [
-          "will be informed to the selected candidates in the offer letter."
-        ],
-        "modeEvidence": [
-          "provisionally selected candidates in the advertised categories namely, Full-Time (with Scholarship)/ Part-",
-          "Time/ Self-Financed/ Sponsored are provided as below.",
-          "Ph.D. Admission (Full Time with Scholarship)",
-          "Ph.D. Admission (Part Time)",
-          "Ph.D. Admission (Sponsored)"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:01.614Z"
-      },
-      {
-        "id": "c2d54f20d772387f6c3876b0",
-        "institution": "NIT Goa",
-        "sourceName": "NIT Goa — official institute website",
-        "sourceUrl": "https://nitgoa.ac.in/",
-        "noticeUrl": "https://www.nitgoa.ac.in/uploads/Shortlisted-Candidates-phd%2026nov2026.pdf",
-        "title": "Shortlisted Candidates for Written test/Interview in Ph.D. Admissions (Jan-2027)",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:01.614Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:36.565Z"
       },
       {
         "id": "45ac5a9e8bcaf51230a18330",
@@ -7729,7 +7131,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:01.614Z",
+        "checkedAt": "2026-12-24T11:53:39.304Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -7739,17 +7141,17 @@
   },
   "inst-nit-manipur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:33:59.643Z",
+    "lastChecked": "2026-12-24T11:53:39.984Z",
     "error": "HTTP 403",
     "changed": false,
     "candidates": []
   },
   "inst-nit-hamirpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:52.879Z",
-    "hash": "9003337574181e9dacfa9d17618bef6221ba5aa314a9d09462fc419165141727",
+    "lastChecked": "2026-12-24T11:53:32.083Z",
+    "hash": "6f02913bb0ea6f6e8e6202d7d707d4ceb58a20e76199d2336e670beec420725b",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://nith.ac.in/uploads/files/dec26/phd-admissions2026.pdf",
@@ -7844,60 +7246,17 @@
     ],
     "discoveredLinkCount": 15,
     "dateMentions": [],
-    "candidates": [
-      {
-        "id": "d77a9a6c5ed82216264ce1c2",
-        "institution": "NIT Hamirpur",
-        "sourceName": "NIT Hamirpur — official institute website",
-        "sourceUrl": "https://nith.ac.in/",
-        "noticeUrl": "https://nith.ac.in/uploads/files/dec26/phd-admissions2026.pdf",
-        "title": "List of Provisionally Selected Candidates and Admission Instructions for Ph.D. Admissions of January-2027",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [
-          "3 Shivani Sharma uR FT01A F Computer Science&Hngineerlng",
-          "Computer Science &.Engineering"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2027-01-04",
-            "asPublished": "January 04, 2027",
-            "evidence": "he date for lst-semester registration of provisionally selected candidates in the respective Departments/Centres shall be January 04, 2027. ,",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [],
-        "eligibilityEvidence": [
-          "Suhail Yousouf -UR NOC required as per NIT",
-          "NOC required as per NITHamirpurFormat",
-          "NOC required as per NITHamirpinrFormat",
-          "NOC required as Per NITHamirpurFormat Civil Engineering",
-          "NOC required as per NITHanirpurFormat",
-          "NOC requir.ed as per NITHanirpurFormat",
-          "NOC required as per NIT•HamirpurFormat",
-          "Amit Kumar NOC required as per NIT"
-        ],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:33:58.617Z"
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 3,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "inst-nit-meghalaya": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:59.723Z",
-    "hash": "fbad5b8598e2e175100ed4b39b282e35b15a7db4efc1bc81278a502b87452b96",
+    "lastChecked": "2026-12-24T11:53:40.107Z",
+    "hash": "4cfaad11f5041e455e6c183c5ddb126310eef81aa68467b99901a0ab70ad3fea",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nitm.ac.in/news_details.php?p=1858",
@@ -8000,71 +7359,6 @@
     "dateMentions": [],
     "candidates": [
       {
-        "id": "e490ea7334f6c93464585afe",
-        "institution": "NIT Meghalaya",
-        "sourceName": "NIT Meghalaya — official institute website",
-        "sourceUrl": "https://www.nitm.ac.in/",
-        "noticeUrl": "https://www.nitm.ac.in/news_details.php?p=1858",
-        "title": "Candidates shortlisted for the screening test for admission to the PhD Programme under Full Time & Sponsored (Part Time) Category, Spring 2027 Session",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Full-time",
-          "Part-time",
-          "Sponsored"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [
-          {
-            "event": "Written test",
-            "date": "2027-01-20",
-            "asPublished": "20th January 2027",
-            "evidence": "Written Test (full time only) for all Departments 19th &ndash; 20th January 2027 (11:00 am tentatively)",
-            "ambiguous": false
-          },
-          {
-            "event": "Interview",
-            "date": "2027-01-20",
-            "asPublished": "20th January 2027",
-            "evidence": "Interview (Both full time and part time) for all Departments 19th &ndash; 20th January 2027 (11:00 am tentatively)",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [],
-        "eligibilityEvidence": [
-          "es including the time and room allotted for the written test and interview will be communicated by the concerned department, the same will also be displayed in the notice board placed in front of the administrative block of the Institute. The candidates may also be contacted by email from the concern departme",
-          " time category, only the candidates who have qualified in the written test will be called for the interview. All candidates will have to undergo a document verification process which will be conducted by the concern department. The room allotment for the Document Verification process will be informed by the d",
-          "Candidates must be present as per the allotted date and time. Request for rescheduling the written test or interview date or time will not be entertained.",
-          "(ii) Accommodation will be provided to the shortlisted candidates based on availability and prior information (earliest available Check-in 1 8 th J anuary ). The candidates need to fill the form for accommodation.",
-          "Semester will be starting as per academic calendar and accordingly scholarship of eligible candidates will be processed.",
-          "Admission confirmation must be done by the finally selected candidates within 18th January by paying Institutional fees. Refer the fees structure:",
-          "firmed by the candidate within the said period then waitlisted candidates shall be called for admission as applicable department wise.",
-          "TA/DA will not be paid to the candidates appearing for the written test and Interview."
-        ],
-        "modeEvidence": [
-          "tes shortlisted for the screening test for admission to the PhD Programme under Full Time & Sponsored (Part Time) Category, Spring 2027 Session",
-          "Written Test (full time only) for all Departments",
-          "Interview (Both full time and part time) for all Departments",
-          "For full time category, only the candidates who have qualified in the written test will be called for the interview. All candidates will have to undergo a document verification process which will be conducted by the concern department",
-          "rtificates (caste/EWS/PWD etc), marksheets, NOCs & experience certificates (for part time candidates), ID proof and other relevant documents for producing during the document verification process."
-        ],
-        "applyLinks": [
-          {
-            "title": "Online Common Application Portal",
-            "url": "https://cap.nitm.ac.in/public/index.php"
-          },
-          {
-            "title": "Application-related URL in notice",
-            "url": "https://forms.gle/Z5APsoA3aVUs7CLq9"
-          }
-        ],
-        "checkedAt": "2026-12-24T11:34:01.034Z"
-      },
-      {
         "id": "ff0dfa8b4aaa93cf1326ad43",
         "institution": "NIT Meghalaya",
         "sourceName": "NIT Meghalaya — official institute website",
@@ -8140,7 +7434,7 @@
             "url": "https://forms.gle/Xft5LW1suvPTgovq5"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:01.858Z"
+        "checkedAt": "2026-12-24T11:53:42.356Z"
       }
     ],
     "checkedChildren": 4,
@@ -8149,17 +7443,17 @@
   },
   "inst-nit-nagaland": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:34:01.619Z",
+    "lastChecked": "2026-12-24T11:53:42.365Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-nit-karnataka-surathkal": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:54.387Z",
-    "hash": "a8f944aa01aab1d8eb7e9f0521db160a71c679cd386a392d0258e101bc75770e",
+    "lastChecked": "2026-12-24T11:53:38.750Z",
+    "hash": "48dbaa6190ee43b02fef35d3f9d3cfa8129b51fcc4329ab23b1f344669252c05",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nitk.ac.in/admission-tomtechr--phd--winter-session-2026-27",
@@ -8429,7 +7723,7 @@
             "url": "https://iris.nitk.ac.in/admiss"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:58.306Z"
+        "checkedAt": "2026-12-24T11:53:41.375Z"
       },
       {
         "id": "83de8311f616e99d415f04ea",
@@ -8470,7 +7764,7 @@
             "url": "https://iris.nitk.ac.in/admission/application/login"
           }
         ],
-        "checkedAt": "2026-12-24T11:33:59.571Z"
+        "checkedAt": "2026-12-24T11:53:42.615Z"
       },
       {
         "id": "1b300b8d5cc83812432f7b11",
@@ -8518,168 +7812,7 @@
           "Applicants must have at least 2 years of continuous full-time employment with the sponsoring organisation."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.033Z"
-      },
-      {
-        "id": "512f9a3ae9ffddacda0507a1",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10442/PhD_Selection_List_2026_Visvesvaraya_w_Category_08_12_2026.pdf",
-        "title": "PhD Proivisional Selection List under Visvesvaraya PhD scheme",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "6efb5887748b5879df20eafd",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10433/M.Tech_Research_Selection_List_2026-27_Winter.pdf",
-        "title": "M.Tech(Research) Provisional Selection List",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "b094a8a996f839812fc9c23e",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10434/PHD_Selection_list_2026_winter.pdf",
-        "title": "PhD Provisional Selection List",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "c3bc68a2895440488fb16af4",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10324/20261109150630.pdf",
-        "title": "PhD Shortlisted Candidates in Metullargical & Materials Engineering",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "ab14a6cf056e34e65caada39",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10339/PhD_shortlisted_candidates_for_written_test_and_interview-_Dec_2026.pdf",
-        "title": "PhD Shortlisted candidates in Mechanical Engineering",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "138ce11c3954240faba524cb",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10372/PhD_2026_CV_winter.pdf",
-        "title": "PhD shortlisted candidates in C",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "c57443307bddcf7974eb7659",
-        "institution": "NIT Karnataka, Surathkal",
-        "sourceName": "NIT Karnataka, Surathkal — official institute website",
-        "sourceUrl": "https://www.nitk.ac.in/",
-        "noticeUrl": "https://www.nitk.ac.in/document/attachments/10373/M_Tech_Research_2026_CV_winter.pdf",
-        "title": "MTech(R) Shortlisted candidates in Civil Engineering",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.034Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:43.498Z"
       },
       {
         "id": "7c901be5d3e6c8f9e6557ff7",
@@ -8720,7 +7853,7 @@
             "url": "https://iris.nitk.ac.in/"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:00.482Z"
+        "checkedAt": "2026-12-24T11:53:43.939Z"
       },
       {
         "id": "a9ddcb2deec3a10502422005",
@@ -8740,7 +7873,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:00.484Z",
+        "checkedAt": "2026-12-24T11:53:43.941Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -8750,7 +7883,7 @@
   },
   "inst-nit-patna": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:01.864Z",
+    "lastChecked": "2026-12-24T11:53:43.164Z",
     "hash": "f03a90feec45838737ad052d39b756b75b98a0fe23bc900a61b62a5cc3b7998e",
     "changed": false,
     "changes": 0,
@@ -8777,24 +7910,24 @@
   },
   "inst-nit-puducherry": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:34:02.448Z",
+    "lastChecked": "2026-12-24T11:53:43.956Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-nit-raipur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:34:02.930Z",
+    "lastChecked": "2026-12-24T11:53:44.178Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "inst-nit-mizoram": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:00.496Z",
-    "hash": "17e67d6be24e01d34bd47d95bb88d6c10ec23c1741d1c5b074c0c60a2901a544",
+    "lastChecked": "2026-12-24T11:53:42.345Z",
+    "hash": "295d5c369e6b4797173cd89b2c92aa4432d177231156aeb6a88e3bd634262ec6",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://nitmz.ac.in/admissions/m-tech-admissions/",
@@ -8910,7 +8043,7 @@
           "Applications are invited for admission into different M. Tech. (full-time) postgraduate programmes at National Institute of Technology Mizoram through CCMT 2026 ."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:03.680Z"
+        "checkedAt": "2026-12-24T11:53:45.389Z"
       },
       {
         "id": "c8b864a5af276087220c58aa",
@@ -8947,7 +8080,7 @@
           "Admission into M.Tech Programme 2026-27 (Full-Time and Part-time) (1)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:05.407Z"
+        "checkedAt": "2026-12-24T11:53:47.271Z"
       },
       {
         "id": "01039cc3419fd7f091272cf3",
@@ -9049,30 +8182,7 @@
             "url": "https://nitmz.ac.in/uploaded_files/Application_form_-PhD_Autumn_2019.doc"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:04.840Z"
-      },
-      {
-        "id": "deabb00f4b73a413766e228d",
-        "institution": "NIT Mizoram",
-        "sourceName": "NIT Mizoram — official institute website",
-        "sourceUrl": "https://www.nitmz.ac.in/",
-        "noticeUrl": "https://nitmz.ac.in/wp-content/uploads/2026/08/DOCUMENTS-TO-BE-SUBMITTED-DURING-PHYSICAL-REPORTING-M.-TECH.pdf",
-        "title": "DOCUMENTS TO BE SUBMITTED DURING PHYSICAL REPORTING (M. TECH)",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:05.409Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:46.722Z"
       },
       {
         "id": "99d945a8b24d7f7af487edca",
@@ -9097,7 +8207,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:05.408Z",
+        "checkedAt": "2026-12-24T11:53:47.272Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -9107,10 +8217,10 @@
   },
   "inst-nit-rourkela": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:03.007Z",
-    "hash": "89dc90a1a87fa8356718e315724653a741dca2a4eeb1b72710d7426db40e7921",
+    "lastChecked": "2026-12-24T11:53:44.493Z",
+    "hash": "056e253d715c5d49ad89e2e53d7082ba9ef6aa7bb8067e49475fa710d5f436dd",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nitrkl.ac.in/docs/Announcement/22122026182944812.pdf",
@@ -9216,84 +8326,17 @@
       "SELECTION RESULT AGAINST NON-TEACHING RECRUITMENT ADVT. NO.– NITR/ES/01/2026 17 Dec 2026",
       "RESULT OF PROFESSIONAL PROFICIENCY TEST FOR THE POST OF SCIENTIFIC OFFICER 04 Dec 2026"
     ],
-    "candidates": [
-      {
-        "id": "55668752b4ccb098a7c29d05",
-        "institution": "NIT Rourkela",
-        "sourceName": "NIT Rourkela — official institute website",
-        "sourceUrl": "https://nitrkl.ac.in/",
-        "noticeUrl": "https://www.nitrkl.ac.in/docs/Announcement/22122026182944812.pdf",
-        "title": "PROVISIONAL SELECTION LIST FOR ADMISSION TO Ph.D. PROGRAMME COMMENCING FROM JANUARY, 2027 FOR SPRING SEMESTER OF AY 2026–27 vide Advt. No. NITR/AC/Res/2026/M/2630, dated 13th Nov, 2026.",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "M.Tech"
-        ],
-        "modes": [
-          "Full-time",
-          "Sponsored",
-          "External"
-        ],
-        "departmentEvidence": [
-          "CS : COMPUTER SCIENCE AND ENGINEERING"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2027-01-04",
-            "asPublished": "04/01/2027",
-            "evidence": "Semester Registration 04/01/2027",
-            "ambiguous": false
-          },
-          {
-            "event": "Result",
-            "date": "2027-01-31",
-            "asPublished": "31st January, 2027",
-            "evidence": "2. His / Her final result is awaited and is likely to be published on or before 31st January, 2027.",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "h) GATE/NET/GPAT etc. Score Card, if applicable."
-        ],
-        "eligibilityEvidence": [
-          "ME : MECHANICAL ENGINEERING",
-          "fulfill all the eligibility criteria as mentioned in the advertisement and scrutiny List which were",
-          "point of time, it is found that the details in the application form is found to be",
-          "candidates need to produce leave sanction letter for at least three years with M.Tech./M.Pharm.",
-          "o) Candidates whose results are awaited, a declaration to be submitted in the format as given in",
-          "studied Institute, a declaration to be submitted in the format as given in Annexure – II.",
-          "9,500/-. For detailed fee structure refer Annexure – VI. The Admission Fee will be collected",
-          "Hostel accommodation will be provided on the same day upon completion of the admission process."
-        ],
-        "modeEvidence": [
-          "1 5SP260517 SWARANI PATTANAIK Full Time Student with Fellowship/Assistantship",
-          "1 5SP260012 PRATIKI MAHATA Full Time Student with External Fellowship",
-          "2 5SP260020 ANGIK BHOWMICK Full Time Student with Fellowship/Assistantship",
-          "4 5SP260091 ANIMA MAHAPATRA Full Time Student without Fellowship",
-          "5 5SP260116 DEVIDUTTA BEHERA Full Time Student with External Fellowship"
-        ],
-        "applyLinks": [
-          {
-            "title": "Application-related URL in notice",
-            "url": "https://eapplication.nitrkl.ac.in/"
-          }
-        ],
-        "checkedAt": "2026-12-24T11:34:06.674Z"
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 2,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "nitr-phd-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:07.463Z",
-    "hash": "f10df6af0757dbb67ea622d50d7b2b646c875f3055b06b7bfb33a52cc88ee6d8",
+    "lastChecked": "2026-12-24T11:53:48.918Z",
+    "hash": "6137cb8c74263d4921581b8ba889880d8a53977994b28f8eec742ddb80b398b2",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nitrkl.ac.in/Academic/PGProgramme/",
@@ -9353,10 +8396,10 @@
   },
   "nitr-mtech-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:07.766Z",
-    "hash": "77ac7ff38292986985d801a9aa24ad54fb6ed836aa8db4f2f037d67198fa3f0a",
+    "lastChecked": "2026-12-24T11:53:49.198Z",
+    "hash": "34208044f66a20ede8e7d68d0acbfd9a9864d8f5131fac55c2a127f14f064c3b",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nitrkl.ac.in/Academic/PGProgramme/",
@@ -9416,7 +8459,7 @@
   },
   "inst-nit-sikkim": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:04.247Z",
+    "lastChecked": "2026-12-24T11:53:45.599Z",
     "hash": "238e0b8d6cbb6e7c24485def3f86ed3a1cc02f24ca0c9b1ab0dc2099c35019f8",
     "changed": false,
     "changes": 0,
@@ -9545,7 +8588,7 @@
             "url": "https://nitsikkim.ac.in/documents/admission/PhD/2026_Even_sem/Application%20Form%20Admission_NIT%20Sikkim_2026-27%20Even%20Semester.doc"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:06.198Z"
+        "checkedAt": "2026-12-24T11:53:47.326Z"
       },
       {
         "id": "dbc0117c078aaf0bf0bcace0",
@@ -9592,7 +8635,7 @@
             "url": "https://forms.gle/FTnuAn5HRAFSFtgp9"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:07.080Z"
+        "checkedAt": "2026-12-24T11:53:48.132Z"
       },
       {
         "id": "54a14b1cf3f1eb16b1ccb434",
@@ -9635,7 +8678,7 @@
             "url": "https://forms.gle/FTnuAn5HRAFSFtgp9"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:07.866Z"
+        "checkedAt": "2026-12-24T11:53:48.834Z"
       },
       {
         "id": "f723296480ccc1d9ee0469c5",
@@ -9655,7 +8698,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:07.866Z",
+        "checkedAt": "2026-12-24T11:53:48.834Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -9689,30 +8732,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:08.146Z"
-      },
-      {
-        "id": "1ee34173e84b4caede677dc0",
-        "institution": "NIT Sikkim",
-        "sourceName": "NIT Sikkim — official institute website",
-        "sourceUrl": "https://nitsikkim.ac.in/",
-        "noticeUrl": "http://nitsikkim.ac.in/documents/admission/M_Tech/2026/Physical%20Reporting%20Notice%20and%20guidelines%20for%20M.Tec%20&%20M.Sc%20Admission_CCMT-CCMN%202026.pdf",
-        "title": "Physical Reporting Notice for M.Tech. & M.Sc. Admission (CCMT & CCMN) 2026",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:08.147Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:49.079Z"
       },
       {
         "id": "42a0a5001150e4f54845e4ba",
@@ -9732,7 +8752,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:08.147Z",
+        "checkedAt": "2026-12-24T11:53:49.080Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -9742,10 +8762,10 @@
   },
   "inst-nit-silchar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:05.412Z",
-    "hash": "4bb1457c26df2805cda6ee2393374e02c0299b6b222a2168d6ce451322833da1",
+    "lastChecked": "2026-12-24T11:53:47.277Z",
+    "hash": "b0db029a39200625a0cd53bdecdc509eefb547f1b57e17779a40130cbb2c9798",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://www.nits.ac.in/storage/notice-documents/notice_6a84713b189651787064635.pdf",
@@ -9868,14 +8888,14 @@
         "score": 10
       },
       {
-        "url": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6a4681a9e6244.pdf",
-        "title": "Non-Hosteller Application - July to December 2026",
+        "url": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6a46815d5057b.pdf",
+        "title": "Bonafide Application - July to December 2026",
         "isPdf": true,
         "score": 10
       },
       {
-        "url": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6a46815d5057b.pdf",
-        "title": "Bonafide Application - July to December 2026",
+        "url": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6a4681a9e6244.pdf",
+        "title": "Non-Hosteller Application - July to December 2026",
         "isPdf": true,
         "score": 10
       },
@@ -9960,7 +8980,12 @@
     ],
     "discoveredLinkCount": 35,
     "dateMentions": [
-      "Exemption of Semester registration for Ph.D. students submitting thesis before 31st January 2027"
+      "Exemption of Semester registration for Ph.D. students submitting thesis before 31st January 2027",
+      "artments at NIT Silchar, Deadline- October 28, 2020",
+      "Walk-in Interview for the post of Project Assistant (in M.E. Dept.) under DST sponsored project (on 25-04-2019)",
+      "Walk-in Interview for the post of JRF (in M.E. Dept.) under DST sponsored project (on 04-03-2019)",
+      "List of Shortlisted Candidates for the post of Assistant Registrar (Accounts) (vide Advt. No. NITS/Estt/Advt/Non-Teaching/18, Dtd. 30.05.2018)",
+      "List of Shortlisted Candidates for various Faculty Positions in the Department of H.S.S. (vide Advt. No. NITS/Estt/Faculty/Advt/17, Dtd. 24.10.2017)"
     ],
     "candidates": [
       {
@@ -9985,116 +9010,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:08.773Z",
+        "checkedAt": "2026-12-24T11:53:50.089Z",
         "parseError": "No readable text; scanned PDF may require OCR"
-      },
-      {
-        "id": "a8c48c406236337b6359c772",
-        "institution": "NIT Silchar",
-        "sourceName": "NIT Silchar — official institute website",
-        "sourceUrl": "https://www.nits.ac.in/",
-        "noticeUrl": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6b2361d22b6d7.pdf",
-        "title": "Provisionally selected candidates for PhD admission January to June 2027 session",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Part-time"
-        ],
-        "departmentEvidence": [
-          "Department of Computer Science and Engineering"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2027-01-04",
-            "asPublished": "4th January, 2027",
-            "evidence": "registration process from 4th January, 2027 to 6th January, 2027 at the Office of the Dean",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2027-01-06",
-            "asPublished": "6th January, 2027",
-            "evidence": "registration process from 4th January, 2027 to 6th January, 2027 at the Office of the Dean",
-            "ambiguous": true
-          }
-        ],
-        "gateEvidence": [
-          "(f) NET/GATE score card"
-        ],
-        "eligibilityEvidence": [
-          "OPEN Group – B NOC to be submitted during",
-          "2. is to be submitted during",
-          "9. Group – B NOC to be submitted",
-          "Group – A Original certificate to be",
-          "2. to be submitted during",
-          "5. Group – B NOC to be submitted",
-          "his/her selection shall automatically be cancelled, and no further communication in this regard",
-          "shall be entertained."
-        ],
-        "modeEvidence": [
-          "(i) Proper NOC for Group B(Part-time) Candidates on current date"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:09.027Z"
-      },
-      {
-        "id": "5d8d2395808c53071edf017b",
-        "institution": "NIT Silchar",
-        "sourceName": "NIT Silchar — official institute website",
-        "sourceUrl": "https://www.nits.ac.in/",
-        "noticeUrl": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6a5e2a0462a46.pdf",
-        "title": "Provisionally selected candidates for PhD admission July to December 2026 session",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [
-          "Part-time"
-        ],
-        "departmentEvidence": [
-          "Department: Computer Science and Engineering"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2026-07-21",
-            "asPublished": "21st July, 2026",
-            "evidence": "ssion and complete their registration process from 21st July, 2026 to 27th July, 2026 at the Office of the Dean (R&C) upto 4:30 P.M. If any",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2026-07-27",
-            "asPublished": "27th July, 2026",
-            "evidence": "ssion and complete their registration process from 21st July, 2026 to 27th July, 2026 at the Office of the Dean (R&C) upto 4:30 P.M. If any",
-            "ambiguous": true
-          }
-        ],
-        "gateEvidence": [
-          "e) NET/GATE score card"
-        ],
-        "eligibilityEvidence": [
-          "to take admission within 27th July, 2026, his/her selection shall automatically be",
-          "cancelled, and no further communication in this regard shall be entertained.",
-          "h) Proper NOC for Group B (Part-time) candidates on current date",
-          "Admission and a course registration form will be provided to students during the admission process at the",
-          "Office of Dean (RC). The date of commencement of the session/classes will be started as per the academic",
-          "registration form are to be submitted back to Dean (RC) section. The candidate will have to pay the admission",
-          "online admission/ registration will not be entertained.",
-          " The Office of Dean (SW) will be notified separately about the payment and fee details for hostel accommodations."
-        ],
-        "modeEvidence": [
-          "h) Proper NOC for Group B (Part-time) candidates on current date"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:09.273Z"
       },
       {
         "id": "d7fe82205a042dc4879f3294",
@@ -10118,53 +9035,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:09.273Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "e2ddec96a79a1d269532a5c2",
-        "institution": "NIT Silchar",
-        "sourceName": "NIT Silchar — official institute website",
-        "sourceUrl": "https://www.nits.ac.in/",
-        "noticeUrl": "https://www.nits.ac.in/storage/notice-documents/notice_6b06f87492d641795618932.pdf",
-        "title": "Shortlisted candidates for Ph.D program in January to June 2027 Session to appear for the written test and interview",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:09.273Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "651102861ff258bba8683920",
-        "institution": "NIT Silchar",
-        "sourceName": "NIT Silchar — official institute website",
-        "sourceUrl": "https://www.nits.ac.in/",
-        "noticeUrl": "https://www.nits.ac.in/storage/StudentCorner/studentcorner_6a4bbdf60c011.pdf",
-        "title": "Revised M.Tech. (CCMT)/M.Sc. (CCMN) Fee Structure and Physical Reporting Notice for 2026 Entry Batch",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:09.273Z",
+        "checkedAt": "2026-12-24T11:53:50.565Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -10174,17 +9045,17 @@
   },
   "inst-nit-uttarakhand": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:34:09.280Z",
+    "lastChecked": "2026-12-24T11:53:50.573Z",
     "error": "HTTP 403",
     "changed": false,
     "candidates": []
   },
   "inst-nit-srinagar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:08.068Z",
-    "hash": "dc4b813afdeda4a36b4b9249a6addbd849da1a49318faa46d1be8bd0f04a4af7",
+    "lastChecked": "2026-12-24T11:53:49.085Z",
+    "hash": "512f19823cb3890309113646a6ea506e88cc6e3c6c3cbafacffdd58bdccc0958",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://nitsri.ac.in/uploaded_files/Conference_Brochure_2ndInternationalConference.pdf",
@@ -10227,126 +9098,6 @@
     "dateMentions": [],
     "candidates": [
       {
-        "id": "df287fe2cc61d12548b69291",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/Pages/DisplayPages.aspx?page=caece",
-        "title": "Tentative Dates of PhD Entrance Examination, Session 2026-27",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [
-          "Computer Science & Engg",
-          "Information technology",
-          "Department of Computer Science & Engineering"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Result",
-            "date": "2026-07-27",
-            "asPublished": "27-07-2026",
-            "evidence": "Merit List of candidates appeared in PG Entrance Examination held on 27-07-2026 of the Department of HSS&M (MBA)",
-            "ambiguous": false
-          },
-          {
-            "event": "Result",
-            "date": "2026-07-27",
-            "asPublished": "27-07-2026",
-            "evidence": "Merit List of Candidates appeared in the PG Entrance Examination held on 27-07-2026",
-            "ambiguous": false
-          },
-          {
-            "event": "Registration",
-            "date": "2026-07-27",
-            "asPublished": "27-07-2026",
-            "evidence": "Notice for Physical Reporting / Document Verification for PG Students (Admission batch 2026) Representation Notice for PG Entrance Examination held on 27-07-2026",
-            "ambiguous": false
-          },
-          {
-            "event": "Written test",
-            "date": "2026-07-27",
-            "asPublished": "27-07-2026",
-            "evidence": "(M.Tech., M.Sc. and MBA) Entrance Test Answer Keys 27-07-2026",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "Providing of details in the Google form for GATE candidates only"
-        ],
-        "eligibilityEvidence": [
-          "Timetable for the B.Tech. 1st Semester, effective from 24 August 2026",
-          "Online Admission Registration for Provisionally Admitted B. Tech Students 2026",
-          "Fee Structure for B.Tech. batch 2026",
-          "Notice for Physical Reporting/Document Verification for B.Tech. 1st Semester Students (Admission Batch 2026)",
-          "Round 3 Provisional Selection List of M.Tech Programme for Autumn 2026",
-          "Notice regarding commencement of PG classes (MTech, MSc, MBA)",
-          "Provisional Selection List of M. Tech. Programmes for Autumn 2026",
-          "Fee Structure for M.Tech Programme for Admission batch 2026 and onwards"
-        ],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:10.770Z"
-      },
-      {
-        "id": "ad253df8d83e283f60793cff",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/MTech_Fee_Structure_batch_2026_onwards.pdf",
-        "title": "Fee Structure for M.Tech Programme for Admission batch 2026 and onwards",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.012Z",
-        "parseError": "No readable text; scanned PDF may require OCR"
-      },
-      {
-        "id": "518fa0480d453cd50c45889a",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/ADMISSION_20NOTICE_20REGISTRATION_20NOTICE_20FOR_20CCMT_20CCMN_20STUDENTS_20ONLY.pdf",
-        "title": "Admission Registration Guidelines for M.Tech./M.Sc. students admitted through CCMT/CCMN-2026",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [
-          "Sponsored"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [
-          "ADMISSION REGISTRATION GUIDELINES FOR M.TECH./M.SC. STUDENTS",
-          "the front of your face. The same photograph will be used on your grade cards,",
-          "of physical reporting. No physical reporting of the student can be done without"
-        ],
-        "modeEvidence": [
-          " Select your “Admission Category i.e. CCMT/CCMN or Self Sponsored”"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z"
-      },
-      {
         "id": "efead724dedbb9b29332ef64",
         "institution": "NIT Srinagar",
         "sourceName": "NIT Srinagar — official institute website",
@@ -10366,16 +9117,16 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
+        "checkedAt": "2026-12-24T11:53:52.549Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
-        "id": "cac6f777f5e1a75dd77e460f",
+        "id": "0eab08073706b8b027c3ca1b",
         "institution": "NIT Srinagar",
         "sourceName": "NIT Srinagar — official institute website",
         "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/Schedule_of_Departmental_Counseling_for_PhD_Admission_2026-27.pdf",
-        "title": "Schedule of Departmental Counseling for PhD Admission 2026-27",
+        "noticeUrl": "https://nitsri.ac.in/uploaded_files/PHD_Advertisement_2026-27.pdf",
+        "title": "Ph.D. Advertisement for the Session 2026-27",
         "kind": "PDF",
         "parseStatus": "link-only",
         "reviewStatus": "Needs verification",
@@ -10389,53 +9140,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "226f72fd15961fc74c70fb00",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/Provisional_list_2026Provisional_List_of_eligible_candidates_for_Civil_Engineering_departmental_counselling_for_PHD_admission_Programme_(2026-27).pdf",
-        "title": "Provisional List of eligible candidates for Civil Engineering departmental counselling for PHD admission Programme (2026-27)",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "6d4886462f6c10137ede74fd",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/Provisional_list_2026_(05-12-2026)_excluding_Civil__Sd_Signed_Final.pdf",
-        "title": "Provisional List of eligible candidates for departmental counselling for PHD admission Programme (2026-27)",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
+        "checkedAt": "2026-12-24T11:53:52.549Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -10458,53 +9163,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "1ba88b1232928beb276294ee",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/Round_3_Provisional_Selection__List_M.Tech-2026.pdf",
-        "title": "Round 3 Provisional Selection List of M.Tech Programme for Autumn 2026",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "ce7f39479751e82863d7018f",
-        "institution": "NIT Srinagar",
-        "sourceName": "NIT Srinagar — official institute website",
-        "sourceUrl": "https://nitsri.ac.in/",
-        "noticeUrl": "https://nitsri.ac.in/uploaded_files/M._Tech._Provisional_Selection_2026.pdf",
-        "title": "Provisional Selection List of M. Tech. Programmes for Autumn 2026",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.246Z",
+        "checkedAt": "2026-12-24T11:53:52.549Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -10514,7 +9173,7 @@
   },
   "inst-nit-warangal": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:09.351Z",
+    "lastChecked": "2026-12-24T11:53:50.644Z",
     "hash": "2c85ba6023894b954dc6ee8ffc268e0907e33024566f2ebc58d9119f59341270",
     "changed": false,
     "changes": 0,
@@ -10732,59 +9391,14 @@
     ],
     "discoveredLinkCount": 35,
     "dateMentions": [],
-    "candidates": [
-      {
-        "id": "c53856b83047d5c7c66e8795",
-        "institution": "NIT Warangal",
-        "sourceName": "NIT Warangal — official institute website",
-        "sourceUrl": "https://www.nitw.ac.in/",
-        "noticeUrl": "https://www.nitw.ac.in/content/23/36e19cd5-03d0-4aa6-81d5-7cb694e195e0/",
-        "title": "16 Nov 2026 : List of Provisionally Selected Candidates for Admission to the Ph.D. Programme - December 2026 Session (AY: 2026-27)",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:11.943Z"
-      },
-      {
-        "id": "df74b14368d9110995c652ed",
-        "institution": "NIT Warangal",
-        "sourceName": "NIT Warangal — official institute website",
-        "sourceUrl": "https://www.nitw.ac.in/",
-        "noticeUrl": "https://www.nitw.ac.in/content/23/c8e278d1-38a4-4111-b992-7e375e51499a/",
-        "title": "23 Oct 2026 : List of Shortlisted Candidates and Schedule for the Written Test and/or Interview for Ph.D. Admissions - December 2026 Session (AY 2026-27)",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:12.396Z"
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 3,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "inst-svnit-surat": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:11.251Z",
+    "lastChecked": "2026-12-24T11:53:52.560Z",
     "hash": "c82bc93068053255bbe4d20665672737b0533a71e5218cdfdeffd36bf95d9c6b",
     "changed": false,
     "changes": 0,
@@ -11025,7 +9639,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:14.644Z",
+        "checkedAt": "2026-12-24T11:53:56.504Z",
         "parseError": "No readable text; scanned PDF may require OCR"
       },
       {
@@ -11089,7 +9703,7 @@
             "url": "https://mis.svnit.ac.in/svphd"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:14.990Z"
+        "checkedAt": "2026-12-24T11:53:56.875Z"
       },
       {
         "id": "1c9db7dea5402908eca2e698",
@@ -11109,7 +9723,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:15.242Z",
+        "checkedAt": "2026-12-24T11:53:57.139Z",
         "parseError": "No readable text; scanned PDF may require OCR"
       },
       {
@@ -11130,7 +9744,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:15.242Z",
+        "checkedAt": "2026-12-24T11:53:57.139Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -11153,32 +9767,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:15.242Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "28fd6239a1af287c6e96ca8f",
-        "institution": "SVNIT Surat",
-        "sourceName": "SVNIT Surat — official institute website",
-        "sourceUrl": "https://www.svnit.ac.in/",
-        "noticeUrl": "https://www.svnit.ac.in/Data/admission/2026/mtech/Notice%20of%20submission%20of%20ISR%20&%20Sponsored%20category%20(2).pdf",
-        "title": "Notice regarding submission of documents of M.Tech I (ISR & Sponsored category Admissions)",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [
-          "Sponsored"
-        ],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:15.242Z",
+        "checkedAt": "2026-12-24T11:53:57.139Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -11188,17 +9777,17 @@
   },
   "inst-vnit-nagpur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T11:34:15.247Z",
+    "lastChecked": "2026-12-24T11:53:57.145Z",
     "error": "fetch failed",
     "changed": false,
     "candidates": []
   },
   "nitw-phd-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:12.833Z",
-    "hash": "7a4b20ebbbecb9c07fe8dabfd8009698406fa6c8845db822eaae8961d30f5c8e",
+    "lastChecked": "2026-12-24T11:53:54.080Z",
+    "hash": "61a079207345adb5b2ed375be7c63f47a8a524ebf349657a599b9efa5b07f79b",
     "changed": true,
-    "changes": 1,
+    "changes": 2,
     "discoveredLinks": [
       {
         "url": "https://admissions.nitw.ac.in/media/uploadsbyadmin/20261001_163223_phd_dec_2026.pdf",
@@ -11558,7 +10147,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:14.345Z"
+        "checkedAt": "2026-12-24T11:53:55.648Z"
       },
       {
         "id": "588cfc844fbc79fea67c242e",
@@ -11580,7 +10169,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:14.595Z",
+        "checkedAt": "2026-12-24T11:53:55.893Z",
         "parseError": "Document exceeds size limit"
       },
       {
@@ -11654,7 +10243,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.625Z"
+        "checkedAt": "2026-12-24T11:53:57.822Z"
       },
       {
         "id": "9da1263193d607c0b565f127",
@@ -11774,7 +10363,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:17.850Z"
+        "checkedAt": "2026-12-24T11:53:59.087Z"
       },
       {
         "id": "99a5030fe5d577056596f20b",
@@ -11796,7 +10385,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:17.850Z",
+        "checkedAt": "2026-12-24T11:53:59.087Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -11819,7 +10408,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:17.850Z",
+        "checkedAt": "2026-12-24T11:53:59.088Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -11829,7 +10418,7 @@
   },
   "inst-nit-tiruchirappalli": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:34:08.151Z",
+    "lastChecked": "2026-12-24T11:53:49.504Z",
     "hash": "0d3c1bb8632861246996313b0cdde3a576e8926af9aaebe1229bc2bf38f0b1f4",
     "changed": false,
     "changes": 0,
@@ -12100,7 +10689,7 @@
           "Brochure Under Sponsored_M.Tech / M.Arch Admissions_2026 PDF"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:12.391Z"
+        "checkedAt": "2026-12-24T11:53:53.895Z"
       },
       {
         "id": "ceec209d05d2e2764736276a",
@@ -12150,108 +10739,7 @@
           "3. Under Graduate Marksheet (preferably consolidated) Sponsored candidates should have a minimum experience of two Sponsored candidates are encouraged to publish papers in Web"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:14.555Z"
-      },
-      {
-        "id": "2e095a0bb923553ec27f13be",
-        "institution": "NIT Tiruchirappalli",
-        "sourceName": "NIT Tiruchirappalli — official institute website",
-        "sourceUrl": "https://www.nitt.edu/",
-        "noticeUrl": "https://www.nitt.edu/home/admissions/mtech/Important_instructions_to_candidates_for_ONLINE_and_PHYSICAL_Reporting_(M.Tech._M.Sc._MCA_MA_2026)_(through_CCMT_CCMN_NIMCET_CUET_PG).pdf",
-        "title": "Important instructions to candidates for ONLINE and PHYSICAL Reporting (M.Tech. / M.Sc. / MCA / MA) (through CCMT / CCMN / NIMCET / CUET_PG)_2026 PDF",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [
-          "Sponsored"
-        ],
-        "departmentEvidence": [
-          "09:30 AM – 2. Computer Science and Engineering",
-          "4. M.Sc. Computer Science"
-        ],
-        "dateEvidence": [
-          {
-            "event": "Registration",
-            "date": "2026-08-05",
-            "asPublished": "05.08.2026",
-            "evidence": "(The registration link will remain active from 05.08.2026 to 07.08.2026)",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2026-08-07",
-            "asPublished": "07.08.2026",
-            "evidence": "(The registration link will remain active from 05.08.2026 to 07.08.2026)",
-            "ambiguous": true
-          },
-          {
-            "event": "Registration",
-            "date": "2026-08-04",
-            "asPublished": "04th August 2026",
-            "evidence": "ions for using the above registration link will be made available on 04th August 2026 on https://www.nitt.edu/",
-            "ambiguous": false
-          },
-          {
-            "event": "Result",
-            "date": "2026-09-30",
-            "asPublished": "30th September 2026",
-            "evidence": "result/non-issuance of certificate. I undertake to submit the following certificate(s) on or before 30th September 2026, failing which I shall forgo my admission at NIT Tiruchirappalli. I am",
-            "ambiguous": false
-          }
-        ],
-        "gateEvidence": [
-          "12. GATE/JAM/NIMCET/CUET score card",
-          "stop at NITT Main Gate. (Tiruchirappalli Central Bus Stand is",
-          "Central Bus Stand to Thuvakudi stops at NITT Main Gate.",
-          "d. If you get down at Chathiram Bus Stand/ Main-Guard Gate",
-          "buses ply between Chathiram Bus Stand/ Main-Guard Gate",
-          "(GATE/CAT/JAM/NIMCET/OTHERS)"
-        ],
-        "eligibilityEvidence": [
-          "(M.Tech. / M.Sc. / MCA / MA)",
-          "Graduate programme (M.Tech. / M.Sc. / MCA / MA) at the National Institute of",
-          "Instructions for using the above registration link will be made available on",
-          "3. While registering, the name should be as in your Undergraduate degree certificate.",
-          "6. “-1” can be entered if Rank/Score is NOT APPLICABLE.",
-          "Sl. No. Date M.Tech. Specialization / Programme",
-          "III. Original Certificates to be produced at the time of Admission",
-          "2. (a) For M.Tech./M.Arch./M.Sc./MCA: Online Document Verification Certificate (ODVC) issued"
-        ],
-        "modeEvidence": [
-          "(d) For DASA/ICCR/ Sponsored M.Tech./M.Arch.: Provisional admission letter issued by the",
-          "employer for sponsored M.Tech./M.Arch. candidates.",
-          "SPONSORED All 1,11,900.00 Nil 1,11,900.00 SPONSORED - 111900",
-          "SPONSORED CTM -",
-          "sponsored scheme)"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.309Z"
-      },
-      {
-        "id": "8a7e3ed98c74a56de8ffe932",
-        "institution": "NIT Tiruchirappalli",
-        "sourceName": "NIT Tiruchirappalli — official institute website",
-        "sourceUrl": "https://www.nitt.edu/",
-        "noticeUrl": "https://www.nitt.edu/home/academics/fees_section/pg_courses_fee_structure/M.Tech_M.Arch%20%202026.pdf",
-        "title": "M. Tech. / M. Arch. Institute Fee Structure for 2026 Admitted Students PDF",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.309Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:56.237Z"
       },
       {
         "id": "9b648c972bb96e0533ee8d38",
@@ -12314,70 +10802,7 @@
             "url": "https://nittadm.samarth.edu.in/2026"
           }
         ],
-        "checkedAt": "2026-12-24T11:34:16.586Z"
-      },
-      {
-        "id": "11e7fcc52ff880e699c05772",
-        "institution": "NIT Tiruchirappalli",
-        "sourceName": "NIT Tiruchirappalli — official institute website",
-        "sourceUrl": "https://www.nitt.edu/",
-        "noticeUrl": "https://www.nitt.edu/home/admissions/phd/List_of_Shortlisted_Candidates_Written_Test_January_2027_Updated_10-12-2026.pdf",
-        "title": "List of Shortlisted Candidates for Written Test PDF",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.587Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "c1c1d52ce93b9ba443eac831",
-        "institution": "NIT Tiruchirappalli",
-        "sourceName": "NIT Tiruchirappalli — official institute website",
-        "sourceUrl": "https://www.nitt.edu/",
-        "noticeUrl": "https://www.nitt.edu/home/admissions/phd/Hall_Allotment_for%20Ph.D._Written_Test_January_2027_Session.pdf",
-        "title": "Hall Allotment for Written Test PDF",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.587Z",
-        "parseError": "Queued for future scan or manual review"
-      },
-      {
-        "id": "4e5cab6c90d98316d407910b",
-        "institution": "NIT Tiruchirappalli",
-        "sourceName": "NIT Tiruchirappalli — official institute website",
-        "sourceUrl": "https://www.nitt.edu/",
-        "noticeUrl": "https://www.nitt.edu/home/admissions/phd/Schedule_Ph.D._Written_Test_and_Interview_January_2027_16-18_December_2026.pdf",
-        "title": "Schedule for Written Test PDF",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.588Z",
-        "parseError": "Queued for future scan or manual review"
+        "checkedAt": "2026-12-24T11:53:58.357Z"
       },
       {
         "id": "9f71a1e916ec72ed83691cdc",
@@ -12397,7 +10822,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.588Z",
+        "checkedAt": "2026-12-24T11:53:58.358Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -12418,7 +10843,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.588Z",
+        "checkedAt": "2026-12-24T11:53:58.358Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -12439,7 +10864,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.588Z",
+        "checkedAt": "2026-12-24T11:53:58.358Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -12462,7 +10887,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.588Z",
+        "checkedAt": "2026-12-24T11:53:58.358Z",
         "parseError": "Queued for future scan or manual review"
       },
       {
@@ -12485,7 +10910,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:34:16.588Z",
+        "checkedAt": "2026-12-24T11:53:58.358Z",
         "parseError": "Queued for future scan or manual review"
       }
     ],
@@ -12495,7 +10920,7 @@
   },
   "inst-nit-kurukshetra": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T11:33:59.280Z",
+    "lastChecked": "2026-12-24T11:53:39.310Z",
     "hash": "c074424e458543670ae37a4b672a2dd400903633da89b7e820070bd473379e95",
     "changed": false,
     "changes": 0,
