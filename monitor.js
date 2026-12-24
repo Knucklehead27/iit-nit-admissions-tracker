@@ -136,8 +136,29 @@ function extractedRecord({title,text,url,source,links=[],kind='HTML',status='par
   const applyLinks=[...new Map(applications.map(l=>[l.url,l])).values()].slice(0,5);
   return {id:hash(source.institution+'\n'+url).slice(0,24),institution:source.institution,sourceName:source.name,sourceUrl:source.url,noticeUrl:url,title:clean(title).slice(0,240),kind,parseStatus:status,reviewStatus:'Needs verification',programmes,modes,departmentEvidence:dept,dateEvidence:dates,gateEvidence,eligibilityEvidence:eligibility,modeEvidence,applyLinks,checkedAt:now()};
 }
+// Filter publication independently of discovery: broad crawl links are not admission records.
+const TARGET_PROGRAMME=/\b(?:ph[.\s_-]*d|doctoral|m[.\s_-]*tech|m[.\s_-]*s[.\s_-]*(?:\(?research\)?|by research))\b/i;
+const OUTSIDE_SCOPE=/\b(?:post[ -]?doctoral|postdoc|ipdf|recruitment|jrf|junior research fellow|project associate|faculty position|faculty on temporary|post of|leave application|open elective|academic calendar|class timetable|time table|end semester examinations?|dissertation|name correction|hostel|orientation|alumni awards|placement (?:brochure|brouchure)|students[’']? council|scholarship applications|faculty development|short.term course|international conference|teaching assistantship|semester registration|pre[ -]?registration|ph[.\s]*d awarded|centenary carnival|quality improvement programme|refund|existing b[.\s]*tech.*semester)\b/i;
+const ADMISSION_CONTEXT=/admission|admit(?:ted|ting)?|apply|application|brochure|prospectus|spot round|information bulletin|call for|selection process|shortlist|selection list|selected candidates|entrance exam|counsell?ing|written test|interview|reporting|vacan(?:cy|cies)/i;
+function scopeText(value){try{return decodeURIComponent(String(value||'')).replace(/[_%\-]+/g,' ');}catch{return String(value||'');}}
+function isAdmissionCandidate(c){
+ const identity=scopeText(c.title)+' '+scopeText(c.noticeUrl);
+ // Examine notice label/path, not surrounding navigation or institution homepage.
+ if(OUTSIDE_SCOPE.test(identity))return false;
+ const evidence=[...(c.eligibilityEvidence||[]),...(c.dateEvidence||[]).map(d=>d.evidence||''),...(c.modeEvidence||[])].join(' ');
+ const programmes=(c.programmes||[]).some(p=>['PhD','M.Tech','MS Research'].includes(p));
+ const target=TARGET_PROGRAMME.test(identity)||programmes;
+ if(!target)return false;
+ if(ADMISSION_CONTEXT.test(identity))return true;
+ if(c.parseStatus!=='parsed')return false;
+ // Generic labels are acceptable only when extracted text supports the target admission.
+ return ADMISSION_CONTEXT.test(evidence)&&(
+  (c.dateEvidence||[]).some(d=>['Application deadline','Application opens'].includes(d.event))||
+  /(?:admission|applications? (?:are )?invited|apply for).{0,100}(?:ph[.\s]*d|doctoral|m[.\s]*tech|ms research)|(?:ph[.\s]*d|doctoral|m[.\s]*tech|ms research).{0,100}(?:admission|application form|eligibility)/i.test(evidence)
+ );
+}
 function hasAdmissionEvidence(record,text) {
-  return record.programmes.length>0 && ADMISSION.test(record.title+' '+text) && (record.dateEvidence.length>0 || record.applyLinks.length>0 || record.eligibilityEvidence.length>0 || /admission|brochure|prospectus|advertisement/i.test(record.title));
+  return isAdmissionCandidate(record) && record.programmes.length>0 && ADMISSION.test(record.title+' '+text) && (record.dateEvidence.length>0 || record.applyLinks.length>0 || record.eligibilityEvidence.length>0 || /admission|brochure|prospectus|advertisement/i.test(record.title));
 }
 const HAS_PDF=spawnSync('pdftotext',['-v'],{stdio:'ignore',timeout:2000}).status===0;
 async function pdfText(bytes) {
@@ -213,7 +234,7 @@ async function scanSource(source,old={},fetcher=fetchDocument) {
   try{
     root=await fetcher(source.url,source.url);
     await process(root,source.name,0);
-    return {status:'healthy',lastChecked:checkedAt,hash:root.hash,changed:Boolean(old.hash&&old.hash!==root.hash),changes:(old.changes||0)+(old.hash&&old.hash!==root.hash?1:0),discoveredLinks,discoveredLinkCount:discoveredLinks.length,dateMentions:root.text?extractDateEvidence(root.text).slice(0,6).map(x=>x.evidence):[],candidates:[...candidates.values()].slice(0,18),checkedChildren,pdfFailures,pdfReaderAvailable:HAS_PDF};
+    return {status:'healthy',lastChecked:checkedAt,hash:root.hash,changed:Boolean(old.hash&&old.hash!==root.hash),changes:(old.changes||0)+(old.hash&&old.hash!==root.hash?1:0),discoveredLinks,discoveredLinkCount:discoveredLinks.length,dateMentions:root.text?extractDateEvidence(root.text).slice(0,6).map(x=>x.evidence):[],candidates:[...candidates.values()].filter(isAdmissionCandidate).slice(0,18),checkedChildren,pdfFailures,pdfReaderAvailable:HAS_PDF};
   }catch(e){
     return {...old,status:'unreachable',lastChecked:checkedAt,error:String(e.message).slice(0,200),changed:false,candidates:(old.candidates||[]).map(x=>({...x,stale:true,lastAttempt:checkedAt}))};
   }
@@ -229,12 +250,13 @@ async function scanAll({state=readState(),sources=readSources(),onUpdate=()=>{},
 function listCandidates(state,sources) {
   const map=new Map();
   for(const s of sources.filter(x=>x.enabled))for(const c of state[s.id]?.candidates||[]){
+    if(!isAdmissionCandidate(c))continue;
     const prior=map.get(c.id);
     if(!prior || (prior.stale&&!c.stale) || (prior.parseStatus!=='parsed'&&c.parseStatus==='parsed'&&!c.stale))map.set(c.id,c);
   }
   return [...map.values()].sort((a,b)=>Number(!!a.stale)-Number(!!b.stale)||Number(b.parseStatus==='parsed')-Number(a.parseStatus==='parsed')||String(b.checkedAt).localeCompare(String(a.checkedAt)));
 }
-module.exports={decode,htmlText,anchors,discoveries,dateISO,extractDateEvidence,extractedRecord,hasAdmissionEvidence,sameInstitution,scanSource,scanAll,listCandidates,readSources,readState,pdfText,HAS_PDF};
+module.exports={decode,htmlText,anchors,discoveries,dateISO,extractDateEvidence,extractedRecord,hasAdmissionEvidence,isAdmissionCandidate,sameInstitution,scanSource,scanAll,listCandidates,readSources,readState,pdfText,HAS_PDF};
 if(require.main===module){
   scanAll({onUpdate:(state,s)=>console.log(s.id,state[s.id].status,'candidates:',state[s.id].candidates?.length||0)}).then(state=>console.log('Scan completed:',listCandidates(state,readSources()).length,'candidates')).catch(e=>{console.error(e);process.exitCode=1;});
 }
