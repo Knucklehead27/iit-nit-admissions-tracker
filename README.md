@@ -29,11 +29,15 @@ Open the URL printed by ASP.NET Core. Set `PORT=4173` to select a port or `DISAB
 
 For the existing Web Service, change Settings → Build → Source → Edit, select the same GitHub repository, branch main, Runtime Docker, Dockerfile path ./Dockerfile and root directory blank. Keep the existing free instance and auto-deploy enabled. Deploy. The ASP.NET Core process listens on Render's PORT. Confirm /api/health reports backend ASP.NET Core MVC and frontend React. No separate frontend hosting or database required.
 
-The existing Node files are a short-term rollback/compatibility path for the old native runtime until the Docker runtime is activated. They are not used by the Docker build or .NET scan workflow.
+The application runs entirely on ASP.NET Core MVC and React; Node.js is used only as the React build tool. The previous Node backend and plain JavaScript frontend have been removed.
+
+## Next architecture step
+
+The next planned refactor is an n-tier structure: separate Presentation (MVC + React), Application (use cases and contracts), Domain (admission rules and models), and Infrastructure (source crawlers, storage and external integrations) projects. The current MVC structure is retained until that refactor is requested.
 
 ## Updates and scope
 
-GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. Current view shows verified openings and detected application dates, but extracted evidence is not a verified deadline. Date-only data is classified in IST and missing dates or scanned PDFs are shown as review leads when the notice meets application scope. OCR, JavaScript-only portals, and complete portal coverage are not guaranteed. Check official application forms and brochures before applying.
+GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. Current view shows verified openings and detected application dates, but automatically extracted dates are not verified deadlines. Date-only data is classified in IST and missing dates or scanned PDFs are shown as review leads when the notice meets application scope. OCR, JavaScript-only portals, and complete portal coverage are not guaranteed. Check official application forms and brochures before applying.
 
 ## API
 
