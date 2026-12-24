@@ -7,16 +7,38 @@ const statusFor = item => { if(item.status==='Closed') return 'Closed'; if(item.
 function daysLeft(date){ if(!date)return null; return Math.ceil((new Date(date)-new Date())/86400000); }
 function updateHero(){ const upcoming=admissions.filter(x=>statusFor(x)==='Open'&&x.applicationDeadline).sort((a,b)=>new Date(a.applicationDeadline)-new Date(b.applicationDeadline))[0]; if(!upcoming){$('countdown').textContent='—';$('countdownLabel').textContent='No verified open deadline';return;} const d=daysLeft(upcoming.applicationDeadline); $('countdown').textContent=d<0?'Closed':`${d} day${d===1?'':'s'}`; $('countdownLabel').textContent=`${upcoming.institution} · ${fmt(upcoming.applicationDeadline,{day:'numeric',month:'short'})}`; }
 function verifiedCard(x){const s=statusFor(x), dates=[['Application opens',x.applicationStart],['Application deadline',x.applicationDeadline],['Written test',x.writtenTest],['Interview',x.interview],['Result',x.result],['Registration',x.registration]].filter(a=>a[1]);return `<article class="op-card"><div><div class="op-top"><span class="inst-type">${x.instituteType}</span><span class="status ${s.toLowerCase()}">${s}</span><span class="period-tag current">Verified</span><span class="op-sub">${x.academicYear||''} · ${x.term||''}</span></div><h3>${x.institution} — ${x.programme} ${x.mode?`(${x.mode})`:''}</h3><div class="op-sub">${x.department||'Department not specified'} · ${x.specialisation||''}</div><div class="chips"><span class="chip">${x.mode||'Mode not stated'}</span><span class="chip">${x.gate||'GATE status not stated'}</span></div><div class="timeline">${[['Application opens',x.applicationStart],['Application deadline',x.applicationDeadline],['Written test',x.writtenTest],['Interview',x.interview],['Result',x.result],['Registration',x.registration]].map(a=>`<div class="milestone"><b>${a[0]}</b>${a[1]?fmt(a[1],{day:'numeric',month:'short',year:'numeric'}):'<span>Not announced</span>'}</div>`).join('')}</div><div class="op-sub" style="margin-top:12px;line-height:1.55">${x.notes||''}</div></div><aside class="op-side"><div class="deadline-label">APPLICATION DEADLINE</div><div class="deadline">${x.applicationDeadline?fmt(x.applicationDeadline,{day:'numeric',month:'short',year:'numeric'}):'Not announced'}</div><div class="deadline-time">${x.applicationDeadline?new Date(x.applicationDeadline).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Check official notice'}</div><div class="op-actions"><a class="linkbtn primary" href="${x.applyUrl||x.sourceUrl}" target="_blank" rel="noopener">Apply ↗</a><a class="linkbtn" href="${x.noticeUrl||x.sourceUrl}" target="_blank" rel="noopener">Notice ↗</a><a class="linkbtn" href="${x.sourceUrl}" target="_blank" rel="noopener">Source ↗</a></div><div class="source-type" style="margin-top:10px">Verified: ${fmt(x.lastVerified,{day:'numeric',month:'short',year:'numeric'})}</div></aside></article>`;}
-function renderInstitutes(){ const q=$('instituteSearch').value.toLowerCase(); const rows=institutes.filter(x=>x.name.toLowerCase().includes(q)||x.state.toLowerCase().includes(q)); $('instituteDirectory').innerHTML=rows.map(x=>{const programmeLinked=sources.some(s=>s.institution===x.name&&s.scope==='programme-admissions');const homepageLinked=sources.some(s=>s.institution===x.name&&s.scope==='homepage-discovery');const label=programmeLinked?'Programme admissions page linked':homepageLinked?'Official site linked · admissions page review':'Source setup pending';return `<div class="directory-item"><span class="inst-type">${x.type}</span><span class="directory-name">${x.name}</span><span class="directory-state">${x.state}</span><span class="directory-pending">${label}</span></div>`;}).join(''); }
+
+let sourcesType='IIT', institutesType='IIT';
+const alphabet=(x,y)=>x.name.localeCompare(y.name,'en-IN',{sensitivity:'base',ignorePunctuation:true});
+function coverageFor(name){
+ const linked=sources.filter(s=>s.enabled&&s.institution===name);
+ if(linked.some(s=>s.scope==='programme-admissions'||/official admissions page|department page/i.test(s.type||'')))return {label:'Programme page linked',kind:'configured'};
+ if(linked.length)return {label:'Homepage linked',kind:'discovery'};
+ return {label:'Setup pending',kind:'pending'};
+}
+function coverageBadge(name){const c=coverageFor(name);return '<span class="coverage-label '+c.kind+'">'+c.label+'</span>';}
+function renderInstitutes(){
+ const q=$('instituteSearch').value.trim().toLowerCase();
+ const rows=institutes.filter(x=>x.type===institutesType&&(!q||x.name.toLowerCase().includes(q)||x.state.toLowerCase().includes(q))).sort(alphabet);
+ $('instituteDirectory').className='directory '+institutesType.toLowerCase()+'-theme';
+ $('instituteDirectory').innerHTML=rows.map(x=>'<div class="directory-item"><span class="inst-type">'+escapeHtml(x.type)+'</span><span class="directory-name">'+escapeHtml(x.name)+'</span><span class="directory-state">'+escapeHtml(x.state)+'</span><div class="directory-pending">'+coverageBadge(x.name)+'</div></div>').join('')||'<div class="empty">No matching institutes.</div>';
+}
+function sourceRow(s){
+ const title=s.name.startsWith(s.institution+' — ')?s.name.slice(s.institution.length+3):s.name;
+ const status=s.status||'pending';
+ return '<div class="source-row"><div><a class="source-link" href="'+safeHref(s.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(title)+' ↗</a><div class="source-type">'+escapeHtml(s.type)+(s.changed?' · Page changed':'')+'</div>'+(s.error?'<div class="source-type">'+escapeHtml(s.error)+'</div>':'')+'</div><div class="source-state '+(status==='healthy'?'healthy':status==='unreachable'?'unreachable':'')+'">'+escapeHtml(status)+'<br>'+(s.lastChecked?fmt(s.lastChecked,{hour:'2-digit',minute:'2-digit'}):'Not checked')+'</div></div>';
+}
 function renderSources(){
  const enabled=sources.filter(s=>s.enabled);
  $('sourceCount').textContent=enabled.filter(s=>s.status==='healthy').length+'/'+enabled.length;
  const checks=enabled.map(s=>s.lastChecked).filter(Boolean).sort().pop();
  $('sourceChecked').textContent=checks?'Last check '+fmt(checks,{hour:'2-digit',minute:'2-digit',day:'numeric',month:'short'}):'First check pending';
- $('sourceList').innerHTML=enabled.map(s=>{
-  const links=s.discoveredLinks||[];
-  return `<div class="source"><div><div class="source-name"><a href="${safeHref(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.name)} ↗</a></div><div class="source-type">${escapeHtml(s.type)} · ${escapeHtml(s.institution)}</div>${s.changed?'<div class="source-type" style="color:#a96a0c">Page changed — review notice</div>':''}${links.length?'<div class="source-type" style="margin-top:7px">'+links.length+' links checked</div>':''}${s.error?'<div class="source-type">'+escapeHtml(s.error)+'</div>':''}</div><div class="source-state ${s.status==='healthy'?'healthy':s.status==='unreachable'?'unreachable':''}">${escapeHtml(s.status||'pending')}<br>${s.lastChecked?fmt(s.lastChecked,{hour:'2-digit',minute:'2-digit'}):'Not checked'}</div></div>`;
- }).join('');
+ const rows=institutes.filter(i=>i.type===sourcesType).sort(alphabet);
+ $('sourceList').className='grouped-sources '+sourcesType.toLowerCase()+'-theme';
+ const card=(name,list,reference=false)=>'<article class="source-group"><header class="source-group-head"><div><h3>'+escapeHtml(name)+'</h3>'+(reference?'':coverageBadge(name))+'</div><span class="source-group-count">'+list.filter(s=>s.status==='healthy').length+'/'+list.length+' reachable</span></header>'+(list.length?list.sort(alphabet).map(sourceRow).join(''):'<div class="source-row source-type">No configured sources.</div>')+'</article>';
+ const main=rows.map(i=>card(i.name,enabled.filter(s=>s.institution===i.name))).join('');
+ const references=enabled.filter(s=>s.institution==='All '+sourcesType+'s');
+ $('sourceList').innerHTML=main+(references.length?card('Central reference sources',references,true):'');
 }
 function detail(title,items){
  if(!items?.length)return '';
@@ -89,6 +111,12 @@ async function load(){
 }
 ['search','instituteFilter','programmeFilter','modeFilter','gateFilter','verificationFilter'].forEach(id=>$(id).addEventListener('input',()=>{candidateLimit=24;renderAdmissions();}));
 $('instituteSearch').addEventListener('input',renderInstitutes);
+for(const button of document.querySelectorAll('[data-group][data-type]'))button.addEventListener('click',()=>{
+ const group=button.dataset.group,type=button.dataset.type;
+ if(group==='sources')sourcesType=type;else institutesType=type;
+ for(const item of document.querySelectorAll('[data-group="'+group+'"]'))item.setAttribute('aria-pressed',String(item===button));
+ if(group==='sources')renderSources();else renderInstitutes();
+});
 const viewNames=['admissions','sources','institutes'];
 function showView(){
  const requested=location.hash.slice(1);
