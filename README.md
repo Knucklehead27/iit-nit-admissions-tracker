@@ -24,7 +24,7 @@ Open http://localhost:4173
 
 ## Important limitations before public deployment
 
-1. This is a working starter, not yet a fully populated 54-institute admissions database. The source monitor currently contains a small initial set of official IIT Ropar and government directory pages. Add each IIT/NIT central admissions page and relevant department pages to `data/sources.json` for broad coverage.
+1. The institute directory contains 23 IITs and 31 NITs. The source registry includes an official institute homepage monitor for each institute plus the initial IIT Ropar admissions pages and government directory sources. Homepage monitoring confirms site reachability/change only; it does not mean the admissions subpage is fully configured. Replace or supplement each homepage with its verified central admissions page and relevant CSE/IT department pages in `data/sources.json`.
 2. Institute pages vary widely and some use PDFs, JavaScript, CAPTCHA or portals that block automated access. Such sources need manual review or a dedicated parser.
 3. Dates are intentionally not inferred from unreviewed page text. Verify every date and application link against the official advertisement before publishing it.
 4. For production use, add authentication to the admin endpoint, persistent database storage, backups, email/Telegram notifications, HTTPS, rate limits and a proper deployment host. Do not expose the write endpoint publicly as-is.
