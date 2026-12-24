@@ -24,6 +24,7 @@ public sealed record Candidate
     public string[] ModeEvidence {get;init;} = [];
     public NoticeLink[] ApplyLinks {get;init;} = [];
     public DateTimeOffset CheckedAt {get;init;}
+    public bool DeadlineFromOfficialFeed {get;init;}
     public bool Stale {get;init;}
     public string? ParseError {get;init;}
     public DateTimeOffset? LastAttempt {get;init;}
