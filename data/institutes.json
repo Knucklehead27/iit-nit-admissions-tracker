@@ -1,0 +1,272 @@
+[
+  {
+    "name": "IIT (BHU) Varanasi",
+    "type": "IIT",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "name": "IIT (ISM) Dhanbad",
+    "type": "IIT",
+    "state": "Jharkhand"
+  },
+  {
+    "name": "IIT Bhilai",
+    "type": "IIT",
+    "state": "Chhattisgarh"
+  },
+  {
+    "name": "IIT Bhubaneswar",
+    "type": "IIT",
+    "state": "Odisha"
+  },
+  {
+    "name": "IIT Bombay",
+    "type": "IIT",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "IIT Delhi",
+    "type": "IIT",
+    "state": "Delhi"
+  },
+  {
+    "name": "IIT Dharwad",
+    "type": "IIT",
+    "state": "Karnataka"
+  },
+  {
+    "name": "IIT Gandhinagar",
+    "type": "IIT",
+    "state": "Gujarat"
+  },
+  {
+    "name": "IIT Goa",
+    "type": "IIT",
+    "state": "Goa"
+  },
+  {
+    "name": "IIT Guwahati",
+    "type": "IIT",
+    "state": "Assam"
+  },
+  {
+    "name": "IIT Hyderabad",
+    "type": "IIT",
+    "state": "Telangana"
+  },
+  {
+    "name": "IIT Indore",
+    "type": "IIT",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "name": "IIT Jammu",
+    "type": "IIT",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "name": "IIT Jodhpur",
+    "type": "IIT",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "IIT Kanpur",
+    "type": "IIT",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "name": "IIT Kharagpur",
+    "type": "IIT",
+    "state": "West Bengal"
+  },
+  {
+    "name": "IIT Madras",
+    "type": "IIT",
+    "state": "Tamil Nadu"
+  },
+  {
+    "name": "IIT Mandi",
+    "type": "IIT",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "name": "IIT Palakkad",
+    "type": "IIT",
+    "state": "Kerala"
+  },
+  {
+    "name": "IIT Patna",
+    "type": "IIT",
+    "state": "Bihar"
+  },
+  {
+    "name": "IIT Roorkee",
+    "type": "IIT",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "IIT Ropar",
+    "type": "IIT",
+    "state": "Punjab"
+  },
+  {
+    "name": "IIT Tirupati",
+    "type": "IIT",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "name": "Dr. B. R. Ambedkar NIT Jalandhar",
+    "type": "NIT",
+    "state": "Punjab"
+  },
+  {
+    "name": "MANIT Bhopal",
+    "type": "NIT",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "name": "MNIT Jaipur",
+    "type": "NIT",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "MNNIT Allahabad",
+    "type": "NIT",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "name": "NIT Agartala",
+    "type": "NIT",
+    "state": "Tripura"
+  },
+  {
+    "name": "NIT Andhra Pradesh",
+    "type": "NIT",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "name": "NIT Arunachal Pradesh",
+    "type": "NIT",
+    "state": "Arunachal Pradesh"
+  },
+  {
+    "name": "NIT Calicut",
+    "type": "NIT",
+    "state": "Kerala"
+  },
+  {
+    "name": "NIT Delhi",
+    "type": "NIT",
+    "state": "Delhi"
+  },
+  {
+    "name": "NIT Durgapur",
+    "type": "NIT",
+    "state": "West Bengal"
+  },
+  {
+    "name": "NIT Goa",
+    "type": "NIT",
+    "state": "Goa"
+  },
+  {
+    "name": "NIT Hamirpur",
+    "type": "NIT",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "name": "NIT Jamshedpur",
+    "type": "NIT",
+    "state": "Jharkhand"
+  },
+  {
+    "name": "NIT Karnataka, Surathkal",
+    "type": "NIT",
+    "state": "Karnataka"
+  },
+  {
+    "name": "NIT Kurukshetra",
+    "type": "NIT",
+    "state": "Haryana"
+  },
+  {
+    "name": "NIT Manipur",
+    "type": "NIT",
+    "state": "Manipur"
+  },
+  {
+    "name": "NIT Meghalaya",
+    "type": "NIT",
+    "state": "Meghalaya"
+  },
+  {
+    "name": "NIT Mizoram",
+    "type": "NIT",
+    "state": "Mizoram"
+  },
+  {
+    "name": "NIT Nagaland",
+    "type": "NIT",
+    "state": "Nagaland"
+  },
+  {
+    "name": "NIT Patna",
+    "type": "NIT",
+    "state": "Bihar"
+  },
+  {
+    "name": "NIT Puducherry",
+    "type": "NIT",
+    "state": "Puducherry"
+  },
+  {
+    "name": "NIT Raipur",
+    "type": "NIT",
+    "state": "Chhattisgarh"
+  },
+  {
+    "name": "NIT Rourkela",
+    "type": "NIT",
+    "state": "Odisha"
+  },
+  {
+    "name": "NIT Sikkim",
+    "type": "NIT",
+    "state": "Sikkim"
+  },
+  {
+    "name": "NIT Silchar",
+    "type": "NIT",
+    "state": "Assam"
+  },
+  {
+    "name": "NIT Srinagar",
+    "type": "NIT",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "name": "NIT Tiruchirappalli",
+    "type": "NIT",
+    "state": "Tamil Nadu"
+  },
+  {
+    "name": "NIT Uttarakhand",
+    "type": "NIT",
+    "state": "Uttarakhand"
+  },
+  {
+    "name": "NIT Warangal",
+    "type": "NIT",
+    "state": "Telangana"
+  },
+  {
+    "name": "SVNIT Surat",
+    "type": "NIT",
+    "state": "Gujarat"
+  },
+  {
+    "name": "VNIT Nagpur",
+    "type": "NIT",
+    "state": "Maharashtra"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"id":"iitropar-phd","name":"IIT Ropar — PhD admissions","url":"https://www.iitrpr.ac.in/phd","institution":"IIT Ropar","type":"Official admissions page","enabled":true},
+  {"id":"iitropar-cse","name":"IIT Ropar — CSE admissions","url":"https://cse.iitrpr.ac.in/admissions/phd","institution":"IIT Ropar","type":"Department page","enabled":true},
+  {"id":"iitropar-mtech","name":"IIT Ropar — M.Tech admissions","url":"https://www.iitrpr.ac.in/pg-admissions/MTech","institution":"IIT Ropar","type":"Official admissions page","enabled":true},
+  {"id":"iit-directory","name":"Government directory — all IITs","url":"https://www.indiascienceandtechnology.gov.in/organisations/centres-of-higher-learning/iits?language=en","institution":"All IITs","type":"Government institute directory","enabled":true},
+  {"id":"nit-directory","name":"Government directory — all NITs","url":"https://www.indiascienceandtechnology.gov.in/organisations/nits?language=en","institution":"All NITs","type":"Government institute directory","enabled":true},
+  {"id":"nit-datahub","name":"Ministry of Education — NIT DataHub","url":"https://mismoe.mnit.ac.in/home","institution":"All NITs","type":"Government institute directory","enabled":true}
+]

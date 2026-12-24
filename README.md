@@ -1,0 +1,42 @@
+# IIT/NIT Admissions Tracker
+
+A responsive admissions dashboard with a Node.js backend, official-source page monitor, filters, direct application/notice links, and a timeline for application, test, interview, result and registration dates.
+
+## Run locally
+
+Requirements: Node.js 18 or newer. No npm packages are required.
+
+```bash
+npm start
+```
+
+Open http://localhost:4173
+
+## Live update behaviour
+
+- The backend checks the configured official pages on startup and every 6 hours.
+- Use **Check official pages** to request an immediate check.
+- The dashboard refreshes API data every 60 seconds.
+- A page change is flagged for review; it is not automatically treated as a new admission or a confirmed deadline.
+- Add/edit monitored pages in `data/sources.json`.
+- Add verified opportunities to `data/admissions.json`, or POST a JSON opportunity to `/api/admissions`.
+- Source check state is stored in `data/source-state.json`.
+
+## Important limitations before public deployment
+
+1. This is a working starter, not yet a fully populated 54-institute admissions database. The source monitor currently contains a small initial set of official IIT Ropar and government directory pages. Add each IIT/NIT central admissions page and relevant department pages to `data/sources.json` for broad coverage.
+2. Institute pages vary widely and some use PDFs, JavaScript, CAPTCHA or portals that block automated access. Such sources need manual review or a dedicated parser.
+3. Dates are intentionally not inferred from unreviewed page text. Verify every date and application link against the official advertisement before publishing it.
+4. For production use, add authentication to the admin endpoint, persistent database storage, backups, email/Telegram notifications, HTTPS, rate limits and a proper deployment host. Do not expose the write endpoint publicly as-is.
+
+## API
+
+- `GET /api/health`
+- `GET /api/admissions`
+- `GET /api/sources`
+- `POST /api/refresh`
+- `POST /api/admissions` (admin-only in a production deployment)
+
+## Seed listing
+
+The seed listing is the IIT Ropar CSE part-time PhD advertisement for AY 2026–27, with a published deadline of 26 December 2026 at 6:00 PM IST. Its official advertisement and application links are included in the dashboard. Check the official notice for eligibility and any subsequent updates.

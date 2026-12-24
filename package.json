@@ -1,0 +1,8 @@
+{
+  "name": "iit-nit-admissions-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official-source admissions tracker for IITs and NITs",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
