@@ -139,23 +139,18 @@ function extractedRecord({title,text,url,source,links=[],kind='HTML',status='par
 // Filter publication independently of discovery: broad crawl links are not admission records.
 const TARGET_PROGRAMME=/\b(?:ph[.\s_-]*d|doctoral|m[.\s_-]*tech|m[.\s_-]*s[.\s_-]*(?:\(?research\)?|by research))\b/i;
 const OUTSIDE_SCOPE=/\b(?:post[ -]?doctoral|postdoc|ipdf|recruitment|jrf|junior research fellow|project associate|faculty position|faculty on temporary|post of|leave application|open elective|academic calendar|class timetable|time table|end semester examinations?|dissertation|name correction|hostel|orientation|alumni awards|placement (?:brochure|brouchure)|students[’']? council|scholarship applications|faculty development|short.term course|international conference|teaching assistantship|semester registration|pre[ -]?registration|ph[.\s]*d awarded|centenary carnival|quality improvement programme|refund|existing b[.\s]*tech.*semester)\b/i;
-const ADMISSION_CONTEXT=/admission|admit(?:ted|ting)?|apply|application|brochure|prospectus|spot round|information bulletin|call for|selection process|shortlist|selection list|selected candidates|entrance exam|counsell?ing|written test|interview|reporting|vacan(?:cy|cies)/i;
+const APPLICATION_CONTEXT=/\b(?:admissions?|apply|applications?|brochure|prospectus|spot round|information bulletin|call for|advertisement|vacan(?:cy|cies))\b/i;
+const NON_APPLICATION=/\b(?:results?|shortlist(?:ed|ing)?|short[ -]?list(?:ed|ing)?|selection list|selected (?:candidates|candidate|students)|candidates selected|provisionally selected|provisional selection|merit list|final selection|selected for admission|written test|entrance (?:test|exam)|interviews?|counsell?ing|reporting|registration guidelines|registration instructions|new entrants|admitted students|fee structure|seat matrix|admission instructions|submission of documents|documents to be submitted|selection process|selection schedule|hall allotment)\b/i;
 function scopeText(value){try{return decodeURIComponent(String(value||'')).replace(/[_%\-]+/g,' ');}catch{return String(value||'');}}
 function isAdmissionCandidate(c){
  const identity=scopeText(c.title)+' '+scopeText(c.noticeUrl);
- // Examine notice label/path, not surrounding navigation or institution homepage.
- if(OUTSIDE_SCOPE.test(identity))return false;
- const evidence=[...(c.eligibilityEvidence||[]),...(c.dateEvidence||[]).map(d=>d.evidence||''),...(c.modeEvidence||[])].join(' ');
+ if(OUTSIDE_SCOPE.test(identity)||NON_APPLICATION.test(identity))return false;
+ const evidence=[...(c.eligibilityEvidence||[]),...(c.dateEvidence||[]).filter(d=>['Application deadline','Application opens'].includes(d.event)).map(d=>d.evidence||''),...(c.modeEvidence||[])].join(' ');
  const programmes=(c.programmes||[]).some(p=>['PhD','M.Tech','MS Research'].includes(p));
- const target=TARGET_PROGRAMME.test(identity)||programmes;
- if(!target)return false;
- if(ADMISSION_CONTEXT.test(identity))return true;
+ if(!TARGET_PROGRAMME.test(identity)&&!programmes)return false;
+ if(APPLICATION_CONTEXT.test(identity))return true;
  if(c.parseStatus!=='parsed')return false;
- // Generic labels are acceptable only when extracted text supports the target admission.
- return ADMISSION_CONTEXT.test(evidence)&&(
-  (c.dateEvidence||[]).some(d=>['Application deadline','Application opens'].includes(d.event))||
-  /(?:admission|applications? (?:are )?invited|apply for).{0,100}(?:ph[.\s]*d|doctoral|m[.\s]*tech|ms research)|(?:ph[.\s]*d|doctoral|m[.\s]*tech|ms research).{0,100}(?:admission|application form|eligibility)/i.test(evidence)
- );
+ return /\b(?:applications? (?:are )?invited|apply for|application deadline|last date (?:for|of) application|admission brochure|admission notification)\b/i.test(evidence);
 }
 function hasAdmissionEvidence(record,text) {
   return isAdmissionCandidate(record) && record.programmes.length>0 && ADMISSION.test(record.title+' '+text) && (record.dateEvidence.length>0 || record.applyLinks.length>0 || record.eligibilityEvidence.length>0 || /admission|brochure|prospectus|advertisement/i.test(record.title));
