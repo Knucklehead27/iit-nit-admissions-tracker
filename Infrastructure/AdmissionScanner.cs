@@ -126,6 +126,15 @@ public sealed class AdmissionScanner(IAdmissionRepository store,NoticeExtractor 
                 catch(Exception e)when(!ct.IsCancellationRequested){AddLink(link,e.Message);}
             }
             foreach(var link in found.Where(l=>l.IsPdf&&l.Score>=10&&!seen.Contains(l.Url)&&NoticeExtractor.SameInstitution(l.Url,source.Url)).Take(8))AddLink(link,"Not yet text-extracted");
+            if(candidates.ContainsKey(doc.Url))
+            {
+                var linked=links.Where(l=>l.IsPdf&&candidates.ContainsKey(l.Url)).Select(l=>candidates[l.Url]);
+                if(AdmissionPolicy.CombineAdvertisement(c2,linked) is Candidate combined)
+                {
+                    candidates.Remove(doc.Url);
+                    candidates[combined.NoticeUrl]=combined;
+                }
+            }
         }
         try{
             var root=await Fetch(source.Url,source.Url,ct);

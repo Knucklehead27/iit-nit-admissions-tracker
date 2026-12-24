@@ -138,11 +138,28 @@ public sealed class NoticeExtractor
     }
     public Candidate Extract(SourceConfig source,string title,string url,string text,string kind,NoticeLink[] links,string status="parsed")
     {
+        if(kind=="PDF" && Rx(@"^(?:click here|here|details|download|view|link|pdf|download notice|view brochure)$").IsMatch(Clean(title)))
+        {
+            var filename=Path.GetFileNameWithoutExtension(new Uri(url).AbsolutePath);
+            var description=Clean(AdmissionPolicy.Normalize(filename));
+            if(AdmissionPolicy.Programme.IsMatch(description))title=description;
+        }
         var combined=title+"\n"+text;
         var programmes=new List<string>();var modes=new List<string>();
         if(Rx(@"\bph\.?\s*d\b|doctoral").IsMatch(combined))programmes.Add("PhD");
         if(Rx(@"\bm\.?\s*tech\b").IsMatch(combined))programmes.Add("M.Tech");
         if(Rx(@"\bm\.?\s*s\.?\s*(?:\(?research\)?|by research)").IsMatch(combined))programmes.Add("MS Research");
+        // Eligibility text often names a qualifying degree rather than the programme on offer.
+        var identity=AdmissionPolicy.Normalize(title);
+        if(!AdmissionPolicy.Programme.IsMatch(identity))identity=AdmissionPolicy.Normalize(new Uri(url).AbsolutePath);
+        if(AdmissionPolicy.Programme.IsMatch(identity))
+        {
+            var named=new List<string>();
+            if(Rx(@"\bph[.\s]*d\b|doctoral").IsMatch(identity))named.Add("PhD");
+            if(Rx(@"\bm[.\s]*tech\b").IsMatch(identity))named.Add("M.Tech");
+            if(Rx(@"\bm[.\s]*s[.\s]*(?:\(?research\)?|by research)").IsMatch(identity))named.Add("MS Research");
+            if(named.Count>0)programmes=named;
+        }
         foreach(var (name,pattern) in new[]{("Full-time","full[ -]?time"),("Part-time","part[ -]?time"),("Sponsored","sponsored"),("External","external")})if(Rx(@"\b"+pattern+@"\b").IsMatch(combined))modes.Add(name);
         var applies=links.Where(l=>!l.IsPdf&&!AdmissionPolicy.IsExcluded(l.Title,l.Url)&&Rx(@"\b(?:apply(?: online| now)?|online application(?: form| portal)?|application (?:form|portal|link))\b").IsMatch(l.Title)).ToList();
         foreach(var line in text.Split('\n').Where(l=>Rx(@"apply|application (?:form|portal|link)").IsMatch(l)))foreach(Match link in Rx(@"https?://[^\s<>""]+").Matches(line))

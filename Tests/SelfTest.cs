@@ -11,7 +11,7 @@ public static class SelfTest
         Require(AdmissionPolicy.IsApplication(c),"Admission rejected");
         Require(c.DateEvidence.Length==2&&c.DateEvidence.Any(d=>d.Date=="2026-12-26"),"Application dates incorrect");
         Require(c.ApplyLinks.Length==1&&c.GateEvidence.Length==1,"Evidence missing");
-        foreach(var title in new[]{"PhD Admission Results","PhD Shortlisted Candidates","PhD Provisional Selection List","M.Tech reporting instructions","PhD interview schedule","M.Tech Leave Application","Post-Doctoral Fellowship application","MBA Admission","PhD hostel admission"})
+        foreach(var title in new[]{"Syllabus for M.Tech Admission","PhD Admission Results","PhD Shortlisted Candidates","PhD Provisional Selection List","M.Tech reporting instructions","PhD interview schedule","M.Tech Leave Application","Post-Doctoral Fellowship application","MBA Admission","PhD hostel admission"})
             Require(!AdmissionPolicy.IsApplication(c with{Title=title,NoticeUrl="https://example.ac.in/notice",Programmes=title.Contains("MBA")?[]:c.Programmes}),"Excluded notice: "+title);
         Require(!NoticeExtractor.SameInstitution("https://example.ac.in.evil.test/x",source.Url),"Cross domain accepted");
         Require(NoticeExtractor.DateIso("31 February 2026") is null,"Invalid date accepted");
@@ -45,6 +45,12 @@ public static class SelfTest
         Expect("Interview deadline 14 December 2026",null);
         Expect(NoticeExtractor.Text("<!--Application deadline 22 Dec 2026--><del>Apply by 20 Dec 2026</del>Apply by 26 Dec 2026"),"2026-12-26");
         Require(NoticeExtractor.Links("<!--<a href='/old.pdf'>PhD admission</a>--><a href='/phd_application.pdf'>Details</a>",source.Url) is [{Score:>=8}],"Hidden link or PDF ranking failed");
+        var page=e.Extract(source,"PhD admissions","https://example.ac.in/phd","Eligibility M.Tech. Last date for application: 26 December 2026","HTML",[]);
+        var ad=c with {Title="Advertisement"};
+        Require(page.Programmes.SequenceEqual(new[]{"PhD"}),"Eligibility degree classified as programme");
+        Require(AdmissionPolicy.CombineAdvertisement(page,[ad])?.SourceUrl==page.NoticeUrl,"Matching advertisement missed");
+        Require(AdmissionPolicy.CombineAdvertisement(page,[ad,ad]) is null,"Multiple advertisements collapsed");
+        Require(AdmissionPolicy.CombineAdvertisement(page,[ad with{DateEvidence=[]}]) is null,"Unknown deadline collapsed");
         Console.WriteLine("All application policy, date, URL and evidence checks passed.");
     }
 }
