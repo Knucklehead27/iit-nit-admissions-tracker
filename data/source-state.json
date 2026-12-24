@@ -1,7 +1,7 @@
 {
   "iitropar-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:43.7311915+00:00",
+    "lastChecked": "2026-12-24T12:34:59.3877082+00:00",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -14,10 +14,10 @@
   },
   "iit-directory": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:43.7311867+00:00",
-    "hash": "4179b639d5673fb3a76de170b260b7ac4c26e3d9a194ae8f50a742099cd6c8da",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T12:34:57.8827525+00:00",
+    "hash": "8c8d50999ba2758140d6032c506e0d43eb430e99022a1a2af009fd822172ff84",
+    "changed": true,
+    "changes": 1,
     "error": null,
     "discoveredLinks": [
       {
@@ -34,7 +34,7 @@
   },
   "nit-directory": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:43.7311764+00:00",
+    "lastChecked": "2026-12-24T12:34:57.8827409+00:00",
     "hash": "00457d526afe0ca79555285012946c865a2bde695dabe5ad3bf6eb41088d26b5",
     "changed": false,
     "changes": 0,
@@ -54,83 +54,33 @@
   },
   "iitropar-cse": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:45.0592525+00:00",
+    "lastChecked": "2026-12-24T12:34:59.6590448+00:00",
     "hash": "c68fc5aa0501ad468e5a1dd62e74b67152b2e59c7737ced4c437e87bf52fc948",
     "changed": false,
     "changes": 0,
     "error": null,
     "discoveredLinks": [],
-    "candidates": [
-      {
-        "id": "9457f5d21a1663dacd379894",
-        "institution": "IIT Ropar",
-        "sourceName": "IIT Ropar \u2014 CSE admissions",
-        "sourceUrl": "https://cse.iitrpr.ac.in/admissions/phd",
-        "noticeUrl": "https://cse.iitrpr.ac.in/admissions/phd",
-        "title": "Department of CSE | IIT Ropar",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [
-          "Department of CSE | IIT Ropar"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:45.9936523+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 0,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "iitropar-mtech": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:46.0002397+00:00",
+    "lastChecked": "2026-12-24T12:35:01.668572+00:00",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
     "error": null,
     "discoveredLinks": [],
-    "candidates": [
-      {
-        "id": "66493291e70d3823829bd8cc",
-        "institution": "IIT Ropar",
-        "sourceName": "IIT Ropar \u2014 M.Tech admissions",
-        "sourceUrl": "https://www.iitrpr.ac.in/pg-admissions/MTech",
-        "noticeUrl": "https://www.iitrpr.ac.in/pg-admissions/MTech",
-        "title": "IIT Ropar",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:46.2316602+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 0,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "nit-datahub": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:46.9758595+00:00",
+    "lastChecked": "2026-12-24T12:35:00.0413725+00:00",
     "hash": "ad6fe1a3c0abc9a6469c9d429be2b5137dfb8c17e30c600762bc985870cad754",
     "changed": false,
     "changes": 0,
@@ -143,7 +93,7 @@
   },
   "inst-iit-ropar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:46.2404968+00:00",
+    "lastChecked": "2026-12-24T12:35:01.9272103+00:00",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -156,7 +106,7 @@
   },
   "inst-iit-bhilai": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:46.4794407+00:00",
+    "lastChecked": "2026-12-24T12:35:01.1760544+00:00",
     "hash": "2051976635a9a3d484908ae0c8ff2222466e9e5e0c642d00df62186cb6de4885",
     "changed": false,
     "changes": 0,
@@ -322,7 +272,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:48.946737+00:00",
+        "checkedAt": "2026-12-24T12:35:03.5467478+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -390,7 +341,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:49.3701629+00:00",
+        "checkedAt": "2026-12-24T12:35:03.9742287+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -434,7 +386,8 @@
           "150 Part Time PhD Candidates"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:49.8076763+00:00",
+        "checkedAt": "2026-12-24T12:35:04.3901454+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -446,7 +399,7 @@
   },
   "inst-iit-ism-dhanbad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:46.4087961+00:00",
+    "lastChecked": "2026-12-24T12:35:00.2398619+00:00",
     "hash": "3205fd03355b13ec8efecafdfb34fb11c5c2ec347999edf9459e858a83c0ce41",
     "changed": false,
     "changes": 1,
@@ -504,7 +457,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:49.2981261+00:00",
+        "checkedAt": "2026-12-24T12:35:02.9359913+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "No readable PDF text or extraction limit",
         "lastAttempt": null
@@ -578,185 +532,10 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:50.5612479+00:00",
+        "checkedAt": "2026-12-24T12:35:04.1930843+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
-        "lastAttempt": null
-      },
-      {
-        "id": "4cae66d8bf6151b41db90fa9",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/GATE%20Cut%20Off%20Round%201%20IIT%20Dhanbad.pdf",
-        "title": "2026-27",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [
-          "Artificial Intelligence \u0026 Data Science AI 754 698 730 579 586 461 484",
-          "Computer Science and Engineering CS 762 698 739 597 506 484 743"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [
-          "GATE CUT OFF SCORE Round 01_ SESSION 2026"
-        ],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.2479804+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      },
-      {
-        "id": "4c0d95e73340139dbab4040e",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/GATE%20Cut%20off%20Round%2010%20(1).pdf",
-        "title": "GATE Cutoff Round 10 for M. Tech Admission 2026",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "M.Tech"
-        ],
-        "modes": [],
-        "departmentEvidence": [
-          "Artificial Intelligence \u0026 Data Science AI 667 640 667 503 395 381 320 389",
-          "Computer Science and Engineering CS 683 632 681 502 423 269 325 294"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [
-          "GATE CUT OFF SCORE Round 10 _ SESSION 2026-2027"
-        ],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.7099477+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      },
-      {
-        "id": "b7455bb424653a0ac26aacaf",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/Shuttle%20Services%20from%20Dhanbad%20Railway%20Station%20to%20IIT(ISM),%20Campus%20_2026.pdf",
-        "title": "The Shuttle Services from Dhanbad Railway Station to IIT(ISM), Campus",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.7102405+00:00",
-        "stale": false,
-        "parseError": "Not yet text-extracted",
-        "lastAttempt": null
-      },
-      {
-        "id": "77168ddb734a6f8f7d2dd052",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/GATE_cut_off_Round_10.pdf",
-        "title": "2025-26",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.7106362+00:00",
-        "stale": false,
-        "parseError": "Not yet text-extracted",
-        "lastAttempt": null
-      },
-      {
-        "id": "81ec4fd961f9d716b86107d5",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/GATE%20cut%20off%2024-25.pdf",
-        "title": "2024-25",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.710891+00:00",
-        "stale": false,
-        "parseError": "Not yet text-extracted",
-        "lastAttempt": null
-      },
-      {
-        "id": "f111f99e08d683a31562c189",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/gate_cutoff_for_23_24.pdf",
-        "title": "2023-24",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.71113+00:00",
-        "stale": false,
-        "parseError": "Not yet text-extracted",
-        "lastAttempt": null
-      },
-      {
-        "id": "2197a79d3c8e247d03e84b19",
-        "institution": "IIT (ISM) Dhanbad",
-        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
-        "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/gate_cutoff_for_22_23.pdf",
-        "title": "2022-23",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.7113364+00:00",
-        "stale": false,
-        "parseError": "Not yet text-extracted",
         "lastAttempt": null
       },
       {
@@ -767,19 +546,28 @@
         "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/2021.pdf",
         "title": "2021-22",
         "kind": "PDF",
-        "parseStatus": "link-only",
+        "parseStatus": "parsed",
         "reviewStatus": "Needs verification",
-        "programmes": [],
+        "programmes": [
+          "M.Tech"
+        ],
         "modes": [],
-        "departmentEvidence": [],
+        "departmentEvidence": [
+          "Computer Science and Engineering 676 446 354 619 650 246 307 377 - -"
+        ],
         "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
+        "gateEvidence": [
+          "GATE CUT OFF SCORE FOR MTECH 2021-2022"
+        ],
+        "eligibilityEvidence": [
+          "GATE CUT OFF SCORE FOR MTECH 2021-2022"
+        ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.711531+00:00",
+        "checkedAt": "2026-12-24T12:35:05.4221609+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
-        "parseError": "Not yet text-extracted",
+        "parseError": null,
         "lastAttempt": null
       },
       {
@@ -800,18 +588,19 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.7116737+00:00",
+        "checkedAt": "2026-12-24T12:35:05.4224243+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
       },
       {
-        "id": "b183c770f09d7a3fb6224995",
+        "id": "2a45d619869e5b287fe7fb8a",
         "institution": "IIT (ISM) Dhanbad",
         "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
         "sourceUrl": "https://www.iitism.ac.in/",
-        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/brochure/GATE%20Cut%20Off%20Round%201%202025.pdf",
-        "title": "M.Tech. GATE Round 1 Cut off 2025-26",
+        "noticeUrl": "https://admission.iitism.ac.in/assets/admission/mtech/brochure/PV-MTech-2024.pdf",
+        "title": "Physical Verification of Documents of new M.Tech students 2024",
         "kind": "PDF",
         "parseStatus": "link-only",
         "reviewStatus": "Needs verification",
@@ -825,7 +614,34 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:51.7119144+00:00",
+        "checkedAt": "2026-12-24T12:35:05.4226365+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": "Not yet text-extracted",
+        "lastAttempt": null
+      },
+      {
+        "id": "c07c9f6b57169e9d4a06bd43",
+        "institution": "IIT (ISM) Dhanbad",
+        "sourceName": "IIT (ISM) Dhanbad \u2014 official institute website",
+        "sourceUrl": "https://www.iitism.ac.in/",
+        "noticeUrl": "https://admissions.iitism.ac.in/mtech/assets/admission/mtech/brochure/Notice%20for%20M%20Tech.pdf",
+        "title": "Physical Verification of Documents of M.Tech candidates",
+        "kind": "PDF",
+        "parseStatus": "link-only",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "M.Tech"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:35:05.4228349+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -837,7 +653,7 @@
   },
   "iitbhilai-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:49.8120106+00:00",
+    "lastChecked": "2026-12-24T12:35:04.394461+00:00",
     "hash": "2211cccd45c25640eb0b6d9dafb4e35b88ac3f0649740fc62e0ab986ef38d4c5",
     "changed": false,
     "changes": 0,
@@ -887,10 +703,10 @@
   },
   "inst-iit-bhubaneswar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:48.1388993+00:00",
-    "hash": "d9062ffbce2ac5efbb5f0d87e344a90c40fa114b9803fd31826d9555e8108613",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T12:35:02.1912742+00:00",
+    "hash": "04465797249b733ec1bdd09fd392d06cea38372632e1e8e0bcbdffadd14d2ba1",
+    "changed": true,
+    "changes": 1,
     "error": null,
     "discoveredLinks": [
       {
@@ -1012,7 +828,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:51.6043828+00:00",
+        "checkedAt": "2026-12-24T12:35:07.3997803+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1067,7 +884,8 @@
           "d) Sponsored under \u201CArtificial Intelligence and High"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:52.9063877+00:00",
+        "checkedAt": "2026-12-24T12:35:08.5208073+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1079,10 +897,10 @@
   },
   "inst-iit-delhi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:51.7174463+00:00",
-    "hash": "89421a91972ab85460f00a641d91dcccf09932be6158c101a7e342932d95a9f4",
+    "lastChecked": "2026-12-24T12:35:05.4264911+00:00",
+    "hash": "e309eb8a78bafdbc0ae6d90a9b645c433610ed077d86a4b44fd2b0da1da698d3",
     "changed": true,
-    "changes": 2,
+    "changes": 3,
     "error": null,
     "discoveredLinks": [
       {
@@ -1240,7 +1058,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:55.3576044+00:00",
+        "checkedAt": "2026-12-24T12:35:09.0359059+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1265,7 +1084,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:57.5780422+00:00",
+        "checkedAt": "2026-12-24T12:35:11.5384281+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1358,7 +1178,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:00:56.8917671+00:00",
+        "checkedAt": "2026-12-24T12:35:10.7907699+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1370,10 +1191,10 @@
   },
   "inst-iit-gandhinagar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:54.6568336+00:00",
-    "hash": "c8281cc39f80b8bdc737f987acb1e664330d122f12c3f07eeb99973e2cfe8fea",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T12:35:09.7394198+00:00",
+    "hash": "a064ca63510bf642fb19cde780e552ad09a5a9bb233cf32de38dfe307f172cc7",
+    "changed": true,
+    "changes": 1,
     "error": null,
     "discoveredLinks": [
       {
@@ -1402,7 +1223,7 @@
   },
   "inst-iit-bhu-varanasi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:43.7311638+00:00",
+    "lastChecked": "2026-12-24T12:34:57.8827288+00:00",
     "hash": "6d70e06ae5d83d7e408e68ca40e6bc8fb694d0ac9364b54499fd03ec687d41b7",
     "changed": false,
     "changes": 0,
@@ -1542,7 +1363,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:52.6648574+00:00",
+        "checkedAt": "2026-12-24T12:35:05.7332429+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1580,7 +1402,8 @@
           "scholarships and part-time for aspiring scholars. The Department has"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.1377712+00:00",
+        "checkedAt": "2026-12-24T12:35:07.035823+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1592,7 +1415,7 @@
   },
   "inst-iit-bombay": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:50.2575497+00:00",
+    "lastChecked": "2026-12-24T12:35:04.8481781+00:00",
     "hash": "1741140503b10cbaec80bbe6553a2d3533f12ef0e36afd20727a4df4d1d80041",
     "changed": false,
     "changes": 1,
@@ -1690,7 +1513,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:53.3343691+00:00",
+        "checkedAt": "2026-12-24T12:35:08.0710673+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1741,7 +1565,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:53.8297565+00:00",
+        "checkedAt": "2026-12-24T12:35:08.547824+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1771,7 +1596,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.325212+00:00",
+        "checkedAt": "2026-12-24T12:35:09.0229184+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1796,7 +1622,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.3255321+00:00",
+        "checkedAt": "2026-12-24T12:35:09.0232209+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -1819,7 +1646,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.3257242+00:00",
+        "checkedAt": "2026-12-24T12:35:09.0234227+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -1842,7 +1670,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.3258897+00:00",
+        "checkedAt": "2026-12-24T12:35:09.0236192+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -1865,7 +1694,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.3260343+00:00",
+        "checkedAt": "2026-12-24T12:35:09.02382+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -1915,7 +1745,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:54.5895871+00:00",
+        "checkedAt": "2026-12-24T12:35:09.2886607+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -1940,7 +1771,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:54.5898688+00:00",
+        "checkedAt": "2026-12-24T12:35:09.2891428+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -1952,49 +1784,23 @@
   },
   "iitb-cse-mtech": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:54.5927299+00:00",
+    "lastChecked": "2026-12-24T12:35:09.2949325+00:00",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
     "error": null,
     "discoveredLinks": [],
-    "candidates": [
-      {
-        "id": "f56825bb9cec697cb21fff08",
-        "institution": "IIT Bombay",
-        "sourceName": "IIT Bombay \u2014 CSE M.Tech admissions",
-        "sourceUrl": "https://www.cse.iitb.ac.in/admissions/pg/mtech",
-        "noticeUrl": "https://www.cse.iitb.ac.in/admissions/pg/mtech",
-        "title": "Department of Computer Science and Engineering. IIT Bombay",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [
-          "Department of Computer Science and Engineering. IIT Bombay"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:55.9675302+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 0,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "iitgn-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:55.6208634+00:00",
-    "hash": "cf956281328d96b789864215bd46100ca07822162c9d3aaf74e86d19668391a7",
+    "lastChecked": "2026-12-24T12:35:10.1349374+00:00",
+    "hash": "2f73390372b5a5d95968d3a26cccb408ad7fb94f7d8ddeb54cad7de86be1549a",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -2193,7 +1999,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:00:56.3869672+00:00",
+        "checkedAt": "2026-12-24T12:35:11.0137181+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2251,7 +2058,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:00:57.2262277+00:00",
+        "checkedAt": "2026-12-24T12:35:11.8456054+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2309,7 +2117,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:00:57.5805237+00:00",
+        "checkedAt": "2026-12-24T12:35:12.221379+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2383,7 +2192,8 @@
           "Regular(RR): Fulltime residential research candidate."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:57.90873+00:00",
+        "checkedAt": "2026-12-24T12:35:12.6001801+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2427,7 +2237,8 @@
           "considered for full time PhD students for \u00BB Study a diverse range of courses that"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:57.9464949+00:00",
+        "checkedAt": "2026-12-24T12:35:14.2825052+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2439,7 +2250,7 @@
   },
   "iitb-cse-pg": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:55.9696927+00:00",
+    "lastChecked": "2026-12-24T12:35:10.4870041+00:00",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -2452,46 +2263,20 @@
   },
   "iitb-cse-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:56.2517994+00:00",
+    "lastChecked": "2026-12-24T12:35:10.7226857+00:00",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
     "error": null,
     "discoveredLinks": [],
-    "candidates": [
-      {
-        "id": "1a990870507d1ca8b91ea746",
-        "institution": "IIT Bombay",
-        "sourceName": "IIT Bombay \u2014 CSE PhD admissions",
-        "sourceUrl": "https://www.cse.iitb.ac.in/admissions/pg/phd",
-        "noticeUrl": "https://www.cse.iitb.ac.in/admissions/pg/phd",
-        "title": "Department of Computer Science and Engineering. IIT Bombay",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [],
-        "modes": [],
-        "departmentEvidence": [
-          "Department of Computer Science and Engineering. IIT Bombay"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:56.532101+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      }
-    ],
+    "candidates": [],
     "checkedChildren": 0,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "inst-iit-hyderabad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:57.9491333+00:00",
+    "lastChecked": "2026-12-24T12:35:14.288686+00:00",
     "hash": "32ed8a6883e0c94dfb2d90e072dd2bb4db31fcf19e6aedb57846873f74f36ae8",
     "changed": false,
     "changes": 0,
@@ -2592,7 +2377,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:00:59.5524355+00:00",
+        "checkedAt": "2026-12-24T12:35:15.9921503+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2652,7 +2438,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:01:00.3066622+00:00",
+        "checkedAt": "2026-12-24T12:35:16.81806+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2692,7 +2479,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.305683+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6553821+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2715,7 +2503,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3058617+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6556109+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2738,7 +2527,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3060274+00:00",
+        "checkedAt": "2026-12-24T12:35:17.655789+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2761,7 +2551,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3062055+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6559474+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2784,7 +2575,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3063595+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6561016+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2807,7 +2599,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3065688+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6562521+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2830,7 +2623,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3082494+00:00",
+        "checkedAt": "2026-12-24T12:35:17.656405+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2853,7 +2647,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3085494+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6565678+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2876,7 +2671,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.3087395+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6567592+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2924,7 +2720,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:01.5809145+00:00",
+        "checkedAt": "2026-12-24T12:35:17.946001+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -2947,7 +2744,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.5810895+00:00",
+        "checkedAt": "2026-12-24T12:35:17.9462156+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2970,7 +2768,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.581309+00:00",
+        "checkedAt": "2026-12-24T12:35:17.9463868+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -2993,7 +2792,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.5815681+00:00",
+        "checkedAt": "2026-12-24T12:35:17.9465594+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -3016,7 +2816,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.5817913+00:00",
+        "checkedAt": "2026-12-24T12:35:17.9467525+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -3039,7 +2840,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.5820456+00:00",
+        "checkedAt": "2026-12-24T12:35:17.9469178+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -3062,7 +2864,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:01.5822498+00:00",
+        "checkedAt": "2026-12-24T12:35:17.9470752+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -3074,7 +2877,7 @@
   },
   "inst-iit-dharwad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:54.2333492+00:00",
+    "lastChecked": "2026-12-24T12:35:07.591516+00:00",
     "hash": "5b844ef0d443f16bc1e5d68931fe2f3a8b588b75477f5b9ea079837b7cb8580d",
     "changed": false,
     "changes": 0,
@@ -3348,73 +3151,18 @@
         ],
         "applyLinks": [],
         "checkedAt": "2026-12-24T12:01:20.623576+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
+        "deadlineFromOfficialFeed": false,
+        "stale": true,
+        "parseError": "A task was canceled.",
+        "lastAttempt": "2026-12-24T12:35:07.591516+00:00"
       },
       {
-        "id": "5acff48fddd9f7d09590fc9a",
+        "id": "9b02e1dbff98c96c9342ed9c",
         "institution": "IIT Dharwad",
         "sourceName": "IIT Dharwad \u2014 official institute website",
         "sourceUrl": "https://iitdh.ac.in/",
-        "noticeUrl": "https://www.iitdh.ac.in/sites/default/files/2026-10/M.Tech_.%5BR%5D_Admission%20Brochure_Spring%202026-27%20%281%29.pdf",
-        "title": "M.Tech.(R) Admission brochure for Spring 2026-27",
-        "kind": "PDF",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD",
-          "M.Tech"
-        ],
-        "modes": [
-          "Full-time",
-          "Sponsored",
-          "External"
-        ],
-        "departmentEvidence": [
-          "F. DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING (CSE)\u200B 11",
-          "F.5. Syllabus \u2013 Computer Science and Engineering\u200B 13",
-          "F. DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING"
-        ],
-        "dateEvidence": [],
-        "gateEvidence": [
-          "F.1.b.2 Minimum score in GATE\u200B 11",
-          "(i) GATE Qualified (not necessarily have a valid GATE score) OR Clearing a written test",
-          "\u25CF\u200B NET/GATE/Other relevant qualifying examination details (if applicable).",
-          "A valid GATE score in Computer Science and Engineering or Data Science and AI*",
-          "*Valid GATE score is essential for candidates applying in TA category (except for candidates",
-          "CPI/CGPA of 8.0 on the scale of 10). GATE score is not mandatory for the EX or SP"
-        ],
-        "eligibilityEvidence": [
-          "M.Tech. by Research",
-          "A. SCHEDULE OF M.Tech. by Research (M.Tech[R]) ADMISSION\u200B 4",
-          "F.1. Eligibility for Admission\u200B 11",
-          "F.1.b. Minimum eligibility criteria\u200B 11",
-          "G.1. Eligibility for Admission\u200B 15",
-          "I. Appendix A: Sponsorship Certificate for M.Tech. [R] External Registration (EX)\u200B 18",
-          "A.\u200B SCHEDULE OF M.Tech. by Research (M.Tech[R])",
-          "All the updates regarding the admission process/important dates will be available on the"
-        ],
-        "modeEvidence": [
-          "B.5.Sponsored Candidates (SP)\u200B 5",
-          "Students getting assistantships from the Institute may join projects sponsored by external",
-          "Funded from projects sponsored by industries and government funding agencies. Under this",
-          "3.\u200B The candidate is required to be at the Institute as a full-time student for the coursework",
-          "5.\u200B The M.Tech[R] registration of an external candidate would be reviewed at the end of"
-        ],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:22.0386612+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      },
-      {
-        "id": "a1562ff5bce4bb8fc5f68290",
-        "institution": "IIT Dharwad",
-        "sourceName": "IIT Dharwad \u2014 official institute website",
-        "sourceUrl": "https://iitdh.ac.in/",
-        "noticeUrl": "https://www.iitdh.ac.in/mtech",
-        "title": "M.Tech Admissions",
+        "noticeUrl": "https://www.iitdh.ac.in/phd",
+        "title": "Ph.D Admissions",
         "kind": "HTML",
         "parseStatus": "parsed",
         "reviewStatus": "Needs verification",
@@ -3434,36 +3182,94 @@
         "dateEvidence": [
           {
             "event": "Application opens",
-            "date": "2026-03-25",
-            "asPublished": "25/03/2026",
-            "evidence": "Activities Start date Finish date M.Tech. Applications window 25/03/2026 26/04/2026",
+            "date": "2026-10-13",
+            "asPublished": "13/10/2026",
+            "evidence": "Activities Start date Finish date Ph.D. applications window 13/10/2026 16/11/2026",
             "ambiguous": true
           },
           {
             "event": "Application opens",
-            "date": "2026-04-26",
-            "asPublished": "26/04/2026",
-            "evidence": "Activities Start date Finish date M.Tech. Applications window 25/03/2026 26/04/2026",
+            "date": "2026-11-16",
+            "asPublished": "16/11/2026",
+            "evidence": "Activities Start date Finish date Ph.D. applications window 13/10/2026 16/11/2026",
             "ambiguous": true
           }
         ],
         "gateEvidence": [],
         "eligibilityEvidence": [
-          "M.TECH | IIT Dharwad",
           "B.Tech.",
           "Minor Program for UG (BTECH)",
           "M.Tech.",
           "Executive M.Tech.",
           "M.Tech. by Research",
           "B.Tech. Curriculum",
-          "M.Tech. Curriculum"
+          "M.Tech. Curriculum",
+          "e Indian Institute of Technology (IIT) Dharwad invites online applications from eligible candidates for the Spring 2026\u201327 admission drive. Interested candidates are advised to refer to the updated admission brochure for eligibility criteria, programme details, and the application process. Applicants must sub"
         ],
         "modeEvidence": [
           "Full Time Ph.D",
           "Part Time Ph.D"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:22.3543576+00:00",
+        "checkedAt": "2026-12-24T12:35:51.8408578+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "f756f67f39214dba642801dc",
+        "institution": "IIT Dharwad",
+        "sourceName": "IIT Dharwad \u2014 official institute website",
+        "sourceUrl": "https://iitdh.ac.in/",
+        "noticeUrl": "https://www.iitdh.ac.in/sites/default/files/2026-11/PhD_%20Admission%20brochure_Spring_2026-27.pdf",
+        "title": "Ph.D. Admission brochure for Spring 2026-27",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech"
+        ],
+        "modes": [
+          "Full-time",
+          "Sponsored",
+          "External"
+        ],
+        "departmentEvidence": [
+          "I. DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING (CSE)\u200B 22",
+          "science, drug designing and discovery, artificial intelligence and machine learning,",
+          "multi-reference electronic structure methods. In addition, artificial intelligence and machine"
+        ],
+        "dateEvidence": [],
+        "gateEvidence": [
+          "H.1.2. Minimum Score in Qualifying Degree and GATE Qualification\u200B 20",
+          "\u25CF\u200B NET/GATE/Other relevant qualifying examination details (if applicable).",
+          "B.Tech./B.E degree or equivalent degree for a direct Ph.D. program with a valid GATE",
+          "score in any discipline/paper. However, GATE score can be waived for B.E./B.Tech.",
+          "related stream. M.Tech. (or equivalent degree) students are exempted from GATE",
+          "\u25CF\u200B M.Sc. students must have a valid GATE score/ CSIR/UGC-NET-LS for TA category."
+        ],
+        "eligibilityEvidence": [
+          "F.1. Eligibility for admission\u200B 13",
+          "F.1.3. Eligibility of applicants in the final phase of getting the qualifying degree\u200B 13",
+          "G.1. Eligibility for Admission\u200B 17",
+          "H.1. Eligibility Criteria\u200B 20",
+          "H.2. Eligibility of applicants in the final phase of getting the qualifying degree\u200B 20",
+          "I.1.2. Eligibility of applicants in the final phase of getting the qualifying degree\u200B 22",
+          "J.1. Eligibility Criterion\u200B 25",
+          "J.1.3. Eligibility for Admission - Direct Ph.D.\u200B 25"
+        ],
+        "modeEvidence": [
+          "B.4. Externally Sponsored Ph.D. (EX)\u200B 6",
+          "Students getting assistantships from the Institute may join projects sponsored by external",
+          "Funded from projects sponsored by industries and government funding agencies. Under this",
+          "B.4. Externally Sponsored Ph.D. (EX)",
+          "may apply for admission as external candidates. Persons working in colleges/universities"
+        ],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:35:54.0418206+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -3475,7 +3281,7 @@
   },
   "iith-cse-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:01.5864548+00:00",
+    "lastChecked": "2026-12-24T12:35:17.9506624+00:00",
     "hash": "460801fc9dcb7cbd14c01d79dfc20ce4e8b6c10cdb73aab1fabe2db50efd160f",
     "changed": false,
     "changes": 0,
@@ -3635,7 +3441,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:01:03.3091761+00:00",
+        "checkedAt": "2026-12-24T12:35:19.2502255+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -3660,7 +3467,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:03.6021269+00:00",
+        "checkedAt": "2026-12-24T12:35:19.5252161+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Document too large",
         "lastAttempt": null
@@ -3728,7 +3536,8 @@
           "For M.Tech (RA), M.Tech (Self-Sponsored), and M.Tech (Govt./Industry-Sponsored) programs, the information related to the written test and interview is important."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:04.7399106+00:00",
+        "checkedAt": "2026-12-24T12:35:20.5997597+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -3782,7 +3591,8 @@
           "a.\u200B Project Sponsored (GATE qualification necessary)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:06.1970623+00:00",
+        "checkedAt": "2026-12-24T12:35:21.991582+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -3836,7 +3646,8 @@
           "\u25CF\u200B Students admitted under the MoE-sponsored mode into any of the above"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:06.8480653+00:00",
+        "checkedAt": "2026-12-24T12:35:22.3349089+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -3859,7 +3670,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:06.8483439+00:00",
+        "checkedAt": "2026-12-24T12:35:22.3351485+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -3871,7 +3683,7 @@
   },
   "inst-iit-indore": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:04.537157+00:00",
+    "lastChecked": "2026-12-24T12:35:18.3382071+00:00",
     "hash": "fc28dbf555fa10ee73f2262eb2c689cd5c127a3428d406f3f52b0634d1b37194",
     "changed": false,
     "changes": 0,
@@ -3963,7 +3775,7 @@
   },
   "inst-iit-jammu": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:06.8522874+00:00",
+    "lastChecked": "2026-12-24T12:35:18.8903584+00:00",
     "hash": "abb282f6102a7c7fd0b18371243a23e5c4fe044d6bdde68e2beda5368766cb4b",
     "changed": false,
     "changes": 0,
@@ -3976,10 +3788,10 @@
   },
   "inst-iit-guwahati": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:00:57.5815017+00:00",
-    "hash": "a9ef328d16163cfba43544e53e1de40ac046eca1f319a6cb9067bcba06c5af9f",
-    "changed": false,
-    "changes": 2,
+    "lastChecked": "2026-12-24T12:35:11.5433751+00:00",
+    "hash": "d4627b78033253f05cde920773edbbe494b30b0203a62adc132143536b725cfd",
+    "changed": true,
+    "changes": 3,
     "error": null,
     "discoveredLinks": [
       {
@@ -4057,7 +3869,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:01.3963719+00:00",
+        "checkedAt": "2026-12-24T12:35:15.3468171+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4097,7 +3910,8 @@
           "3. The criterion stated in (2) may be relaxed in case of sponsored candidates."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:02.2995043+00:00",
+        "checkedAt": "2026-12-24T12:35:16.1933683+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4131,7 +3945,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:02.9531288+00:00",
+        "checkedAt": "2026-12-24T12:35:16.807674+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4154,7 +3969,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:02.9535209+00:00",
+        "checkedAt": "2026-12-24T12:35:16.8080519+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -4166,7 +3982,7 @@
   },
   "iitg-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:02.9563452+00:00",
+    "lastChecked": "2026-12-24T12:35:16.8116942+00:00",
     "hash": "ef1a41f7ebc3355226b73924ae5fcbbf9388f362bd41de4159ed7b0c94cb4efb",
     "changed": false,
     "changes": 0,
@@ -4317,7 +4133,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:01:03.2374919+00:00",
+        "checkedAt": "2026-12-24T12:35:17.1097963+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4355,7 +4172,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:03.5392288+00:00",
+        "checkedAt": "2026-12-24T12:35:17.3929327+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4395,7 +4213,8 @@
           "3. The criterion stated in (2) may be relaxed in case of sponsored candidates."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:03.8626315+00:00",
+        "checkedAt": "2026-12-24T12:35:17.6972991+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4429,7 +4248,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:04.2264512+00:00",
+        "checkedAt": "2026-12-24T12:35:18.0461222+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4452,7 +4272,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:04.534798+00:00",
+        "checkedAt": "2026-12-24T12:35:18.3353739+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -4514,7 +4335,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:04.5337348+00:00",
+        "checkedAt": "2026-12-24T12:35:18.3344487+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4537,7 +4359,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:04.5345563+00:00",
+        "checkedAt": "2026-12-24T12:35:18.3351854+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -4549,7 +4372,7 @@
   },
   "inst-iit-kharagpur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T12:01:14.5389006+00:00",
+    "lastChecked": "2026-12-24T12:35:22.3390276+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -4562,10 +4385,10 @@
   },
   "inst-iit-kanpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:10.0216965+00:00",
-    "hash": "43fc6f1e9664f165b8728099a18feb1e6a808a0fb47860a6247947bdbd0a7c7a",
+    "lastChecked": "2026-12-24T12:35:19.9597502+00:00",
+    "hash": "50881cff2019a07dd46e62df82f916b2cc3043df5866521de877f730e2e881c0",
     "changed": true,
-    "changes": 2,
+    "changes": 3,
     "error": null,
     "discoveredLinks": [
       {
@@ -4693,7 +4516,8 @@
           "Sponsored Ph.D. Program Opportunity for Students from Ladakh at IIT"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:16.208697+00:00",
+        "checkedAt": "2026-12-24T12:35:25.6543871+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4781,7 +4605,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:16.4910612+00:00",
+        "checkedAt": "2026-12-24T12:35:25.9130624+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4793,7 +4618,7 @@
   },
   "inst-iit-jodhpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:08.1702406+00:00",
+    "lastChecked": "2026-12-24T12:35:19.6250829+00:00",
     "hash": "0cff00924089dbec011788a7f235aa86514bd8da4fd6e8aef84eaa7b4288a963",
     "changed": false,
     "changes": 0,
@@ -4943,7 +4768,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:11.8715289+00:00",
+        "checkedAt": "2026-12-24T12:35:23.046431+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -4975,7 +4801,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:13.6802238+00:00",
+        "checkedAt": "2026-12-24T12:35:24.6377643+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5030,7 +4857,8 @@
           "B. Full-time Sponsored: On campus students who can register for up to"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:14.3260817+00:00",
+        "checkedAt": "2026-12-24T12:35:25.2121625+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5067,7 +4895,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:16.9244477+00:00",
+        "checkedAt": "2026-12-24T12:35:27.1400832+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5079,10 +4908,10 @@
   },
   "inst-iit-madras": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:15.4932533+00:00",
-    "hash": "8b81fac5fa4172cc25f8fad08d6e0caa224927338dd3cb4cbc6812eb987dadaa",
+    "lastChecked": "2026-12-24T12:35:23.2445864+00:00",
+    "hash": "883780c8343ce85b87d7762a1d36b477a069d3b57649ea280544c829193a8814",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -5180,7 +5009,8 @@
           "To \uF0B7 M.Tech Sponsored and QIP, All Dept."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:18.41361+00:00",
+        "checkedAt": "2026-12-24T12:35:25.6461627+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5192,10 +5022,10 @@
   },
   "iitm-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:18.6822717+00:00",
-    "hash": "7a527a5da24aeadf5316253b8e4626f69dfb04d2533ae56b7a99f870d55c700a",
+    "lastChecked": "2026-12-24T12:35:25.8990924+00:00",
+    "hash": "fa50384a11b4da50df1b48ee8a2b9d39a76b3c455a502f996b7e4902e1143f1a",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -5317,7 +5147,8 @@
           "candidates working in IITM-RP, on a case-by-case basis. External Candidates"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:20.1790692+00:00",
+        "checkedAt": "2026-12-24T12:35:27.1916584+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5351,7 +5182,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:21.3886705+00:00",
+        "checkedAt": "2026-12-24T12:35:27.4156872+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5383,7 +5215,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:21.6452635+00:00",
+        "checkedAt": "2026-12-24T12:35:27.6363851+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5394,12 +5227,12 @@
     "pdfReaderAvailable": true
   },
   "inst-iit-goa": {
-    "status": "unreachable",
-    "lastChecked": "2026-12-24T12:00:56.5347957+00:00",
-    "hash": "51095bd453848012456925a14043d4fb0c0ad0c775f330d347933c25d951fad4",
-    "changed": false,
-    "changes": 1,
-    "error": "A task was canceled.",
+    "status": "healthy",
+    "lastChecked": "2026-12-24T12:35:10.9562292+00:00",
+    "hash": "1008de7e7ddb1e303f08425779709e7771bc7ea0d230ed264cc87cd03a987d14",
+    "changed": true,
+    "changes": 2,
+    "error": null,
     "discoveredLinks": [
       {
         "title": "Ph.D. Admission for Spring Semester AY 2026-27",
@@ -5420,40 +5253,22 @@
         "score": 11
       },
       {
-        "title": "Result for the Post-Doctoral Fellowship under the Visvesvaraya Scheme",
-        "url": "https://iitgoa.ac.in/wp-content/uploads/Result_VS_0001.pdf",
+        "title": "ADVERTISEMENT FOR EMPANELMENT OF BOOK SUPPLIERS FOR CENTRAL LIBRARY",
+        "url": "https://iitgoa.ac.in/wp-content/uploads/Central-Library-Vendor-Empanelment-Advertisement-2026-28.pdf",
         "isPdf": true,
-        "score": 8
+        "score": 10
+      },
+      {
+        "title": "Olivier Riviere from ENIB, France, on becoming the first international student to successfully complete the M.Tech. programme in Marine Science and Technology at IIT Goa under the Dual Degree MoU with ENIB. 3rd December 2026",
+        "url": "https://iitgoa.ac.in/event-detail/?id=408",
+        "isPdf": false,
+        "score": 9
       },
       {
         "title": "Advertisement for Non-Teaching Staff (Advt. No.IITGoa/RECT/2026/05 dated 03.09.2026 )",
         "url": "https://iitgoa.ac.in/non-teaching-position-regular/",
         "isPdf": false,
         "score": 8
-      },
-      {
-        "title": "Advertisement for the post of Junior Research Fellow [ IITGoa/DoRD/022/REC/2026; School of Electrical Sciences] New",
-        "url": "https://iitgoa.ac.in/project-position/",
-        "isPdf": false,
-        "score": 8
-      },
-      {
-        "title": "2022",
-        "url": "https://iitgoa.ac.in/wp-content/uploads/RDBrochure2022.pdf",
-        "isPdf": true,
-        "score": 7
-      },
-      {
-        "title": "2021",
-        "url": "http://iitgoa.ac.in/wp-content/uploads/RD_Brochure_2021.pdf",
-        "isPdf": true,
-        "score": 7
-      },
-      {
-        "title": "Postgraduate Programs",
-        "url": "https://iitgoa.ac.in/postgraduate-programmes/",
-        "isPdf": false,
-        "score": 6
       },
       {
         "title": "M.Tech",
@@ -5468,26 +5283,8 @@
         "score": 6
       },
       {
-        "title": "Ph.D.",
-        "url": "https://iitgoa.ac.in/phd_fee_structure/",
-        "isPdf": false,
-        "score": 6
-      },
-      {
         "title": "M.S. by Research",
         "url": "https://iitgoa.ac.in/ms-by-research/",
-        "isPdf": false,
-        "score": 6
-      },
-      {
-        "title": "M.Tech",
-        "url": "https://iitgoa.ac.in/mtech_fee_structure/",
-        "isPdf": false,
-        "score": 6
-      },
-      {
-        "title": "Olivier Riviere from ENIB, France, on becoming the first international student to successfully complete the M.Tech. programme in Marine Science and Technology at IIT Goa under the Dual Degree MoU with ENIB. 3rd December ",
-        "url": "https://iitgoa.ac.in/event-detail/?id=408",
         "isPdf": false,
         "score": 6
       },
@@ -5498,9 +5295,9 @@
         "score": 5
       },
       {
-        "title": "https://iitgoa.ac.in/activity/newsletter/10anniversaybrochure/",
-        "url": "https://iitgoa.ac.in/activity/newsletter/10anniversaybrochure/",
-        "isPdf": false,
+        "title": "List of Approved Vendors for the supply of Books 2024-2026",
+        "url": "https://iitgoa.ac.in/wp-content/uploads/List-of-Approved-Vendors-for-supply-of-Books-2024-2026-1.pdf",
+        "isPdf": true,
         "score": 5
       },
       {
@@ -5525,22 +5322,188 @@
         "noticeUrl": "https://iitgoa.ac.in/phd-admissions/",
         "title": "Ph.D. Admission for Spring Semester AY 2026-27",
         "kind": "HTML",
-        "parseStatus": "link-only",
+        "parseStatus": "parsed",
         "reviewStatus": "Needs verification",
         "programmes": [
           "PhD"
         ],
         "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
+        "departmentEvidence": [
+          "8. \u0915\u0902\u092A\u094D\u092F\u091F\u0942\u0930 \u0938\u093E\u0907\u0902\u0938 \u0914\u0930 \u0905\u092D\u093F\u092F\u093E\u0902\u0924\u094D\u0930\u093F\u0915\u0940/ Computer Science and Engineering"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application opens",
+            "date": "2027-01-07",
+            "asPublished": "7 Jan 2027",
+            "evidence": "3. Commencement of classes for the Spring Semester 7 Jan 2027",
+            "ambiguous": false
+          }
+        ],
         "gateEvidence": [],
-        "eligibilityEvidence": [],
+        "eligibilityEvidence": [
+          "Will be updated soon."
+        ],
         "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Click here to Apply",
+            "url": "https://iitgoa.ac.in/PhD2026-02/",
+            "isPdf": false,
+            "score": 8
+          }
+        ],
+        "checkedAt": "2026-12-24T12:35:16.0591096+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "f53b5fd8164d57040315dfcc",
+        "institution": "IIT Goa",
+        "sourceName": "IIT Goa \u2014 official institute website",
+        "sourceUrl": "https://iitgoa.ac.in/",
+        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Admissions-Prospectus-PhD-Spring-semester-2026-27.docx-1.pdf",
+        "title": "Admission prospectus for Ph.D. program",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech"
+        ],
+        "modes": [
+          "Full-time",
+          "Part-time",
+          "Sponsored",
+          "External"
+        ],
+        "departmentEvidence": [
+          "a.\u200B For Computer Science and Engineering: Qualified",
+          "8.\u200B Theoretical Computer Science",
+          "2.\u200B Theoretical Computer Science"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application opens",
+            "date": "2026-10-26",
+            "asPublished": "26 Oct 2026",
+            "evidence": "1 Start date of application (online only) 26 Oct 2026",
+            "ambiguous": false
+          },
+          {
+            "event": "Application deadline",
+            "date": "2026-11-13",
+            "asPublished": "13 Nov 2026",
+            "evidence": "Last date for submitting an online application form 2 13 Nov 2026",
+            "ambiguous": false
+          },
+          {
+            "event": "Application opens",
+            "date": "2027-01-07",
+            "asPublished": "7 Jan 2027",
+            "evidence": "3 Commencement of classes for the Spring Semester 7 Jan 2027",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [
+          "GATE/UGC-NET/JEST in the relevant streams. For all other",
+          "engineering streams: Qualified GATE in the relevant streams.",
+          "a.\u200B Qualified GATE/CSIR/UGC-NET/JEST in the relevant streams.",
+          "a.\u200B UGC-NET/GATE Qualified in the relevant streams.",
+          "also be considered (Non-UGC-NET/GATE Candidates)"
+        ],
+        "eligibilityEvidence": [
+          "1. Eligibility criteria for PhD admission\u200B 1",
+          "1.\u200B Eligibility criteria for PhD admission",
+          "a minimum 60% marks or CPI 6/10 or equivalent. (55% marks or CPI",
+          "with a minimum 70% marks or CPI 7/10 or equivalent. (65% marks or",
+          "CPI 6.5/10 or equivalent for SC/ST).",
+          "degree with a minimum 60% marks or CPI 6/10 or equivalent. (55%",
+          "marks or CPI 5.5/10 or equivalent for SC/ST).",
+          "degree with a minimum 70% marks or CPI 7/10 or equivalent (65%"
+        ],
+        "modeEvidence": [
+          "a. Full-time PhD program\u200B 1",
+          "b. Part-time PhD program\u200B 2",
+          "a. Full-time or Regular PhD program\u200B 3",
+          "b. Part-Time PhD program\u200B 3",
+          "a.\u200B Full-time PhD program"
+        ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:52:55.493+00:00",
-        "stale": true,
-        "parseError": "fetch failed",
-        "lastAttempt": "2026-12-24T12:00:56.5347957+00:00"
+        "checkedAt": "2026-12-24T12:35:17.2474056+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "714ed1ed93be9f8833ae1834",
+        "institution": "IIT Goa",
+        "sourceName": "IIT Goa \u2014 official institute website",
+        "sourceUrl": "https://iitgoa.ac.in/",
+        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Admission-Prospectus-_-Visvesvaraya-Ph.D.-Scheme-_2026-27_v1.pdf",
+        "title": "Visvesvaraya PhD scheme for AY 2026-27",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD",
+          "M.Tech"
+        ],
+        "modes": [
+          "Full-time",
+          "Part-time"
+        ],
+        "departmentEvidence": [
+          "6.\u200B Data Science",
+          "Computer Science and 8.\u200B Hardware Security",
+          "11.\u200B Theoretical Computer Science"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application opens",
+            "date": "2026-09-18",
+            "asPublished": "18 Sept 2026",
+            "evidence": "1 Start date of online application Fri, 18 Sept 2026",
+            "ambiguous": false
+          },
+          {
+            "event": "Application deadline",
+            "date": "2026-09-30",
+            "asPublished": "30 Sept 2026",
+            "evidence": "Last date for submitting an online application form Wed, 30 Sept 2026",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [
+          "1.\u200B Qualified GATE in the relevant streams. (Candidates with B.E.",
+          "have a valid GATE score).",
+          "dates with M.Tech./ME as qualifying degree are exempted from having a qualified GATE"
+        ],
+        "eligibilityEvidence": [
+          "1. Eligibility criteria for PhD admission\u200B 2",
+          "Applications are invited for admission to the PhD Program under the Visvesvaraya PhD",
+          "Candidates should carefully read the eligibility criteria before applying for the program. Since all",
+          "the applications will be screened/ shortlisted based on the data submitted in the online",
+          "application form, the candidates must be suitable for the program to which they are applying. If",
+          "candidature/admission will be rejected/cancelled.",
+          "1.\u200B Eligibility criteria for PhD admission",
+          "with 60% marks or CPI 6/10 or equivalent. (55% marks or CPI"
+        ],
+        "modeEvidence": [
+          "a.\u200B Full-time PhD program",
+          "b.\u200B Part-time PhD program",
+          "Full Time:",
+          "Part Time:"
+        ],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:35:17.5771035+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
       },
       {
         "id": "abe0b0da1e05b704412bc94d",
@@ -5565,9 +5528,9 @@
           "Information for students admitted to M.Tech. Programs for AY 2026-27",
           "SPOT round for admission into M.Tech. program",
           "SPOT round for admission into M.Tech. program (Phase-II)",
+          "Admission Brochure for 2026-27",
           "(Will be updated soon)",
-          "1. Start of Online M.Tech. Application Thu, 26 Mar 2026",
-          "2. Closing of M.Tech. application portal Thu, 23 Apr 2026"
+          "1. Start of Online M.Tech. Application Thu, 26 Mar 2026"
         ],
         "modeEvidence": [],
         "applyLinks": [
@@ -5575,26 +5538,27 @@
             "title": "Application Portal Link",
             "url": "https://iitgoa.ac.in/MTECH2026/",
             "isPdf": false,
-            "score": 0
+            "score": 8
           }
         ],
-        "checkedAt": "2026-12-24T11:07:03.472+00:00",
-        "stale": true,
-        "parseError": "fetch failed",
-        "lastAttempt": "2026-12-24T12:00:56.5347957+00:00"
+        "checkedAt": "2026-12-24T12:35:18.8862264+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
       },
       {
-        "id": "772d1ef339e847b3ad578e14",
+        "id": "0db6c3a62af399f7f997522e",
         "institution": "IIT Goa",
         "sourceName": "IIT Goa \u2014 official institute website",
         "sourceUrl": "https://iitgoa.ac.in/",
-        "noticeUrl": "https://iitgoa.ac.in/master-of-science-by-research-programs/",
-        "title": "M.S. by Research Admission",
-        "kind": "HTML",
+        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/mtech_Spot-admission-2026.pdf",
+        "title": "SPOT round for admission into M.Tech. program",
+        "kind": "PDF",
         "parseStatus": "link-only",
         "reviewStatus": "Needs verification",
         "programmes": [
-          "MS Research"
+          "M.Tech"
         ],
         "modes": [],
         "departmentEvidence": [],
@@ -5603,22 +5567,97 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T11:53:16.482+00:00",
-        "stale": true,
-        "parseError": "fetch failed",
-        "lastAttempt": "2026-12-24T12:00:56.5347957+00:00"
+        "checkedAt": "2026-12-24T12:35:18.8864066+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": "Not yet text-extracted",
+        "lastAttempt": null
+      },
+      {
+        "id": "4a029a7108e116e5bb46c47e",
+        "institution": "IIT Goa",
+        "sourceName": "IIT Goa \u2014 official institute website",
+        "sourceUrl": "https://iitgoa.ac.in/",
+        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Advertisement_Spot-admission-2026-Round-II.pdf",
+        "title": "SPOT round for admission into M.Tech. program (Phase-II)",
+        "kind": "PDF",
+        "parseStatus": "link-only",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "M.Tech"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:35:18.8865669+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": "Not yet text-extracted",
+        "lastAttempt": null
+      },
+      {
+        "id": "6ecabff8507fddff32840c4c",
+        "institution": "IIT Goa",
+        "sourceName": "IIT Goa \u2014 official institute website",
+        "sourceUrl": "https://iitgoa.ac.in/",
+        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Admission-Brochure-M.Tech_.-1.pdf",
+        "title": "Admission Brochure for 2026-27",
+        "kind": "PDF",
+        "parseStatus": "link-only",
+        "reviewStatus": "Needs verification",
+        "programmes": [],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:35:18.886772+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": "Not yet text-extracted",
+        "lastAttempt": null
+      },
+      {
+        "id": "357e4fef98b10bbd1e1cc234",
+        "institution": "IIT Goa",
+        "sourceName": "IIT Goa \u2014 official institute website",
+        "sourceUrl": "https://iitgoa.ac.in/",
+        "noticeUrl": "https://iitgoa.ac.in/wp-content/uploads/Admission-Brochure-M.Tech_.-2026.pdf",
+        "title": "Important Information Related to Admission",
+        "kind": "PDF",
+        "parseStatus": "link-only",
+        "reviewStatus": "Needs verification",
+        "programmes": [],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:35:18.8869165+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": "Not yet text-extracted",
+        "lastAttempt": null
       }
     ],
-    "checkedChildren": 3,
+    "checkedChildren": 4,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "inst-iit-palakkad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:19.0043009+00:00",
-    "hash": "fb156a3346aed6ead98aa188babf7bcc99a3b93a3a82a92999bf05ea3d3d1512",
+    "lastChecked": "2026-12-24T12:35:27.642457+00:00",
+    "hash": "c25a8d035072323efae5b56d0704ca22013d81f896a5c86758ce47f4df8d8bbb",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -5707,7 +5746,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:21.6063981+00:00",
+        "checkedAt": "2026-12-24T12:35:30.3536069+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5761,7 +5801,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:25.6099904+00:00",
+        "checkedAt": "2026-12-24T12:35:31.7446184+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5773,7 +5814,7 @@
   },
   "inst-iit-patna": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:21.6480839+00:00",
+    "lastChecked": "2026-12-24T12:35:28.6941839+00:00",
     "hash": "7de9ffdf609da8545f477fe47d8ed8529c9e56e98167fbb59963549c4c9fa0e4",
     "changed": false,
     "changes": 0,
@@ -5799,7 +5840,7 @@
   },
   "inst-iit-roorkee": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:22.3576574+00:00",
+    "lastChecked": "2026-12-24T12:35:30.6039768+00:00",
     "hash": "2cf009c58244e7f2a55061baba7ca782ac7f721b664e3331ef3d490e24d0b790",
     "changed": false,
     "changes": 1,
@@ -5882,7 +5923,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:25.3229807+00:00",
+        "checkedAt": "2026-12-24T12:35:33.4855005+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5894,7 +5936,7 @@
   },
   "inst-dr-b-r-ambedkar-nit-jalandhar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:25.3254851+00:00",
+    "lastChecked": "2026-12-24T12:35:33.4881626+00:00",
     "hash": "fb01f7188e8380fc3edfb8aa0493cad73667c0b5b6bb6ed8de8116266777032f",
     "changed": false,
     "changes": 0,
@@ -5953,7 +5995,8 @@
           "Regular/Self-Sponsored/Part-Time"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:27.4627115+00:00",
+        "checkedAt": "2026-12-24T12:35:35.785861+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -5965,10 +6008,10 @@
   },
   "inst-manit-bhopal": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:25.6133569+00:00",
-    "hash": "860bcb2b7124b8bef994e590452fb789e09535cd780e42de6b7b7c266617cdcd",
+    "lastChecked": "2026-12-24T12:35:35.7886966+00:00",
+    "hash": "c9e79b0ce72381d9cf172a8b82f6f00f44615abf7c47559eef2839df96964c6f",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -6235,7 +6278,8 @@
           "B) Part Time (PT)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.0818415+00:00",
+        "checkedAt": "2026-12-24T12:35:38.5398947+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -6309,7 +6353,8 @@
           "any other academic program in India or abroad and shall not be a full-time or"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.5738296+00:00",
+        "checkedAt": "2026-12-24T12:35:39.0947636+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -6341,7 +6386,8 @@
           "Date of Admission for Part Time"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8170877+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3657237+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -6369,7 +6415,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8173409+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3660813+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6397,7 +6444,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8176694+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3664612+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6422,7 +6470,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8179367+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3668181+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6447,7 +6496,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8181609+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3670746+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6472,7 +6522,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8183581+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3673383+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6497,7 +6548,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8185687+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3676808+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6522,7 +6574,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8187463+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3680409+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6547,7 +6600,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:28.8189256+00:00",
+        "checkedAt": "2026-12-24T12:35:39.3683201+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -6559,7 +6613,7 @@
   },
   "inst-iit-tirupati": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T12:01:23.694383+00:00",
+    "lastChecked": "2026-12-24T12:35:31.7476891+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -6572,7 +6626,7 @@
   },
   "inst-iit-mandi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:16.9271479+00:00",
+    "lastChecked": "2026-12-24T12:35:27.1436736+00:00",
     "hash": "5ed81dde6858f74a3977449ccdb4d7f2f74445eed9a248ccacacf2c0a0807b40",
     "changed": false,
     "changes": 0,
@@ -6691,7 +6745,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:37.3362884+00:00",
+        "checkedAt": "2026-12-24T12:35:47.2962644+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "A task was canceled.",
         "lastAttempt": null
@@ -6717,7 +6772,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:55.3362183+00:00",
+        "checkedAt": "2026-12-24T12:36:05.2974057+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "A task was canceled.",
         "lastAttempt": null
@@ -6742,7 +6798,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.3367312+00:00",
+        "checkedAt": "2026-12-24T12:36:23.2979182+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "A task was canceled.",
         "lastAttempt": null
@@ -6754,10 +6811,10 @@
   },
   "inst-mnit-jaipur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:27.4661885+00:00",
-    "hash": "3b1d0adb9136af069a74aac308917a3a24305144af93e64cabd4444cc1d0ec00",
+    "lastChecked": "2026-12-24T12:35:39.3721912+00:00",
+    "hash": "d63191a0fdea929274fbbb76a369cfbac056f85697da730a81d2703bb0442d12",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -6804,7 +6861,7 @@
   },
   "inst-nit-andhra-pradesh": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:33.3083296+00:00",
+    "lastChecked": "2026-12-24T12:35:49.7524007+00:00",
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "changed": false,
     "changes": 0,
@@ -6817,7 +6874,7 @@
   },
   "inst-mnnit-allahabad": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:28.821771+00:00",
+    "lastChecked": "2026-12-24T12:35:40.9297646+00:00",
     "hash": "f5858b5a0ca4c156d3673eb8a77dbee50d89549af04d63ca962acaa750f0f72a",
     "changed": false,
     "changes": 0,
@@ -6989,7 +7046,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:32.3946602+00:00",
+        "checkedAt": "2026-12-24T12:35:44.5267713+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Response status code does not indicate success: 403 (Forbidden).",
         "lastAttempt": null
@@ -7014,7 +7072,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:32.7349841+00:00",
+        "checkedAt": "2026-12-24T12:35:44.8689466+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Response status code does not indicate success: 404 (Category not found).",
         "lastAttempt": null
@@ -7026,7 +7085,7 @@
   },
   "iitk-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:16.7904103+00:00",
+    "lastChecked": "2026-12-24T12:35:26.1895565+00:00",
     "hash": "ce27a0050a3681e488a1f13be5d4bb99cb363072a24234b236380bbb9ccbdae5",
     "changed": false,
     "changes": 0,
@@ -7135,7 +7194,8 @@
           "for its academic rigor and excellence and cutting edge research with several sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:18.0368194+00:00",
+        "checkedAt": "2026-12-24T12:35:27.6768984+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7180,7 +7240,8 @@
           "Eligibility requirements for Part-Time candidate click here ."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:18.2776345+00:00",
+        "checkedAt": "2026-12-24T12:35:27.9327311+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7234,7 +7295,8 @@
           "The shortlisting for admission written test and a programming test to the MTech sponsored program is currently prepared based on eligibility requirements."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:18.5176375+00:00",
+        "checkedAt": "2026-12-24T12:35:28.1852565+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7257,7 +7319,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:18.7509943+00:00",
+        "checkedAt": "2026-12-24T12:35:28.4296697+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Response status code does not indicate success: 404 (Not Found).",
         "lastAttempt": null
@@ -7309,7 +7372,8 @@
           "\u2B9E MTech (CSE/CYS) sponsored/ part time/ External candidate (without financial assistantship) applicants have been shortlisted for written and programming tests based on the absolute minimum eligibility criteria."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:19.0009812+00:00",
+        "checkedAt": "2026-12-24T12:35:28.6909793+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7334,7 +7398,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:19.0011596+00:00",
+        "checkedAt": "2026-12-24T12:35:28.6911886+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -7359,7 +7424,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:19.0013013+00:00",
+        "checkedAt": "2026-12-24T12:35:28.6913692+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -7371,7 +7437,7 @@
   },
   "inst-nit-delhi": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:37.0742435+00:00",
+    "lastChecked": "2026-12-24T12:35:53.7617285+00:00",
     "hash": "5439206b3d58e32c2b2dda0b5888ddcf76110c8aa47c560261ac1fce3a0c82e7",
     "changed": false,
     "changes": 0,
@@ -7451,10 +7517,10 @@
   },
   "inst-nit-agartala": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:29.3357198+00:00",
-    "hash": "f3f97c4d6af39df6867d9a6438e7932a9d719e43fd4b9b8d24da28b96ee4375c",
+    "lastChecked": "2026-12-24T12:35:46.7992591+00:00",
+    "hash": "9897e26569495579cb80ddb1f81c910d55b6491135b2cfa150b4b838fcfbeda9",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -7652,7 +7718,8 @@
           "visionally for admission in M.Tech programme for 2026-27 academic session under sponsored category."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:32.2808029+00:00",
+        "checkedAt": "2026-12-24T12:35:50.1494772+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7677,7 +7744,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:32.6891715+00:00",
+        "checkedAt": "2026-12-24T12:35:50.5858164+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7702,7 +7770,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:33.0978156+00:00",
+        "checkedAt": "2026-12-24T12:35:51.0219021+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7714,10 +7783,10 @@
   },
   "inst-nit-arunachal-pradesh": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:34.2644156+00:00",
-    "hash": "97014a451c8f1e097bdbf935659c09166590c050f368c8484119368c405f380d",
+    "lastChecked": "2026-12-24T12:35:50.6789574+00:00",
+    "hash": "75a7a46d62d5f84ff69de7afb629f9358387426ad9b9cdbc50201dd2d539b0a5",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -7778,7 +7847,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:36.7106686+00:00",
+        "checkedAt": "2026-12-24T12:35:53.3878352+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7790,7 +7860,7 @@
   },
   "inst-nit-calicut": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:34.6712923+00:00",
+    "lastChecked": "2026-12-24T12:35:51.245972+00:00",
     "hash": "48f8f943d504ed8a3442745274f413883dd8bfb75552f0ca93fc2b6a2574ed0b",
     "changed": false,
     "changes": 0,
@@ -7888,7 +7958,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:36.3634467+00:00",
+        "checkedAt": "2026-12-24T12:35:52.8127589+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7922,7 +7993,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:36.8529643+00:00",
+        "checkedAt": "2026-12-24T12:35:53.2656441+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7977,7 +8049,8 @@
           "Scheme VI: External (Part-time) Registration to Direct PhD programme for candidates working in"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:37.4283135+00:00",
+        "checkedAt": "2026-12-24T12:35:53.8091847+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -7989,7 +8062,7 @@
   },
   "inst-nit-jamshedpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:41.6965366+00:00",
+    "lastChecked": "2026-12-24T12:35:56.6053114+00:00",
     "hash": "520279d4fa4a0405f0784d1de0e0941062a8efe4bced1e68ca2984574da2014a",
     "changed": false,
     "changes": 0,
@@ -8002,7 +8075,7 @@
   },
   "inst-nit-durgapur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:37.431504+00:00",
+    "lastChecked": "2026-12-24T12:35:53.8124303+00:00",
     "hash": "4872eeedd3db0dea0e0f83be11b248cbab63305f7a37cd3295f69056deba2a24",
     "changed": false,
     "changes": 0,
@@ -8134,7 +8207,8 @@
           "For part time PhD Candidate:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:40.5701503+00:00",
+        "checkedAt": "2026-12-24T12:35:56.5249119+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8187,7 +8261,8 @@
           "\uF0B7 Category-C: Regular Research Scholar working in Externally Funded Sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:41.5877274+00:00",
+        "checkedAt": "2026-12-24T12:35:57.3953057+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8240,7 +8315,8 @@
           "\uF0B7 Category-C: Regular Research Scholar working in Externally Funded Sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:42.0120757+00:00",
+        "checkedAt": "2026-12-24T12:35:57.7856579+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8267,7 +8343,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:42.0123001+00:00",
+        "checkedAt": "2026-12-24T12:35:57.785897+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -8279,10 +8356,10 @@
   },
   "inst-nit-goa": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:38.1676034+00:00",
-    "hash": "5eaa0e65edda073f8184f446b5362edb7f860c24c3ed3b1c8da257687905171d",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T12:35:54.044503+00:00",
+    "hash": "0ed7013e93bc84f5773edc51c63d6391edea58d25226c0d066cf9c71a0ce43e2",
+    "changed": true,
+    "changes": 1,
     "error": null,
     "discoveredLinks": [
       {
@@ -8547,7 +8624,8 @@
           "List of Selected Candidates for Admission under M.Tech Full-time Self-Financed (Non-GATE) category - 2025"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:39.8925203+00:00",
+        "checkedAt": "2026-12-24T12:35:55.7794558+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8583,7 +8661,8 @@
           "M.Tech Programmes for DRDO Sponsored Candidates AY: 2025-2026"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:40.1641568+00:00",
+        "checkedAt": "2026-12-24T12:35:56.0525627+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8620,7 +8699,8 @@
           "Application Form for M.Tech Full-Time Self-Financed (Non-GATE) A.Y 2025-26"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:40.4369827+00:00",
+        "checkedAt": "2026-12-24T12:35:56.327466+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8647,7 +8727,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:40.4371706+00:00",
+        "checkedAt": "2026-12-24T12:35:56.3277573+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -8672,7 +8753,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:40.437324+00:00",
+        "checkedAt": "2026-12-24T12:35:56.3279985+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -8710,7 +8792,8 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-24T12:01:40.7108456+00:00",
+        "checkedAt": "2026-12-24T12:35:56.6016775+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -8735,7 +8818,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:40.7110484+00:00",
+        "checkedAt": "2026-12-24T12:35:56.6018972+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -8747,7 +8831,7 @@
   },
   "inst-nit-manipur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T12:01:43.9634687+00:00",
+    "lastChecked": "2026-12-24T12:35:58.7080818+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -8760,10 +8844,10 @@
   },
   "inst-nit-hamirpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:40.7143083+00:00",
-    "hash": "61aea986eb20c4873b5252f20e6f00810d5b79cd309b1c7562c0014794cb300d",
+    "lastChecked": "2026-12-24T12:35:55.0714321+00:00",
+    "hash": "93f6d0dd19fabcc245103ef3a590a6a2f8bf40b20d6002fb0089591f48658ee2",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -8839,30 +8923,18 @@
     "pdfReaderAvailable": true
   },
   "inst-nit-meghalaya": {
-    "status": "unreachable",
-    "lastChecked": "2026-12-24T12:01:44.8117353+00:00",
-    "hash": "4cfaad11f5041e455e6c183c5ddb126310eef81aa68467b99901a0ab70ad3fea",
-    "changed": false,
-    "changes": 2,
-    "error": "A task was canceled.",
+    "status": "healthy",
+    "lastChecked": "2026-12-24T12:35:59.6853861+00:00",
+    "hash": "760b32cf0ab5711bb53d803839fee72247c96d9813fe31f12403cf9f9ef4e54b",
+    "changed": true,
+    "changes": 3,
+    "error": null,
     "discoveredLinks": [
-      {
-        "title": "Candidates shortlisted for the screening test for admission to the PhD Programme under Full Time \u0026 Sponsored (Part Time) Category, Spring 2027 Session",
-        "url": "https://www.nitm.ac.in/news_details.php?p=1858",
-        "isPdf": false,
-        "score": 14
-      },
       {
         "title": "Admission to Ph. D. Programme Full-Time and Sponsored (Part-Time) Ph.D Programme Spring 2027",
         "url": "https://www.nitm.ac.in/news_details.php?p=1839",
         "isPdf": false,
         "score": 14
-      },
-      {
-        "title": "Declaration of Autumn 2026 Results in r/o UG, PG and Ph.D",
-        "url": "https://www.nitm.ac.in/news_details.php?p=1860",
-        "isPdf": false,
-        "score": 9
       },
       {
         "title": "Admission 2026",
@@ -8877,31 +8949,19 @@
         "score": 6
       },
       {
-        "title": "Postgraduate Programmes",
-        "url": "https://www.nitm.ac.in/programmes.php?p=postgraduate-programmes",
-        "isPdf": false,
-        "score": 6
-      },
-      {
-        "title": "Ph.D Programmes",
+        "title": "programmes.php",
         "url": "https://www.nitm.ac.in/programmes.php?p=ph-d-programme",
         "isPdf": false,
         "score": 6
       },
       {
-        "title": "programmes.php",
-        "url": "https://www.nitm.ac.in/programmes.php?p=post-doctoral-fellowship-scheme",
-        "isPdf": false,
-        "score": 6
-      },
-      {
-        "title": "Heartiest Congratulations to Sonali Samal (P21CS002) for being awarded the Raman Charpak Fellowship, which offers her the opportunity to conduct a part of her Ph.D. research at the LITIS lab, University of Rouen, Normand",
+        "title": "Heartiest Congratulations to Sonali Samal (P21CS002) for being awarded the Raman Charpak Fellowship, which offers her the opportunity to conduct a part of her Ph.D. research at the LITIS lab, University of Rouen, Normandy, France.",
         "url": "https://www.nitm.ac.in/achievements.php?view=U0dwSkJTTEJnV2MzbXk2VUhzUW5yZz09",
         "isPdf": false,
         "score": 6
       },
       {
-        "title": "Students Achievements 2025 Aditi Agarwal (S23CY004): secured a Ph.D. position in the Department of Chemistry at IIT Kanpur 2025. Wanchi Dora M Sangma (T23EC001): joined as a Ph.D scholar at IIT (ISM) Dhanbad, 2025. Kakal",
+        "title": "Students Achievements 2025 Aditi Agarwal (S23CY004): secured a Ph.D. position in the Department of Chemistry at IIT Kanpur 2025. Wanchi Dora M Sangma (T23EC001): joined as a Ph.D scholar at IIT (ISM) Dhanbad, 2025. Kakali Baruah (P20CH002):",
         "url": "https://www.nitm.ac.in/achievements.php?view=Zlp6aFJPUTRiL3d0R3pVWmpCZWJqZz09",
         "isPdf": false,
         "score": 6
@@ -8909,18 +8969,6 @@
       {
         "title": "Online Common Application Portal",
         "url": "https://cap.nitm.ac.in/public/index.php",
-        "isPdf": false,
-        "score": 5
-      },
-      {
-        "title": "ADVERTISEMENT FOR GUEST FACULTY POSITION CIVIL ENGINEERING DEPARTMENT NIT MEGHALAYA",
-        "url": "https://www.nitm.ac.in/news_details.php?p=1859",
-        "isPdf": false,
-        "score": 5
-      },
-      {
-        "title": "Advertisement for Guest Faculty Position in the Computer Science and Engineering Department at NITM",
-        "url": "https://www.nitm.ac.in/news_details.php?p=1857",
         "isPdf": false,
         "score": 5
       },
@@ -8933,12 +8981,6 @@
       {
         "title": "Admission",
         "url": "https://nitm.ac.in/page_details.php?page=admission",
-        "isPdf": false,
-        "score": 5
-      },
-      {
-        "title": "Orders /Notifications Issued By Establishment Section",
-        "url": "https://www.nitm.ac.in/page_details.php?page=orders-notifications-issued-by-establishment-section",
         "isPdf": false,
         "score": 5
       }
@@ -8974,34 +9016,20 @@
             "asPublished": "8th December 2026",
             "evidence": "Last date of filling online application (up to 5:00 PM) 8th December 2026",
             "ambiguous": false
-          },
-          {
-            "event": "Shortlist",
-            "date": "2026-12-14",
-            "asPublished": "14th December 2026",
-            "evidence": "Notification of Shortlisted Candidates for Ph.D Programme 14th December 2026",
-            "ambiguous": false
-          },
-          {
-            "event": "Shortlist",
-            "date": "2026-12-16",
-            "asPublished": "Dec 16, 2026",
-            "evidence": "Candidates shortlisted for the screening test for admission to the PhD Programme under Full Time \u0026 Sponsored (Part Time) Category, Spring 2027 Session Dec 16, 2026",
-            "ambiguous": false
           }
         ],
         "gateEvidence": [
           "ith B.E./ B. Tech. with an aggregate of 75% marks or equivalent CGPA with valid GATE score will also be eligible. Candidates applying for the Programme must clear the Institute entrance exam and interview for admission."
         ],
         "eligibilityEvidence": [
-          "d (Part-Time) categories. The disciplines and areas in which the Programme will be offered (but not limited to) are as follows:",
+          "Applications are invited for Indian nationals for admission to the Doctor of Philosophy (Ph.D) Programme starting in January, 2027 (Spring Semester-2027) under Full Time and Sponsored (Part-Time) categories. The disciplines and ar",
           "(ME)",
           "Eligibility Criteria for Admission into Ph. D. Programme:",
-          "ss is not mentioned in the transcript/certificate then minimum 60% marks or 6.5 CGPA) in the Master\u0026rsquo;s degree.",
+          "ss is not mentioned in the transcript/certificate then minimum 60% marks or 6.5 CGPA) in the Master\u2019s degree.",
           "Candidates with B.E./ B. Tech. with an aggregate of 75% marks or equivalent CGPA with valid GATE score will also be eligible. Candidates applying for the Programme must clear the Institute entrance exam and interview for admission.",
           "st Class (55% in case of Humanities and Social Sciences) marks or an equivalent CGPA.",
           "Candidates with B.E. / B. Tech. with an aggregate of 60% marks and First Class or equivalent CGPA are eligible. Employees from Industries and Research \u0026 Development (R\u0026D) Organizations, Employees from Academic Institutes and Faculties of Senior C",
-          "Candidates with M.E/M.Tech/Master\u0026rsquo;s degree in the relevant field with consistently good academic record and a minimum of 60% and First Class (55% in case of Humanities and Social Sciences) must have minimum of 3 years working experience, ou"
+          "Candidates with M.E/M.Tech/Master\u2019s degree in the relevant field with consistently good academic record and a minimum of 60% and First Class (55% in case of Humanities and Social Sciences) must have minimum of 3 years working experience, out of w"
         ],
         "modeEvidence": [
           "Admission to Ph. D. Programme Full-Time and Sponsored (Part-Time) Ph.D Programme Spring 2027",
@@ -9015,28 +9043,71 @@
             "title": "Online Common Application Portal",
             "url": "https://cap.nitm.ac.in/public/index.php",
             "isPdf": false,
-            "score": 0
+            "score": 5
           },
           {
-            "title": "Application-related URL in notice",
+            "title": "Application-related URL",
             "url": "https://forms.gle/Xft5LW1suvPTgovq5",
             "isPdf": false,
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T11:53:42.356+00:00",
-        "stale": true,
+        "checkedAt": "2026-12-24T12:36:00.7661185+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-24T12:01:44.8117353+00:00"
+        "lastAttempt": null
+      },
+      {
+        "id": "f32caa2b0e87052fbe588846",
+        "institution": "NIT Meghalaya",
+        "sourceName": "NIT Meghalaya \u2014 official institute website",
+        "sourceUrl": "https://www.nitm.ac.in/",
+        "noticeUrl": "https://www.nitm.ac.in/page_details.php?page=admission",
+        "title": "Admission 2026",
+        "kind": "HTML",
+        "parseStatus": "parsed",
+        "reviewStatus": "Needs verification",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [],
+        "gateEvidence": [],
+        "eligibilityEvidence": [
+          "The UG Orientation Programme shall be organised on 19 th Aug 2026 at 10 am in LH-4 (Lecture Hall Complex). All UG students and their parents/guardians are requested to attend the programme.",
+          "Admission Brochure 2026"
+        ],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Online Common Application Portal",
+            "url": "https://cap.nitm.ac.in/public/index.php",
+            "isPdf": false,
+            "score": 5
+          },
+          {
+            "title": "How to apply",
+            "url": "https://www.nitm.ac.in/page_details.php?page=how-to-apply",
+            "isPdf": false,
+            "score": 5
+          }
+        ],
+        "checkedAt": "2026-12-24T12:36:01.0299268+00:00",
+        "deadlineFromOfficialFeed": false,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
       }
     ],
-    "checkedChildren": 4,
+    "checkedChildren": 2,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "inst-nit-nagaland": {
     "status": "unreachable",
-    "lastChecked": "2026-12-24T12:01:56.7074669+00:00",
+    "lastChecked": "2026-12-24T12:36:05.1599308+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -9049,10 +9120,10 @@
   },
   "inst-nit-karnataka-surathkal": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:42.0151217+00:00",
-    "hash": "601f1aba3b14a257921b411f4a2d2ca1d9bbc185af7051f7ecb2665b1c500e74",
+    "lastChecked": "2026-12-24T12:35:57.717645+00:00",
+    "hash": "de530827d0e56163d8b2a4ed685c5d2fa5e0080368773045d26f5863abba8859",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -9312,7 +9383,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:47.301371+00:00",
+        "checkedAt": "2026-12-24T12:36:00.8788238+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9358,7 +9430,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:01:50.4345773+00:00",
+        "checkedAt": "2026-12-24T12:36:04.2284519+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9409,7 +9482,8 @@
           "Applicants must have at least 2 years of continuous full-time employment with the sponsoring organisation."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:50.9526737+00:00",
+        "checkedAt": "2026-12-24T12:36:04.6907986+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9455,7 +9529,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:01:51.6180914+00:00",
+        "checkedAt": "2026-12-24T12:36:05.1566647+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9478,7 +9553,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:51.6183101+00:00",
+        "checkedAt": "2026-12-24T12:36:05.1569051+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -9490,7 +9566,7 @@
   },
   "inst-nit-patna": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:57.3982755+00:00",
+    "lastChecked": "2026-12-24T12:36:05.8390838+00:00",
     "hash": "f03a90feec45838737ad052d39b756b75b98a0fe23bc900a61b62a5cc3b7998e",
     "changed": false,
     "changes": 0,
@@ -9516,10 +9592,10 @@
   },
   "inst-nit-puducherry": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:58.3013361+00:00",
-    "hash": "91e9c00f93ac1e7e891b826164554f48c61139a0f32eeb20c00813dd5a4b9745",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T12:36:06.3356634+00:00",
+    "hash": "8be155b4f2080dcb84f6b6334d5bbb8aa1d3faa66af7aac35e00f71acf97fd8a",
+    "changed": true,
+    "changes": 1,
     "error": null,
     "discoveredLinks": [],
     "candidates": [],
@@ -9529,7 +9605,7 @@
   },
   "inst-nit-raipur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:59.1743739+00:00",
+    "lastChecked": "2026-12-24T12:36:06.8242839+00:00",
     "hash": "c2b736d26c7975c329cc1826df89046d3d932ce192328d1a8a69b55e19dbd472",
     "changed": false,
     "changes": 0,
@@ -9614,7 +9690,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:02.3799985+00:00",
+        "checkedAt": "2026-12-24T12:36:09.9790764+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9639,7 +9716,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:04.1449443+00:00",
+        "checkedAt": "2026-12-24T12:36:11.4947224+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "No readable PDF text or extraction limit",
         "lastAttempt": null
@@ -9651,10 +9729,10 @@
   },
   "inst-nit-mizoram": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:51.6207529+00:00",
-    "hash": "5daa81f34acabb8416acabb2650b8410f213f54c34898087b541a9eaa700a6fe",
+    "lastChecked": "2026-12-24T12:36:01.032583+00:00",
+    "hash": "9f30f8b4c683bf6190278245fa8257df57c6c25f2db422c79bf250a30038e489",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -9746,7 +9824,8 @@
           "Applications are invited for admission into different M. Tech. (full-time) postgraduate programmes at National Institute of Technology Mizoram through CCMT 2026 ."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:54.7216968+00:00",
+        "checkedAt": "2026-12-24T12:36:04.2942106+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9786,7 +9865,8 @@
           "Admission into M.Tech Programme 2026-27 (Full-Time and Part-time) (1)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:55.309804+00:00",
+        "checkedAt": "2026-12-24T12:36:04.9064777+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9887,7 +9967,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:01:56.132785+00:00",
+        "checkedAt": "2026-12-24T12:36:05.7392813+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9914,7 +9995,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:56.7042243+00:00",
+        "checkedAt": "2026-12-24T12:36:06.3323508+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -9939,7 +10021,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:56.7044333+00:00",
+        "checkedAt": "2026-12-24T12:36:06.3325703+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -9951,10 +10034,10 @@
   },
   "inst-nit-rourkela": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:02.8151838+00:00",
-    "hash": "aa5a68f7be0ee800afce29494f165d1b3d023fa8bbafb0fb488dc2a7820d25f4",
+    "lastChecked": "2026-12-24T12:36:07.1499691+00:00",
+    "hash": "1e019e1f36b19977745e203a291eafb934ebcd5db411fe0d691669e9e322d2e8",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -10019,10 +10102,10 @@
   },
   "nitr-phd-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:04.7912849+00:00",
-    "hash": "c14fefac0b281ecbc1d50bbf898ca6ae9102a16c7143cff16324bb1a96d23e5a",
+    "lastChecked": "2026-12-24T12:36:08.9139542+00:00",
+    "hash": "757146b559b1317d27254d5044b834ae3f7fd093bb566aed075fd226a0f18f0b",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -10057,10 +10140,10 @@
   },
   "nitr-mtech-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:05.1754917+00:00",
-    "hash": "dac344ea936b7beface9ac6bc96b46da783736cbdd6d8c727395d416d23f0f8d",
+    "lastChecked": "2026-12-24T12:36:09.1919853+00:00",
+    "hash": "64d5c3e2725f5eda3138bc98ed947e42c84eb9471a1d16b825cee0b45b2e003b",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -10095,7 +10178,7 @@
   },
   "inst-nit-sikkim": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:04.1474505+00:00",
+    "lastChecked": "2026-12-24T12:36:09.4793091+00:00",
     "hash": "238e0b8d6cbb6e7c24485def3f86ed3a1cc02f24ca0c9b1ab0dc2099c35019f8",
     "changed": false,
     "changes": 0,
@@ -10330,7 +10413,8 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:02:05.9066081+00:00",
+        "checkedAt": "2026-12-24T12:36:11.4763226+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -10382,7 +10466,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:02:06.6755216+00:00",
+        "checkedAt": "2026-12-24T12:36:12.3218716+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -10432,7 +10517,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:02:07.3859947+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1125043+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -10455,7 +10541,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.3862192+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1127603+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10478,7 +10565,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.3863662+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1129627+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10501,7 +10589,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.3865371+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1131598+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10524,7 +10613,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.386687+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1133435+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10547,7 +10637,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.3868225+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1135207+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10570,7 +10661,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.386963+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1137203+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10593,7 +10685,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.3871017+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1139003+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10616,7 +10709,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.3872349+00:00",
+        "checkedAt": "2026-12-24T12:36:13.1140722+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10662,7 +10756,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.6587069+00:00",
+        "checkedAt": "2026-12-24T12:36:13.4126283+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -10685,7 +10780,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.6589478+00:00",
+        "checkedAt": "2026-12-24T12:36:13.4128411+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10710,7 +10806,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.6591219+00:00",
+        "checkedAt": "2026-12-24T12:36:13.413091+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10735,7 +10832,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:07.6593248+00:00",
+        "checkedAt": "2026-12-24T12:36:13.4133658+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -10747,9 +10845,9 @@
   },
   "inst-nit-silchar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:05.5006339+00:00",
+    "lastChecked": "2026-12-24T12:36:11.4986449+00:00",
     "hash": "9b8a58abff0d08fb1a804bf724183c413d2c8776c37f4fdd06e08f508eee043e",
-    "changed": true,
+    "changed": false,
     "changes": 3,
     "error": null,
     "discoveredLinks": [
@@ -10987,7 +11085,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:08.6928254+00:00",
+        "checkedAt": "2026-12-24T12:36:14.6233914+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "No readable PDF text or extraction limit",
         "lastAttempt": null
@@ -11012,7 +11111,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:09.011063+00:00",
+        "checkedAt": "2026-12-24T12:36:14.9441592+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11076,7 +11176,8 @@
           "V) Project Staff \u2013This category refers to the candidates who work on sponsored projects in the Institute. A No"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:09.2502411+00:00",
+        "checkedAt": "2026-12-24T12:36:15.2031555+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11107,7 +11208,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:09.5643749+00:00",
+        "checkedAt": "2026-12-24T12:36:15.5225618+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11134,7 +11236,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:09.5646764+00:00",
+        "checkedAt": "2026-12-24T12:36:15.5228295+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -11146,10 +11249,10 @@
   },
   "inst-nit-uttarakhand": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:09.6740426+00:00",
-    "hash": "46c1524c54e8fcfc4107771865793b567df86495ed4707321af086fd3f83cb1d",
-    "changed": false,
-    "changes": 0,
+    "lastChecked": "2026-12-24T12:36:16.4598829+00:00",
+    "hash": "3ffd8113e1ddcf46029ebbe4ac339a310623f4641d2544cba1f803bda87915f3",
+    "changed": true,
+    "changes": 1,
     "error": null,
     "discoveredLinks": [
       {
@@ -11157,12 +11260,6 @@
         "url": "https://nituk.ac.in/admissions",
         "isPdf": false,
         "score": 14
-      },
-      {
-        "title": "Payment of Partial Admission Fee (PAF) for NIT\u002B System only At the end of the fifth round of JoSAA-2026",
-        "url": "https://nituk.ac.in/uploads/topics/17847042486100.pdf",
-        "isPdf": true,
-        "score": 10
       },
       {
         "title": "NOC format for Ph.D. scholar (Part Time)",
@@ -11268,22 +11365,23 @@
           "Self-Sponsored (Full time) M.Sc. Admissions Online Application Form Link --\u003E"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:11.7900146+00:00",
+        "checkedAt": "2026-12-24T12:36:18.3497665+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
       }
     ],
-    "checkedChildren": 4,
+    "checkedChildren": 3,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "inst-nit-srinagar": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:07.6627746+00:00",
-    "hash": "e5fdf9160799cfbd58d5e79c5e4c58665638db5c7912253f16b6af7ad8bddd85",
+    "lastChecked": "2026-12-24T12:36:13.4169996+00:00",
+    "hash": "34d898e1dfd6e95e9d15f0cb7ac858b9ce200ab5ccde2a314c5917d9e1f62ab9",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -11381,7 +11479,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:02:09.6260384+00:00",
+        "checkedAt": "2026-12-24T12:36:15.5088422+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11452,7 +11551,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:02:10.2768807+00:00",
+        "checkedAt": "2026-12-24T12:36:16.2191251+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11477,7 +11577,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:10.2771236+00:00",
+        "checkedAt": "2026-12-24T12:36:16.2193641+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -11489,7 +11590,7 @@
   },
   "inst-nit-warangal": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:10.5025877+00:00",
+    "lastChecked": "2026-12-24T12:36:20.1953829+00:00",
     "hash": "2c85ba6023894b954dc6ee8ffc268e0907e33024566f2ebc58d9119f59341270",
     "changed": false,
     "changes": 0,
@@ -11727,7 +11828,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:12.8856166+00:00",
+        "checkedAt": "2026-12-24T12:36:22.4379635+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11755,7 +11857,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.2920158+00:00",
+        "checkedAt": "2026-12-24T12:36:22.7674448+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11800,7 +11903,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.6570822+00:00",
+        "checkedAt": "2026-12-24T12:36:23.0974049+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11847,7 +11951,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:14.0127315+00:00",
+        "checkedAt": "2026-12-24T12:36:23.4494376+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -11859,7 +11964,7 @@
   },
   "inst-svnit-surat": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:13.3411371+00:00",
+    "lastChecked": "2026-12-24T12:36:21.3242395+00:00",
     "hash": "c82bc93068053255bbe4d20665672737b0533a71e5218cdfdeffd36bf95d9c6b",
     "changed": false,
     "changes": 0,
@@ -12095,7 +12200,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:16.9454557+00:00",
+        "checkedAt": "2026-12-24T12:36:24.8493316+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "No readable PDF text or extraction limit",
         "lastAttempt": null
@@ -12165,7 +12271,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:02:17.3355722+00:00",
+        "checkedAt": "2026-12-24T12:36:25.2330758+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -12190,7 +12297,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6646892+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5583264+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "No readable PDF text or extraction limit",
         "lastAttempt": null
@@ -12213,7 +12321,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6648984+00:00",
+        "checkedAt": "2026-12-24T12:36:25.558711+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12236,7 +12345,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.665062+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5590038+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12259,7 +12369,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.665218+00:00",
+        "checkedAt": "2026-12-24T12:36:25.559262+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12282,7 +12393,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6653634+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5595071+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12305,7 +12417,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6655252+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5597503+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12328,7 +12441,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6656638+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5599641+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12351,7 +12465,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6657979+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5601861+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12374,7 +12489,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.6659437+00:00",
+        "checkedAt": "2026-12-24T12:36:25.5604134+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12386,7 +12502,7 @@
   },
   "inst-vnit-nagpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:13.8966981+00:00",
+    "lastChecked": "2026-12-24T12:36:23.3026226+00:00",
     "hash": "06e16588528d804fbc93b9eefad9059968dbbf8a586c9d2ccc46cc9f5241c41d",
     "changed": false,
     "changes": 0,
@@ -12399,10 +12515,10 @@
   },
   "nitw-phd-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:14.015509+00:00",
-    "hash": "8ac6e4c507a0ba8c365a547f745552ffc02483037a31bd0bbec1b7ab03deca29",
+    "lastChecked": "2026-12-24T12:36:23.4534083+00:00",
+    "hash": "efce2214b083e8cde0acc00a6ff435b4103ea54cb134332565f6c5aa847e527f",
     "changed": true,
-    "changes": 3,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -12735,7 +12851,8 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-24T12:02:15.6180264+00:00",
+        "checkedAt": "2026-12-24T12:36:24.6370726+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -12760,7 +12877,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:15.8749652+00:00",
+        "checkedAt": "2026-12-24T12:36:24.8693314+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Document too large",
         "lastAttempt": null
@@ -12808,7 +12926,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.4604501+00:00",
+        "checkedAt": "2026-12-24T12:36:26.415244+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -12875,7 +12994,8 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9276163+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8800661+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -12900,7 +13020,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9278709+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8803339+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12925,7 +13046,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9280489+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8805489+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12950,7 +13072,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9281836+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8807973+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -12975,7 +13098,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9283351+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8810121+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13000,7 +13124,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9285069+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8812578+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13025,7 +13150,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9286387+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8814836+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13050,7 +13176,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:17.9287836+00:00",
+        "checkedAt": "2026-12-24T12:36:26.8817698+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13062,7 +13189,7 @@
   },
   "inst-nit-tiruchirappalli": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:02:09.5686194+00:00",
+    "lastChecked": "2026-12-24T12:36:15.5262059+00:00",
     "hash": "0d3c1bb8632861246996313b0cdde3a576e8926af9aaebe1229bc2bf38f0b1f4",
     "changed": false,
     "changes": 0,
@@ -13292,7 +13419,8 @@
           "Admission to M.Tech. / M.Arch. (Sponsored Category)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:11.9482014+00:00",
+        "checkedAt": "2026-12-24T12:36:18.0649712+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -13345,7 +13473,8 @@
           "3. Under Graduate Marksheet (preferably consolidated) Sponsored candidates should have a minimum experience of two Sponsored candidates are encouraged to publish papers in Web"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.2838619+00:00",
+        "checkedAt": "2026-12-24T12:36:19.5297613+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -13397,7 +13526,8 @@
           "6. SPONSORED PG SPONSORED ADMISSION"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5868035+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8598201+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -13420,7 +13550,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5869917+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8600425+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13443,7 +13574,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5871475+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8602444+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13466,7 +13598,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5873055+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8604463+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13491,7 +13624,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5874943+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8606547+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13514,7 +13648,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5876636+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8608695+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13539,7 +13674,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5878274+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8610731+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13564,7 +13700,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5879772+00:00",
+        "checkedAt": "2026-12-24T12:36:19.861272+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13589,7 +13726,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.5881277+00:00",
+        "checkedAt": "2026-12-24T12:36:19.8614714+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13686,7 +13824,8 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T12:02:13.8915993+00:00",
+        "checkedAt": "2026-12-24T12:36:20.1905106+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -13709,7 +13848,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.8918081+00:00",
+        "checkedAt": "2026-12-24T12:36:20.1907458+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13732,7 +13872,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.891985+00:00",
+        "checkedAt": "2026-12-24T12:36:20.190933+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13755,7 +13896,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.8921677+00:00",
+        "checkedAt": "2026-12-24T12:36:20.1911205+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13780,7 +13922,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.8923524+00:00",
+        "checkedAt": "2026-12-24T12:36:20.1913171+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13805,7 +13948,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.8925477+00:00",
+        "checkedAt": "2026-12-24T12:36:20.1915007+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13828,7 +13972,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:13.8926895+00:00",
+        "checkedAt": "2026-12-24T12:36:20.1916995+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Not yet text-extracted",
         "lastAttempt": null
@@ -13840,7 +13985,7 @@
   },
   "inst-nit-kurukshetra": {
     "status": "healthy",
-    "lastChecked": "2026-12-24T12:01:42.8137229+00:00",
+    "lastChecked": "2026-12-24T12:35:57.7891979+00:00",
     "hash": "c074424e458543670ae37a4b672a2dd400903633da89b7e820070bd473379e95",
     "changed": false,
     "changes": 0,
@@ -14078,7 +14223,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:54.3736768+00:00",
+        "checkedAt": "2026-12-24T12:36:10.159441+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
@@ -14101,7 +14247,8 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T12:01:57.8900185+00:00",
+        "checkedAt": "2026-12-24T12:36:14.3845691+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": "Response status code does not indicate success: 404 (Not Found).",
         "lastAttempt": null
@@ -14170,38 +14317,953 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T12:02:04.6741444+00:00",
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
-      },
-      {
-        "id": "c65399a66c94c1da0322a59e",
-        "institution": "NIT Kurukshetra",
-        "sourceName": "NIT Kurukshetra \u2014 official institute website",
-        "sourceUrl": "https://nitkkr.ac.in/",
-        "noticeUrl": "https://nitkkr.ac.in/mandatory-apaar-id-registration-via-digilocker-for-students-2021-admission-batch-and-onwards/",
-        "title": "Mandatory: All students (UG, PG, Ph.D) are required to fill Institute information with Roll No. as unique id on DigiLocker by searching APAAR ID",
-        "kind": "HTML",
-        "parseStatus": "parsed",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T12:02:09.6708228+00:00",
+        "checkedAt": "2026-12-24T12:36:21.3929985+00:00",
+        "deadlineFromOfficialFeed": false,
         "stale": false,
         "parseError": null,
         "lastAttempt": null
       }
     ],
     "checkedChildren": 4,
+    "pdfFailures": 0,
+    "pdfReaderAvailable": true
+  },
+  "iitropar-admissions-feed": {
+    "status": "healthy",
+    "lastChecked": "2026-12-24T12:34:57.882757+00:00",
+    "hash": "132fbcb53a76dd9e307c7c014bac8e92bca2d0512b3a5be207a111a4d4eb8d49",
+    "changed": false,
+    "changes": 0,
+    "error": null,
+    "discoveredLinks": [
+      {
+        "title": "Advt. for PhD Admission (Round-IV) for AY 2026-27 under the Department of Chemical Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD_Advertisement%20(10).pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for Phd Admissions (Part-Time) under Visvesvaraya Scheme in CSE Department for Sem II, AY 2026-2027",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD(Part-Time)_CSE_IITRopar_Visvesvaraya-Scheme_2026-2027.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Dec, 2026 Cycle-IV, AY 2026-27 in the School of Artificial Intelligence \u0026 Data Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/sAIDE%202026-December%20PhD%20Admissions%20Brochure.docx_.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for Ph.D. Admission for January 2027 AY 2026\u201327, Center for Applied Research in Data Science (CARDS)",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/CARDS%20BROCHURE.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Corrigendum regarding extension of Last Date for PhD Admission for Jan 2027, AY 2026-27 in the Department of Civil Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/Corrigendum_PhD_Admission_Extension.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Physics",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%202026-27_Physics.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Civil Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%202026-27.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Center of Research for Energy Efficiency \u0026 Decarbonization (CREED)",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/Phd_adv_CREED-26-27.docx%20-%2017th%20Nov_26.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Electrical Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%202026-27_EED_Dec.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of MME",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%20AY%202026-27_2nd%20Semester.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Mathematics",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/Poster_Sems%202,%20AY%202026-27.webp",
+        "isPdf": false,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Biomedical Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20BME%202nd%20SEM%202026-27%20Flyer.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Mechanical Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/January%20Intake%20PhD%20Admission%20Brochure%20AY%202026-27.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Chemistry",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Flyer%20Jan%202027.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for Regular PhD Admission for Jan 2027, AY 2026-27 in the Department of Computer Science \u0026 Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/BrochureOct2026-CSE.docx_.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for 2nd Semester AY 2026-27 in the Department of HSS",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/HSS_PhD_Admissions_Poster_2026_II_revised.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advertisement for full Time PhD under Visvesvaraya PhD Scheme in ESDM/ IT-ITES Area",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/Full%20time%20Visvesvaraya%20PhD%20admission%202026-27.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission (Cycle-III) for AY 2026-27 in the School of Artificial Intelligence \u0026 Data Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/sAIDE%202026-Oct%20PhD%20Admissions%20Brochure.docx_.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission (Round-III) for AY 2026-27 under the Department of Chemical Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/PhD_Advertisement-AY-2026-27-Round-III.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "Advt. for PhD Admission for the session July 2026-27 Round II (Walk-In) in the Dept. of Metallurgical and Materials Engineering",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/Ph.D.%20Advertisement%20WalkIn_MME_2026-27%20Round%20II.pdf",
+        "isPdf": true,
+        "score": 0
+      },
+      {
+        "title": "BROCHURE FOR M.TECH. PROGRAMME FOR THE ACADEMIC YEAR 2026-27",
+        "url": "https://www.iitrpr.ac.in/api/admission-file/Final%20Information%20Brochure%20for%20M.Tech-Admissions%202026-27%2001-07-2026.pdf",
+        "isPdf": true,
+        "score": 0
+      }
+    ],
+    "candidates": [
+      {
+        "id": "8ef99b80f883fe733c66bc95",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD_Advertisement%20(10).pdf",
+        "title": "Advt. for PhD Admission (Round-IV) for AY 2026-27 under the Department of Chemical Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2027-01-05",
+            "asPublished": "2027-01-05",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBB0zET67xzzW3TWi5KetNlBJcEjIZJJ2bzLmHqRnA36hlsg/viewform",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3537511+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "4070d36a3e6282466384b0e1",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD(Part-Time)_CSE_IITRopar_Visvesvaraya-Scheme_2026-2027.pdf",
+        "title": "Advt. for Phd Admissions (Part-Time) under Visvesvaraya Scheme in CSE Department for Sem II, AY 2026-2027",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [
+          "Part-time"
+        ],
+        "departmentEvidence": [
+          "Advt. for Phd Admissions (Part-Time) under Visvesvaraya Scheme in CSE Department for Sem II, AY 2026-2027"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-12-26",
+            "asPublished": "2026-12-26",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://forms.gle/oRbWaqSPQ57aUieY7",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3557607+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "42b42959987ceaa31908d43d",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/sAIDE%202026-December%20PhD%20Admissions%20Brochure.docx_.pdf",
+        "title": "Advt. for PhD Admission for Dec, 2026 Cycle-IV, AY 2026-27 in the School of Artificial Intelligence \u0026 Data Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [
+          "Advt. for PhD Admission for Dec, 2026 Cycle-IV, AY 2026-27 in the School of Artificial Intelligence \u0026 Data Engineering"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-12-14",
+            "asPublished": "2026-12-14",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://forms.gle/PvQVB55MtqVe6GCi8",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3565136+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "498486dec9c4d310a91f199c",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/CARDS%20BROCHURE.pdf",
+        "title": "Advt. for Ph.D. Admission for January 2027 AY 2026\u201327, Center for Applied Research in Data Science (CARDS)",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [
+          "for Ph.D. Admission for January 2027 AY 2026\u201327, Center for Applied Research in Data Science (CARDS)"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-30",
+            "asPublished": "2026-11-30",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://www.iitrpr.ac.in/studentportal/",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3572903+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "abc0f850c61cf802e4702528",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/Corrigendum_PhD_Admission_Extension.pdf",
+        "title": "Corrigendum regarding extension of Last Date for PhD Admission for Jan 2027, AY 2026-27 in the Department of Civil Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-25",
+            "asPublished": "2026-11-25",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3580478+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "b609a2a55fc737594e1b3b97",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%202026-27_Physics.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Physics",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-25",
+            "asPublished": "2026-11-25",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3586849+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "ce645a1dcd859763c220d5cf",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%202026-27.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Civil Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-25",
+            "asPublished": "2026-11-25",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3592492+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "1cee64f70519e00e01a0838f",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/Phd_adv_CREED-26-27.docx%20-%2017th%20Nov_26.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Center of Research for Energy Efficiency \u0026 Decarbonization (CREED)",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-25",
+            "asPublished": "2026-11-25",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://forms.gle/8pLxwgpQBrQ4Ua36A",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3599982+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "6b712d3a99e135af2892b82b",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%202026-27_EED_Dec.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Electrical Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-15",
+            "asPublished": "2026-11-15",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3605649+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "282cee47e8bdd2d9cbe09f13",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20Brochure%20AY%202026-27_2nd%20Semester.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of MME",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-15",
+            "asPublished": "2026-11-15",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3611311+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "45ba4d8667048a63e25f8827",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/Poster_Sems%202,%20AY%202026-27.webp",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Mathematics",
+        "kind": "Official feed",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-15",
+            "asPublished": "2026-11-15",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3616835+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "c840538faf929c2919dbafad",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Admission%20BME%202nd%20SEM%202026-27%20Flyer.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Biomedical Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-12",
+            "asPublished": "2026-11-12",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3622421+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "534b88e43cd6b27bf0ba4347",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/January%20Intake%20PhD%20Admission%20Brochure%20AY%202026-27.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Mechanical Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-17",
+            "asPublished": "2026-11-17",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://forms.gle/nQu4BvGRrcHtSk1x7",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3628942+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "c315e1c56266fcb50d80b4ff",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD%20Flyer%20Jan%202027.pdf",
+        "title": "Advt. for PhD Admission for Jan 2027, AY 2026-27 in the Department of Chemistry",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-11-23",
+            "asPublished": "2026-11-23",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3634283+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "9bfa0966ee1c7ef67e998423",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/BrochureOct2026-CSE.docx_.pdf",
+        "title": "Advt. for Regular PhD Admission for Jan 2027, AY 2026-27 in the Department of Computer Science \u0026 Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [
+          "Advt. for Regular PhD Admission for Jan 2027, AY 2026-27 in the Department of Computer Science \u0026 Engineering"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-10-31",
+            "asPublished": "2026-10-31",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://forms.gle/WgSSEiDBiFRAfgy39",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3640715+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "2e66b7c9a052bb8ea7c6ac75",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/HSS_PhD_Admissions_Poster_2026_II_revised.pdf",
+        "title": "Advt. for PhD Admission for 2nd Semester AY 2026-27 in the Department of HSS",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-10-25",
+            "asPublished": "2026-10-25",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3646388+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "5ec95ea57ab7dfc23a348b83",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/Full%20time%20Visvesvaraya%20PhD%20admission%202026-27.pdf",
+        "title": "Advertisement for full Time PhD under Visvesvaraya PhD Scheme in ESDM/ IT-ITES Area",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [
+          "Full-time"
+        ],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-10-15",
+            "asPublished": "2026-10-15",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3652236+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "6352a944881d5292af01726e",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/sAIDE%202026-Oct%20PhD%20Admissions%20Brochure.docx_.pdf",
+        "title": "Advt. for PhD Admission (Cycle-III) for AY 2026-27 in the School of Artificial Intelligence \u0026 Data Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [
+          "Advt. for PhD Admission (Cycle-III) for AY 2026-27 in the School of Artificial Intelligence \u0026 Data Engineering"
+        ],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-10-20",
+            "asPublished": "2026-10-20",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSc34EL49Nitb8nGEWkQg1TK6WuksoTnEWT1_JVzgBnVkJ9vpQ/viewform?usp=send_form",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3659811+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "ba791438c4b4db64c2bcc35e",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/PhD_Advertisement-AY-2026-27-Round-III.pdf",
+        "title": "Advt. for PhD Admission (Round-III) for AY 2026-27 under the Department of Chemical Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-10-25",
+            "asPublished": "2026-10-25",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSeE7ASChRxIenNXSzXdWe4vW9D_kFIWUYcY1JLocmiFlwh88Q/viewform",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3667082+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "88587121a3a76b8671a9c969",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/phd",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/Ph.D.%20Advertisement%20WalkIn_MME_2026-27%20Round%20II.pdf",
+        "title": "Advt. for PhD Admission for the session July 2026-27 Round II (Walk-In) in the Dept. of Metallurgical and Materials Engineering",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "PhD"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-08-01",
+            "asPublished": "2026-08-01",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [
+          {
+            "title": "Apply online",
+            "url": "https://www.iitrpr.ac.in/phd",
+            "isPdf": false,
+            "score": 0
+          }
+        ],
+        "checkedAt": "2026-12-24T12:34:59.3674894+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      },
+      {
+        "id": "7aee14f28ecbe72df98ae9b5",
+        "institution": "IIT Ropar",
+        "sourceName": "IIT Ropar \u2014 Admissions application feed",
+        "sourceUrl": "https://www.iitrpr.ac.in/pg-admissions/MTech",
+        "noticeUrl": "https://www.iitrpr.ac.in/api/admission-file/Final%20Information%20Brochure%20for%20M.Tech-Admissions%202026-27%2001-07-2026.pdf",
+        "title": "BROCHURE FOR M.TECH. PROGRAMME FOR THE ACADEMIC YEAR 2026-27",
+        "kind": "PDF",
+        "parseStatus": "parsed",
+        "reviewStatus": "Official feed",
+        "programmes": [
+          "M.Tech"
+        ],
+        "modes": [],
+        "departmentEvidence": [],
+        "dateEvidence": [
+          {
+            "event": "Application deadline",
+            "date": "2026-04-29",
+            "asPublished": "2026-04-29",
+            "evidence": "Official admission feed last_date",
+            "ambiguous": false
+          }
+        ],
+        "gateEvidence": [],
+        "eligibilityEvidence": [],
+        "modeEvidence": [],
+        "applyLinks": [],
+        "checkedAt": "2026-12-24T12:34:59.3684535+00:00",
+        "deadlineFromOfficialFeed": true,
+        "stale": false,
+        "parseError": null,
+        "lastAttempt": null
+      }
+    ],
+    "checkedChildren": 0,
     "pdfFailures": 0,
     "pdfReaderAvailable": true
   }
