@@ -36,7 +36,9 @@ public sealed class AdmissionsService(IAdmissionRepository repository)
     {
         var (deadline,conflict)=AdmissionPolicy.ResolveDeadline(c);
         var today=DateOnly.FromDateTime(DateTimeOffset.UtcNow.ToOffset(TimeSpan.FromMinutes(330)).DateTime);
-        return new {closed=AdmissionPolicy.IsClosed(c,today),c.UsedOcr,c.Id,c.Institution,c.SourceName,c.SourceUrl,c.NoticeUrl,c.Title,c.Kind,c.ParseStatus,c.Stale,c.Programmes,c.Modes,
+        var closed=AdmissionPolicy.IsClosed(c,today);
+        var period=closed ? "past" : deadline is not null ? "current" : "review";
+        return new {closed,period,c.UsedOcr,c.Id,c.Institution,c.SourceName,c.SourceUrl,c.NoticeUrl,c.Title,c.Kind,c.ParseStatus,c.Stale,c.Programmes,c.Modes,
             applyUrl=c.ApplyLinks.Select(l=>SafeLink(l.Url)).FirstOrDefault(u=>u is not null),
             applicationDeadline=deadline,deadlineStatus=conflict?"ambiguous":deadline is null?"missing":c.DeadlineFromOfficialFeed?"official":"detected",
             officialFeed=c.DeadlineFromOfficialFeed,gateMentioned=c.GateEvidence.Length>0,searchText=string.Join(" ",c.EligibilityEvidence.Concat(c.GateEvidence))};
@@ -46,4 +48,3 @@ public sealed class AdmissionsService(IAdmissionRepository repository)
         return (object)new {s.Id,s.Name,s.Url,s.Institution,s.Type,s.Enabled,s.Scope,state.Status,state.LastChecked,state.Changed,state.Error,discoveredLinkCount=state.DiscoveredLinks.Length,candidateCount=state.Candidates.Count(AdmissionPolicy.Publish)};
     }).ToArray();
 }
-
