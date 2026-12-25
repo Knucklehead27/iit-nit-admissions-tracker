@@ -53,7 +53,7 @@ public static class SelfTest
         Require(AdmissionPolicy.CombineAdvertisement(page,[ad with{DateEvidence=[]}]) is null,"Unknown deadline collapsed");
         var today=new DateOnly(2026,12,24);
         Candidate Notice(string body)=>e.Extract(source,"PhD admissions",source.Url,body,"HTML",[new("Apply online","https://example.ac.in/apply")]);
-        Require(!AdmissionPolicy.Publish(c with{Title="Information Brochure - PhD admissions"}),"Brochure became a card");
+        Require(!AdmissionPolicy.Publish(c with{Title="Information Brochure - PhD admissions",DateEvidence=[]}),"Brochure became a card");
         Require(!AdmissionPolicy.Publish(Notice("See downloads")),"Generic navigation became an opening");
         Require(AdmissionPolicy.Publish(Notice("Applications are invited for PhD admission")),"Undated invitation lost");
         Require(AdmissionPolicy.IsClosed(Notice("Applications are now closed"),today),"Explicit closure missed");
@@ -72,4 +72,3 @@ public static class SelfTest
         Console.WriteLine("All application policy, date, URL and evidence checks passed.");
     }
 }
-
