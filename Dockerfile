@@ -20,7 +20,7 @@ COPY --from=frontend /src/wwwroot/ wwwroot/
 RUN dotnet publish AdmissionsTracker.csproj -c Release -o /app/publish --no-restore
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
 USER root
-RUN apt-get update && apt-get install -y --no-install-recommends poppler-utils && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends poppler-utils tesseract-ocr tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY --from=build --chown=app:app /app/publish/ ./
 USER app
@@ -28,3 +28,4 @@ ENV ASPNETCORE_ENVIRONMENT=Production
 ENV PORT=10000
 EXPOSE 10000
 ENTRYPOINT ["dotnet","AdmissionsTracker.dll"]
+

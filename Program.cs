@@ -20,3 +20,4 @@ app.Use(async (ctx,next)=>{
 app.UseStaticFiles();
 app.MapControllers();
 app.Run();
+

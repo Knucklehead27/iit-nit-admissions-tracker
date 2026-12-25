@@ -13,6 +13,7 @@ public interface IAdmissionRepository
 public interface IAdmissionScanner
 {
     bool Running {get;}
+    bool OcrAvailable {get;}
     bool PdfAvailable {get;}
     (int Code,string Message) Request();
     Task ScanAsync(CancellationToken cancellationToken);
@@ -26,7 +27,7 @@ public sealed class AdmissionsService(IAdmissionRepository repository)
     public Candidate[] Candidates()
     {
         return repository.Sources.Where(s=>s.Enabled).SelectMany(s=>repository.State(s.Id).Candidates)
-            .Where(AdmissionPolicy.IsApplication).Select(AdmissionPolicy.ApplicationOnly)
+            .Where(AdmissionPolicy.Publish).Select(AdmissionPolicy.ApplicationOnly)
             .OrderBy(c=>c.Stale).ThenByDescending(c=>c.DeadlineFromOfficialFeed).ThenByDescending(c=>c.ParseStatus=="parsed").ThenByDescending(c=>c.CheckedAt)
             .DistinctBy(c=>c.Id).ToArray();
     }
@@ -34,13 +35,15 @@ public sealed class AdmissionsService(IAdmissionRepository repository)
     public static object Listing(Candidate c)
     {
         var (deadline,conflict)=AdmissionPolicy.ResolveDeadline(c);
-        return new {c.Id,c.Institution,c.SourceName,c.SourceUrl,c.NoticeUrl,c.Title,c.Kind,c.ParseStatus,c.Stale,c.Programmes,c.Modes,
+        var today=DateOnly.FromDateTime(DateTimeOffset.UtcNow.ToOffset(TimeSpan.FromMinutes(330)).DateTime);
+        return new {closed=AdmissionPolicy.IsClosed(c,today),c.UsedOcr,c.Id,c.Institution,c.SourceName,c.SourceUrl,c.NoticeUrl,c.Title,c.Kind,c.ParseStatus,c.Stale,c.Programmes,c.Modes,
             applyUrl=c.ApplyLinks.Select(l=>SafeLink(l.Url)).FirstOrDefault(u=>u is not null),
             applicationDeadline=deadline,deadlineStatus=conflict?"ambiguous":deadline is null?"missing":c.DeadlineFromOfficialFeed?"official":"detected",
             officialFeed=c.DeadlineFromOfficialFeed,gateMentioned=c.GateEvidence.Length>0,searchText=string.Join(" ",c.EligibilityEvidence.Concat(c.GateEvidence))};
     }
     public object[] SourceRows() => repository.Sources.Select(s=>{
         var state=repository.State(s.Id);
-        return (object)new {s.Id,s.Name,s.Url,s.Institution,s.Type,s.Enabled,s.Scope,state.Status,state.LastChecked,state.Changed,state.Error,discoveredLinkCount=state.DiscoveredLinks.Length,candidateCount=state.Candidates.Count(AdmissionPolicy.IsApplication)};
+        return (object)new {s.Id,s.Name,s.Url,s.Institution,s.Type,s.Enabled,s.Scope,state.Status,state.LastChecked,state.Changed,state.Error,discoveredLinkCount=state.DiscoveredLinks.Length,candidateCount=state.Candidates.Count(AdmissionPolicy.Publish)};
     }).ToArray();
 }
+
