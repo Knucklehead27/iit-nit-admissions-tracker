@@ -15,6 +15,7 @@ COPY Controllers/ Controllers/
 COPY Tests/ Tests/
 COPY Views/ Views/
 COPY Program.cs ./
+COPY appsettings*.json ./
 COPY data/ data/
 COPY --from=frontend /src/wwwroot/ wwwroot/
 RUN dotnet publish AdmissionsTracker.csproj -c Release -o /app/publish --no-restore
@@ -28,4 +29,3 @@ ENV ASPNETCORE_ENVIRONMENT=Production
 ENV PORT=10000
 EXPOSE 10000
 ENTRYPOINT ["dotnet","AdmissionsTracker.dll"]
-
