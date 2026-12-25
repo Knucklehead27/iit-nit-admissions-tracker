@@ -16,9 +16,9 @@ public static class SelfTest
         Require(!NoticeExtractor.SameInstitution("https://example.ac.in.evil.test/x",source.Url),"Cross domain accepted");
         Require(NoticeExtractor.DateIso("31 February 2026") is null,"Invalid date accepted");
         Require(NoticeExtractor.DateIso("26/12/2026")=="2026-12-26","Numeric date failed");
-        var listing=System.Text.Json.JsonSerializer.SerializeToElement(AdmissionsService.Listing(c),DataStore.Json);
+        var listing=System.Text.Json.JsonSerializer.SerializeToElement(AdmissionsService.Listing(c),PersistenceJson.Options);
         Require(listing.GetProperty("applicationDeadline").GetString()=="2026-12-26"&&!listing.TryGetProperty("dateEvidence",out _),"Single deadline projection failed");
-        var conflict=System.Text.Json.JsonSerializer.SerializeToElement(AdmissionsService.Listing(c with{DateEvidence=[..c.DateEvidence,new("Application deadline","2027-01-03","3 January 2027","conflicting date",false)]}),DataStore.Json);
+        var conflict=System.Text.Json.JsonSerializer.SerializeToElement(AdmissionsService.Listing(c with{DateEvidence=[..c.DateEvidence,new("Application deadline","2027-01-03","3 January 2027","conflicting date",false)]}),PersistenceJson.Options);
         Require(conflict.GetProperty("applicationDeadline").ValueKind==System.Text.Json.JsonValueKind.Null&&conflict.GetProperty("deadlineStatus").GetString()=="ambiguous","Conflicting deadlines not suppressed");
         Require(!AdmissionPolicy.IsApplication(e.Extract(source,"Institute home","https://example.ac.in/phd/admissions","","HTML",[])),"Empty generic landing page accepted");
         var feed=RoparAdmissionFeed.Parse(source,"""
