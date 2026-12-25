@@ -4,6 +4,7 @@ namespace AdmissionsTracker.Services;
 public sealed record Institute(string Name,string Type,string State);
 public interface IAdmissionRepository
 {
+    string Provider { get; }
     SourceConfig[] Sources {get;}
     DateTimeOffset? LastChecked {get;}
     SourceState State(string id);
