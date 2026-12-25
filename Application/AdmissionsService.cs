@@ -21,6 +21,7 @@ public interface IAdmissionScanner
 }
 public sealed class AdmissionsService(IAdmissionRepository repository)
 {
+    public string Provider => repository.Provider;
     public DateTimeOffset? LastChecked=>repository.LastChecked;
     public Institute[] Institutes()=>repository.Institutes();
     static string? SafeLink(string url)=>Uri.TryCreate(url,UriKind.Absolute,out var u)
