@@ -14,7 +14,7 @@ function applicationTiming(c){
  return {period:'current',label:c.officialFeed?'Open':'Deadline detected',sortDate:deadline};
 }
 function applicationRecords(admissions,institutes){
- return admissions.map(item=>({item,official:!!item.officialFeed,...applicationTiming(item),programmes:item.programmes||[],modes:item.modes||[],type:typeOf(item,institutes),search:[item.institution,item.title,...(item.programmes||[]),...(item.modes||[]),item.searchText||''].join(' '),gate:!!item.gateMentioned}));
+ return admissions.map(item=>({item,official:!!item.officialFeed,...applicationTiming(item),period:item.period||applicationTiming(item).period,programmes:item.programmes||[],modes:item.modes||[],type:typeOf(item,institutes),search:[item.institution,item.title,...(item.programmes||[]),...(item.modes||[]),item.searchText||''].join(' '),gate:!!item.gateMentioned}));
 }
 function Links({apply,notice,source}){
  const links=[{label:'Apply',url:apply},{label:'Notice',url:notice},{label:'Source',url:source}];
@@ -55,4 +55,3 @@ function App(){
  return <><header className="topbar"><a className="brand" href="/"><span className="brandmark">A</span><span>ADMISSIONS<span className="brandlight"> / TRACKER</span></span></a><div className="top-actions"><span className="live-dot">● {status}</span><button className="btn btn-outline" disabled={busy} onClick={scan}>{refresh}</button></div></header><main className="wrap"><section className="dashboard-heading"><div><h1>IIT & NIT Admissions Tracker</h1><p>M.Tech, PhD and MS Research applications</p></div></section><nav className="dashboard-nav" aria-label="Dashboard sections">{tabs.map(t=><a key={t} href={'#'+t} aria-current={tab===t?'page':undefined}>{t[0].toUpperCase()+t.slice(1)}{t==='admissions'&&<span className="nav-count">{records.filter(r=>r.period==='current').length}</span>}</a>)}</nav>{status==='API offline'&&<div className="empty">Could not load latest data. Refresh the page.</div>}{tab==='admissions'?<Admissions records={records}/>:tab==='sources'?<Sources sources={data.sources} institutes={data.institutes}/>:<Institutes sources={data.sources} institutes={data.institutes}/>}<footer><span>Admissions Tracker · Independent information dashboard</span><span>Not affiliated with IITs, NITs or the Ministry of Education.</span></footer></main></>
 }
 createRoot(document.getElementById('root')).render(<App/>);
-

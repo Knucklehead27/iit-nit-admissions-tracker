@@ -31,10 +31,14 @@ public static class AdmissionPolicy
     }
     private static readonly Regex ReferenceOnly=Rx(@"broch(?:ure|uer|er)|brouchure|prospectus|information (?:bulletin|booklet|leaflet)|syllabus|guidelines|admission test|application form\s*(?:\(pdf file\)|\(doc\)|$)");
     private static readonly Regex Invitation=Rx(@"\b(?:applications? (?:are |is )?(?:invited|open|being accepted)|open applications|admissions? (?:are |is )?(?:now )?open|call for (?:applications?|admissions?)|apply now|round the year admission)\b");
+    private static readonly Regex AcademicYear=Rx(@"\b20(?:0\d|1\d|2[0-9])(?:\s*[-/]\s*20\d{2})?\b");
     public static bool Publish(Candidate c)
     {
         if(!IsApplication(c))return false;
         var title=Normalize(c.Title);
+        var currentYear=DateTimeOffset.UtcNow.ToOffset(TimeSpan.FromMinutes(330)).Year;
+        var years=AcademicYear.Matches(title).Select(m=>int.Parse(m.Value[..4])).ToArray();
+        if(years.Length>0 && years.Max()<currentYear-1 && !Rx(@"round the year|rolling admissions?").IsMatch(title))return false;
         if(!c.DeadlineFromOfficialFeed && ReferenceOnly.IsMatch(title+" "+Normalize(c.NoticeUrl).Split('/').Last()) && !DeadlineEvidence(c).Any())return false;
         if(c.DeadlineFromOfficialFeed||DeadlineEvidence(c).Any())return true;
         // An undated download, navigation page or old form alone is not an opening.
