@@ -15,7 +15,7 @@ Application references Domain. Infrastructure references Application. The MVC ho
 
 ## Local development
 
-Install .NET 10 SDK, Node.js 22 and Poppler (pdftotext).
+Install .NET 10 SDK, Node.js 22 and Poppler (pdftotext and pdftoppm) plus Tesseract with English data.
 
 ```sh
 npm ci --prefix ClientApp
@@ -39,8 +39,9 @@ Structured feeds supply their own date. For HTML and PDF notices the scanner rea
 
 ## Updates and scope
 
-GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. All admissions are sourced dynamically from official pages, PDFs or structured feeds; there is no manually seeded admissions.json. IIT Ropar uses its public admissions API for the application title, last date, application link and advertisement. The API and each application card expose a single application deadline. Multiple conflicting or ambiguous deadlines are placed in Needs date review rather than guessed. Date-only data is classified in IST; the official notice remains authoritative. The generated source-state.json is a cache, not manually entered admissions. OCR, JavaScript-only portals, and complete portal coverage are not guaranteed. Check official application forms and brochures before applying.
+GitHub Actions runs the .NET scan roughly every six hours with a persisted source-state.json committed to main. The web service loads the snapshot and may scan while awake. All admissions are sourced dynamically from official pages, PDFs or structured feeds; there is no manually seeded admissions.json. IIT Ropar uses its public admissions API for the application title, last date, application link and advertisement. The API and each application card expose a single application deadline. If every plausible application deadline has passed in India, the notice moves to Past even when the precise date is ambiguous. An undated application needs an explicit invitation and an application link to appear for review. Standalone brochures and prospectuses are filtered from the application API. Date-only data is classified in IST; the official notice remains authoritative. The generated source-state.json is a cache, not manually entered admissions. For sparse PDF pages, the scanner runs local English Tesseract OCR on up to five pages among the first 30 (first three and last two sparse pages), with a 35-second OCR budget per PDF. Low-quality scans and JavaScript-only portals can still be missed. Check official application forms and brochures before applying.
 
 ## API
 
 GET /api/health, /api/admissions, /api/candidates, /api/sources, /api/institutes, /api/discoveries; POST /api/refresh (rate limited).
+

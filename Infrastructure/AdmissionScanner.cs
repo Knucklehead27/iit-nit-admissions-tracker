@@ -1,6 +1,5 @@
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using System.Diagnostics;
 using System.Net;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -15,6 +14,7 @@ public sealed class AdmissionScanner(IAdmissionRepository store,NoticeExtractor 
     private bool _running;
     private DateTimeOffset _last=DateTimeOffset.MinValue;
     public bool Running { get{lock(_gate)return _running;} }
+    public bool OcrAvailable=>PdfReader.OcrAvailable;
     public bool PdfAvailable {get;}=File.Exists("/usr/bin/pdftotext")||File.Exists("/usr/local/bin/pdftotext");
     record Document(string Url,string Kind,byte[] Bytes,string Text,string Html,string Hash);
     public (int Code,string Message) Request()
@@ -73,25 +73,6 @@ public sealed class AdmissionScanner(IAdmissionRepository store,NoticeExtractor 
         }
         throw new IOException("Too many redirects");
     }
-    async Task<string> Pdf(byte[] bytes,CancellationToken ct)
-    {
-        if(!PdfAvailable)throw new IOException("PDF reader unavailable");
-        var path=Path.Combine(Path.GetTempPath(),Guid.NewGuid().ToString("N")+".pdf");
-        try
-        {
-            await File.WriteAllBytesAsync(path,bytes,ct);
-            using var proc=new Process{StartInfo=new ProcessStartInfo("pdftotext"){UseShellExecute=false,RedirectStandardOutput=true,RedirectStandardError=true}};
-            foreach(var arg in new[]{"-layout","-f","1","-l","30",path,"-"})proc.StartInfo.ArgumentList.Add(arg);
-            proc.Start();using var timeout=CancellationTokenSource.CreateLinkedTokenSource(ct);timeout.CancelAfter(TimeSpan.FromSeconds(15));
-            try{
-                var err=proc.StandardError.ReadToEndAsync(timeout.Token);var text=proc.StandardOutput.ReadToEndAsync(timeout.Token);
-                await proc.WaitForExitAsync(timeout.Token);var value=await text;await err;
-                if(proc.ExitCode!=0||value.Length>1024*1024||NoticeExtractor.Clean(value).Length<35)throw new IOException("No readable PDF text or extraction limit");
-                return value;
-            }catch{if(!proc.HasExited)proc.Kill(true);throw;}
-        }
-        finally{File.Delete(path);}
-    }
     async Task<SourceState> ScanSource(SourceConfig source,SourceState old,CancellationToken ct)
     {
         var checkedAt=DateTimeOffset.UtcNow;var candidates=new Dictionary<string,Candidate>();var seen=new HashSet<string>();var discovered=Array.Empty<NoticeLink>();int children=0,pdfFailures=0;
@@ -106,7 +87,7 @@ public sealed class AdmissionScanner(IAdmissionRepository store,NoticeExtractor 
         {
             seen.Add(doc.Url);
             if(doc.Kind=="PDF"){
-                try{var text=await Pdf(doc.Bytes,ct);var c=extractor.Extract(source,title,doc.Url,text,"PDF",[]);if(!AdmissionPolicy.IsExcluded(string.Join(" ",text.Split('\n').Select(NoticeExtractor.Clean).Where(l=>l.Length>0).Take(2)),"")&&AdmissionPolicy.IsApplication(c))candidates[doc.Url]=c;}
+                try{var (text,ocr)=await PdfReader.Read(doc.Bytes,ct);var c=extractor.Extract(source,title,doc.Url,text,"PDF",[]) with {UsedOcr=ocr};if(!AdmissionPolicy.IsExcluded(string.Join(" ",text.Split('\n').Select(NoticeExtractor.Clean).Where(l=>l.Length>0).Take(2)),"")&&AdmissionPolicy.IsApplication(c))candidates[doc.Url]=c;}
                 catch(Exception e)when(!ct.IsCancellationRequested){pdfFailures++;AddLink(new(title,doc.Url,true),e.Message);}
                 return;
             }
@@ -164,3 +145,4 @@ public sealed class ScanWorker(IAdmissionRepository store, IAdmissionScanner sca
         }
     }
 }
+

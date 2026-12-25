@@ -51,6 +51,25 @@ public static class SelfTest
         Require(AdmissionPolicy.CombineAdvertisement(page,[ad])?.SourceUrl==page.NoticeUrl,"Matching advertisement missed");
         Require(AdmissionPolicy.CombineAdvertisement(page,[ad,ad]) is null,"Multiple advertisements collapsed");
         Require(AdmissionPolicy.CombineAdvertisement(page,[ad with{DateEvidence=[]}]) is null,"Unknown deadline collapsed");
+        var today=new DateOnly(2026,12,24);
+        Candidate Notice(string body)=>e.Extract(source,"PhD admissions",source.Url,body,"HTML",[new("Apply online","https://example.ac.in/apply")]);
+        Require(!AdmissionPolicy.Publish(c with{Title="Information Brochure - PhD admissions"}),"Brochure became a card");
+        Require(!AdmissionPolicy.Publish(Notice("See downloads")),"Generic navigation became an opening");
+        Require(AdmissionPolicy.Publish(Notice("Applications are invited for PhD admission")),"Undated invitation lost");
+        Require(AdmissionPolicy.IsClosed(Notice("Applications are now closed"),today),"Explicit closure missed");
+        Require(AdmissionPolicy.IsClosed(Notice("Last date: 1 June 2026\nLast date: 20 June 2026") with{Stale=true},today),"Past conflicts left in review");
+        Require(!AdmissionPolicy.IsClosed(Notice("Last date: 1 June 2026\nLast date: 20 June 2027"),today),"Mixed deadlines deemed closed");
+        Require(!AdmissionPolicy.IsClosed(Notice("Last date: 24 December 2026"),today),"Deadline day prematurely closed");
+        Expect("Applications must be received by 30 th June 2026","2026-06-30");
+        Expect("Closing date\nfor submission of online applications\n30 / 06 / 2026","2026-06-30");
+        if(Environment.GetEnvironmentVariable("OCR_TEST_PDF") is string fixture)
+        {
+            var (text,used)=PdfReader.Read(File.ReadAllBytes(fixture),CancellationToken.None).GetAwaiter().GetResult();
+            Require(used,"Expected an image-only PDF");
+            Expect(text,"2026-06-25");
+            Console.WriteLine("Scanned PDF deadline verified.");
+        }
         Console.WriteLine("All application policy, date, URL and evidence checks passed.");
     }
 }
+

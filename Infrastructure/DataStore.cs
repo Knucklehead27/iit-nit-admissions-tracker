@@ -31,3 +31,4 @@ public sealed class DataStore : IAdmissionRepository
     }
     public Institute[] Institutes()=>Read<Institute[]>("institutes.json");
 }
+

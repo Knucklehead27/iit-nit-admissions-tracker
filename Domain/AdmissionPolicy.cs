@@ -29,10 +29,29 @@ public static class AdmissionPolicy
         var evidence = string.Join(" ", c.EligibilityEvidence.Concat(c.ModeEvidence).Concat(c.DateEvidence.Where(d=>IsApplicationEvent(d.Event)).Select(d=>d.Evidence)));
         return Invite.IsMatch(evidence);
     }
+    private static readonly Regex ReferenceOnly=Rx(@"broch(?:ure|uer|er)|brouchure|prospectus|information (?:bulletin|booklet|leaflet)|syllabus|guidelines|admission test|application form\s*(?:\(pdf file\)|\(doc\)|$)");
+    private static readonly Regex Invitation=Rx(@"\b(?:applications? (?:are |is )?(?:invited|open|being accepted)|open applications|admissions? (?:are |is )?(?:now )?open|call for (?:applications?|admissions?)|apply now|round the year admission)\b");
+    public static bool Publish(Candidate c)
+    {
+        if(!IsApplication(c))return false;
+        var title=Normalize(c.Title);
+        if(!c.DeadlineFromOfficialFeed && ReferenceOnly.IsMatch(title+" "+Normalize(c.NoticeUrl).Split('/').Last()))return false;
+        if(c.DeadlineFromOfficialFeed||DeadlineEvidence(c).Any())return true;
+        // An undated download, navigation page or old form alone is not an opening.
+        return !c.Stale && c.ParseStatus=="parsed" && c.ApplyLinks.Length>0 &&
+            (Invitation.IsMatch(title) || (Programme.IsMatch(title)&&Invitation.IsMatch(string.Join(" ",c.EligibilityEvidence))));
+    }
+    private static IEnumerable<DateEvidence> DeadlineEvidence(Candidate c) =>
+        c.DateEvidence.Where(d=>d.Event=="Application deadline"&&!UnrelatedDeadline.IsMatch(d.Evidence)&&!d.Evidence.Contains("-->"));
+    public static bool IsClosed(Candidate c,DateOnly today)
+    {
+        var dates=DeadlineEvidence(c).Select(d=>DateOnly.TryParseExact(d.Date,"yyyy-MM-dd",System.Globalization.CultureInfo.InvariantCulture,System.Globalization.DateTimeStyles.None,out var value)?value:(DateOnly?)null).ToArray();
+        return c.ExplicitlyClosed || (dates.Length>0 && dates.All(d=>d.HasValue && d.Value<today));
+    }
     private static readonly Regex UnrelatedDeadline=Rx(@"\b(?:withdrawal|fee payment|seat acceptance|departments? to|registration of new students|offer letters?|document verification|payment of fees?|reporting date)\b");
     public static (string? Date,bool Conflict) ResolveDeadline(Candidate c)
     {
-        var evidence=c.DateEvidence.Where(d=>d.Event=="Application deadline"&&!UnrelatedDeadline.IsMatch(d.Evidence)&&!d.Evidence.Contains("-->")).ToArray();
+        var evidence=DeadlineEvidence(c).ToArray();
         var dates=evidence.Where(d=>DateOnly.TryParseExact(d.Date,"yyyy-MM-dd",System.Globalization.CultureInfo.InvariantCulture,System.Globalization.DateTimeStyles.None,out _)).Select(d=>d.Date).Distinct().ToArray();
         var conflict=dates.Length>1||evidence.Any(d=>d.Ambiguous);
         var deadline=!conflict&&dates.Length==1?dates[0]:null;
@@ -54,3 +73,4 @@ public static class AdmissionPolicy
     public static bool IsApplicationEvent(string name) => name is "Application opens" or "Application deadline";
     public static Candidate ApplicationOnly(Candidate c) => c with { DateEvidence = c.DateEvidence.Where(d=>IsApplicationEvent(d.Event)).ToArray() };
 }
+

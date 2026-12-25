@@ -25,6 +25,8 @@ public sealed record Candidate
     public NoticeLink[] ApplyLinks {get;init;} = [];
     public DateTimeOffset CheckedAt {get;init;}
     public bool DeadlineFromOfficialFeed {get;init;}
+    public bool UsedOcr {get;init;}
+    public bool ExplicitlyClosed {get;init;}
     public bool Stale {get;init;}
     public string? ParseError {get;init;}
     public DateTimeOffset? LastAttempt {get;init;}
@@ -43,3 +45,4 @@ public sealed record SourceState
     public int PdfFailures {get;init;}
     public bool PdfReaderAvailable {get;init;}
 }
+
