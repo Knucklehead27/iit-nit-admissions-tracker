@@ -6,7 +6,7 @@ namespace AdmissionsTracker.Controllers;
 [Route("api")]
 public sealed class AdmissionsController(AdmissionsService store,IAdmissionScanner scanner) : ControllerBase
 {
-    [HttpGet("health")] public IActionResult Health() => Ok(new {ok=true,architecture="N-tier",extractionVersion=3,ocrAvailable=scanner.OcrAvailable,service="IIT/NIT Admissions Tracker",backend="ASP.NET Core MVC",frontend="React",refreshIntervalHours=6,refreshRunning=scanner.Running,pdfReaderAvailable=scanner.PdfAvailable,lastChecked=store.LastChecked,candidateCount=store.Candidates().Length});
+    [HttpGet("health")] public IActionResult Health() => Ok(new {ok=true,architecture="N-tier",extractionVersion=3,storage=store.Provider,ocrAvailable=scanner.OcrAvailable,service="IIT/NIT Admissions Tracker",backend="ASP.NET Core MVC",frontend="React",refreshIntervalHours=6,refreshRunning=scanner.Running,pdfReaderAvailable=scanner.PdfAvailable,lastChecked=store.LastChecked,candidateCount=store.Candidates().Length});
     [HttpGet("admissions")] public IActionResult Admissions() => Ok(store.Applications());
     [HttpGet("institutes")] public IActionResult Institutes() => Ok(store.Institutes());
     [HttpGet("candidates")] public IActionResult Candidates() => Ok(store.Applications());
@@ -18,4 +18,3 @@ public sealed class AdmissionsController(AdmissionsService store,IAdmissionScann
         return StatusCode(result.Code,new {message=result.Message});
     }
 }
-
