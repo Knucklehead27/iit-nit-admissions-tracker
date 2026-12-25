@@ -15,9 +15,10 @@ app.Use(async (ctx,next)=>{
     ctx.Response.Headers["X-Content-Type-Options"]="nosniff";
     ctx.Response.Headers["Referrer-Policy"]="strict-origin-when-cross-origin";
     ctx.Response.Headers["Content-Security-Policy"]="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'";
+    if (ctx.Request.Path.StartsWithSegments("/assets"))
+        ctx.Response.Headers["Cache-Control"]="no-store, max-age=0";
     await next();
 });
 app.UseStaticFiles();
 app.MapControllers();
 app.Run();
-
