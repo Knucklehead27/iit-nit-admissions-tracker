@@ -35,7 +35,7 @@ public static class AdmissionPolicy
     {
         if(!IsApplication(c))return false;
         var title=Normalize(c.Title);
-        if(!c.DeadlineFromOfficialFeed && ReferenceOnly.IsMatch(title+" "+Normalize(c.NoticeUrl).Split('/').Last()))return false;
+        if(!c.DeadlineFromOfficialFeed && ReferenceOnly.IsMatch(title+" "+Normalize(c.NoticeUrl).Split('/').Last()) && !DeadlineEvidence(c).Any())return false;
         if(c.DeadlineFromOfficialFeed||DeadlineEvidence(c).Any())return true;
         // An undated download, navigation page or old form alone is not an opening.
         return !c.Stale && c.ParseStatus=="parsed" && c.ApplyLinks.Length>0 &&
@@ -73,4 +73,3 @@ public static class AdmissionPolicy
     public static bool IsApplicationEvent(string name) => name is "Application opens" or "Application deadline";
     public static Candidate ApplicationOnly(Candidate c) => c with { DateEvidence = c.DateEvidence.Where(d=>IsApplicationEvent(d.Event)).ToArray() };
 }
-
