@@ -120,8 +120,7 @@ public sealed class PostgresAdmissionRepository : IAdmissionRepository
             Host = uri.Host,
             Port = uri.IsDefaultPort ? 5432 : uri.Port,
             Database = uri.AbsolutePath.Trim('/'),
-            SslMode = SslMode.Require,
-            TrustServerCertificate = true
+            SslMode = SslMode.Require
         };
         if (!string.IsNullOrEmpty(uri.UserInfo))
         {
