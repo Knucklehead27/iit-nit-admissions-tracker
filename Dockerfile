@@ -1,7 +1,10 @@
 FROM node:22-bookworm-slim AS frontend
 WORKDIR /src/ClientApp
 COPY ClientApp/package*.json ./
-RUN npm ci --no-audit --no-fund
+# Render can reuse a cached COPY layer while a lockfile is being introduced.
+# npm install remains deterministic when package-lock.json is present and also
+# lets the image build recover if that cached layer does not contain the lockfile.
+RUN npm install --no-audit --no-fund
 COPY ClientApp/ ./
 RUN npm run build
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
