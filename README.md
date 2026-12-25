@@ -41,7 +41,7 @@ Create one PostgreSQL database for staging and a separate PostgreSQL database fo
 DATABASE_URL=postgresql://user:password@host:5432/database
 ```
 
-The application creates the `source_states` table and index on startup. The table stores the latest scan result, discovered links and admission candidates as JSONB, so scanner behavior is unchanged while data survives redeploys. Never share the production `DATABASE_URL` with staging. `/api/health` reports `storage: "postgres"` when the service is using the database and `storage: "json"` when running locally without a connection string.
+On first startup, PostgreSQL creates `institute_links` and `source_states`. The application imports any missing links from `data/sources.json) once, then reads the complete institute link catalog from `institute_links`. You can add, disable or correct a link directly in that table without changing the application image. Existing rows are never overwritten by the bootstrap import. Scan snapshots remain in `source_states` as JSONB, so scanner behavior is unchanged while data survives redeploys. Never share the production `DATABASE_URL` with staging. `/api/health` reports `storage: "postgres"` when the service is using the database and `storage: "json"` when running locally without a connection string.
 
 For local development, omit `DATABASE_URL` to use the checked-in JSON snapshot. To test PostgreSQL locally, set `DATABASE_URL` before starting the app.
 
