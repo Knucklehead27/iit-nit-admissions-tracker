@@ -1,7 +1,7 @@
 {
   "iitropar-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:45.4119496+00:00",
+    "lastChecked": "2026-12-25T05:17:20.536649+00:00",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -14,9 +14,9 @@
   },
   "iit-directory": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:44.2016797+00:00",
+    "lastChecked": "2026-12-25T05:17:19.0019058+00:00",
     "hash": "2eb91b30b9d09c8f7e39bb149023cb01120ecb19920f53fa55421acbd911487a",
-    "changed": true,
+    "changed": false,
     "changes": 3,
     "error": null,
     "discoveredLinks": [
@@ -34,9 +34,9 @@
   },
   "nit-directory": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:44.2016787+00:00",
+    "lastChecked": "2026-12-25T05:17:19.0019145+00:00",
     "hash": "c3e737187263ff0b2018c04f2d1f99a434a19d828e46a0847eedef1fdc855130",
-    "changed": true,
+    "changed": false,
     "changes": 2,
     "error": null,
     "discoveredLinks": [
@@ -54,7 +54,7 @@
   },
   "iitropar-cse": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:45.7182392+00:00",
+    "lastChecked": "2026-12-25T05:17:20.769002+00:00",
     "hash": "c68fc5aa0501ad468e5a1dd62e74b67152b2e59c7737ced4c437e87bf52fc948",
     "changed": false,
     "changes": 0,
@@ -67,7 +67,7 @@
   },
   "iitropar-mtech": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:46.6931258+00:00",
+    "lastChecked": "2026-12-25T05:17:21.5375685+00:00",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -80,7 +80,7 @@
   },
   "nit-datahub": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:46.0684736+00:00",
+    "lastChecked": "2026-12-25T05:17:21.2016369+00:00",
     "hash": "ad6fe1a3c0abc9a6469c9d429be2b5137dfb8c17e30c600762bc985870cad754",
     "changed": false,
     "changes": 0,
@@ -93,7 +93,7 @@
   },
   "inst-iit-ropar": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:46.9902784+00:00",
+    "lastChecked": "2026-12-25T05:17:21.7644309+00:00",
     "hash": "f7ad082e59a0c60b7e892c53ec717a364a971ee1622408740ba9d296d847bbc3",
     "changed": false,
     "changes": 0,
@@ -106,7 +106,7 @@
   },
   "inst-iit-bhilai": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:47.2871972+00:00",
+    "lastChecked": "2026-12-25T05:17:21.9917279+00:00",
     "hash": "2051976635a9a3d484908ae0c8ff2222466e9e5e0c642d00df62186cb6de4885",
     "changed": false,
     "changes": 0,
@@ -223,7 +223,7 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-25T05:08:50.0085448+00:00",
+        "checkedAt": "2026-12-25T05:17:24.4025915+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -266,7 +266,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:50.494461+00:00",
+        "checkedAt": "2026-12-25T05:17:24.8426068+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -336,7 +336,7 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-25T05:08:50.9611099+00:00",
+        "checkedAt": "2026-12-25T05:17:25.3458418+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -379,7 +379,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:51.4224805+00:00",
+        "checkedAt": "2026-12-25T05:17:25.7623686+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -394,7 +394,7 @@
   },
   "inst-iit-ism-dhanbad": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:46.0563176+00:00",
+    "lastChecked": "2026-12-25T05:17:21.1027498+00:00",
     "hash": "3205fd03355b13ec8efecafdfb34fb11c5c2ec347999edf9459e858a83c0ce41",
     "changed": false,
     "changes": 1,
@@ -477,7 +477,7 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-25T05:08:49.4544341+00:00",
+        "checkedAt": "2026-12-25T05:17:30.0073008+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -511,7 +511,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:51.361478+00:00",
+        "checkedAt": "2026-12-25T05:17:31.1697081+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -539,7 +539,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:51.3621336+00:00",
+        "checkedAt": "2026-12-25T05:17:31.1706532+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -554,7 +554,7 @@
   },
   "iitbhilai-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:52.3699018+00:00",
+    "lastChecked": "2026-12-25T05:17:26.6148415+00:00",
     "hash": "2211cccd45c25640eb0b6d9dafb4e35b88ac3f0649740fc62e0ab986ef38d4c5",
     "changed": false,
     "changes": 0,
@@ -789,7 +789,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:53.6014185+00:00",
+        "checkedAt": "2026-12-25T05:17:27.7421438+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -804,10 +804,10 @@
   },
   "inst-iit-bhubaneswar": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:47.3571068+00:00",
-    "hash": "bfdd458caf57877438308855075f0ec9d387f04b203a72514123c0055deb44db",
+    "lastChecked": "2026-12-25T05:17:22.3845042+00:00",
+    "hash": "4356da46af8d0dd1c06b4c932f2f857cfe51eff7746e1b33a2f03e30ab2fd4d2",
     "changed": true,
-    "changes": 4,
+    "changes": 5,
     "error": null,
     "discoveredLinks": [
       {
@@ -929,7 +929,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:08:52.8093467+00:00",
+        "checkedAt": "2026-12-25T05:17:27.2582856+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -986,7 +986,7 @@
           "d) Sponsored under \u201CArtificial Intelligence and High"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:54.5669193+00:00",
+        "checkedAt": "2026-12-25T05:17:28.2725825+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -1001,10 +1001,10 @@
   },
   "inst-iit-delhi": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:52.7465691+00:00",
-    "hash": "9af85b69cef55ed2dff959e533b3e032a67d64c006f3604aacd0d72c27c74b17",
+    "lastChecked": "2026-12-25T05:17:28.261418+00:00",
+    "hash": "b0db886c0b4dbdee80d1eaeded60e1bd5137f5cd5b30e86ac5e486208b510ae3",
     "changed": true,
-    "changes": 6,
+    "changes": 7,
     "error": null,
     "discoveredLinks": [
       {
@@ -1154,7 +1154,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:55.7950559+00:00",
+        "checkedAt": "2026-12-25T05:17:30.8851398+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -1182,7 +1182,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:57.9540721+00:00",
+        "checkedAt": "2026-12-25T05:17:32.6683208+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -1221,7 +1221,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:08:58.7837096+00:00",
+        "checkedAt": "2026-12-25T05:17:33.3764165+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -1288,7 +1288,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:00.8863437+00:00",
+        "checkedAt": "2026-12-25T05:17:35.2463187+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -1303,10 +1303,10 @@
   },
   "inst-iit-gandhinagar": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:54.9210347+00:00",
-    "hash": "16433c6034b6c569cb658e2ab93852bfa4a1a77fdad678a42c248fc12ad0b6d4",
+    "lastChecked": "2026-12-25T05:17:36.1991089+00:00",
+    "hash": "d7dca62b5ee02375da141c3fe047dcc231c6109e716ec188541673d8a39a09d7",
     "changed": true,
-    "changes": 4,
+    "changes": 5,
     "error": null,
     "discoveredLinks": [
       {
@@ -1341,7 +1341,7 @@
   },
   "inst-iit-bhu-varanasi": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:44.2016966+00:00",
+    "lastChecked": "2026-12-25T05:17:19.001889+00:00",
     "hash": "6d70e06ae5d83d7e408e68ca40e6bc8fb694d0ac9364b54499fd03ec687d41b7",
     "changed": false,
     "changes": 0,
@@ -1466,7 +1466,7 @@
           "scholarships and part-time for aspiring scholars. The Department has"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:50.9773766+00:00",
+        "checkedAt": "2026-12-25T05:17:25.5175619+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -1480,12 +1480,12 @@
     "pdfReaderAvailable": true
   },
   "inst-iit-bombay": {
-    "status": "unreachable",
-    "lastChecked": "2026-12-25T05:08:52.1068363+00:00",
+    "status": "healthy",
+    "lastChecked": "2026-12-25T05:17:27.0239057+00:00",
     "hash": "1741140503b10cbaec80bbe6553a2d3533f12ef0e36afd20727a4df4d1d80041",
     "changed": false,
     "changes": 1,
-    "error": "The SSL connection could not be established, see inner exception.",
+    "error": null,
     "discoveredLinks": [
       {
         "title": "PhD",
@@ -1579,41 +1579,13 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T19:00:17.084557+00:00",
+        "checkedAt": "2026-12-25T05:17:29.987749+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
-      },
-      {
-        "id": "6fcd761237672202967a80ce",
-        "institution": "IIT Bombay",
-        "sourceName": "IIT Bombay \u2014 official institute website",
-        "sourceUrl": "https://www.iitb.ac.in/",
-        "noticeUrl": "https://acad.iitb.ac.in/sites/default/files/Overall_Vacancy_TA-PHD_approval.pdf",
-        "title": "Vacancy for Spring Semester 2026- 2027",
-        "kind": "PDF",
-        "parseStatus": "link-only",
-        "reviewStatus": "Needs verification",
-        "programmes": [
-          "PhD"
-        ],
-        "modes": [],
-        "departmentEvidence": [],
-        "dateEvidence": [],
-        "gateEvidence": [],
-        "eligibilityEvidence": [],
-        "modeEvidence": [],
-        "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.363526+00:00",
-        "deadlineFromOfficialFeed": false,
-        "usedOcr": false,
-        "explicitlyClosed": false,
-        "stale": true,
-        "parseError": "No readable PDF text or extraction limit",
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "e8b565769f8a9b3426ae2c62",
@@ -1654,13 +1626,13 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.5750545+00:00",
+        "checkedAt": "2026-12-25T05:17:36.2625191+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "78c9fff8cac8c631c2afddc3",
@@ -1687,13 +1659,13 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:19.0206008+00:00",
+        "checkedAt": "2026-12-25T05:17:36.7763095+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "8cd2235a54efd8703fe1369e",
@@ -1715,13 +1687,13 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.5757979+00:00",
+        "checkedAt": "2026-12-25T05:17:36.263077+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "f0ce958d9268b1b807531ced",
@@ -1743,13 +1715,13 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.5760267+00:00",
+        "checkedAt": "2026-12-25T05:17:36.2633161+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "223cc887a48b8de8be6c8c4f",
@@ -1771,13 +1743,13 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.5763042+00:00",
+        "checkedAt": "2026-12-25T05:17:36.2636058+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "5bd69513c06c1f4969650d4f",
@@ -1799,13 +1771,13 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.5765725+00:00",
+        "checkedAt": "2026-12-25T05:17:36.2638987+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "9c346eee24cbdf5504c85cac",
@@ -1827,13 +1799,13 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:18.5768022+00:00",
+        "checkedAt": "2026-12-25T05:17:36.2641489+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "5d45662ec424c8a617648664",
@@ -1880,13 +1852,13 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T19:00:18.8058183+00:00",
+        "checkedAt": "2026-12-25T05:17:36.528776+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       },
       {
         "id": "e92876fe2c8c75edda72ddd3",
@@ -2020,22 +1992,22 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-24T19:00:19.2528579+00:00",
+        "checkedAt": "2026-12-25T05:17:37.0447271+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:08:52.1068363+00:00"
+        "lastAttempt": null
       }
     ],
     "checkedChildren": 6,
-    "pdfFailures": 1,
+    "pdfFailures": 0,
     "pdfReaderAvailable": true
   },
   "iitb-cse-mtech": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:53.0377807+00:00",
+    "lastChecked": "2026-12-25T05:17:37.0529354+00:00",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -2048,10 +2020,10 @@
   },
   "iitgn-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:55.8103538+00:00",
-    "hash": "927ea8b194a13b2c06aa89c429a8bfa761134613fabfecfd7a70d6d6516a62df",
+    "lastChecked": "2026-12-25T05:17:37.1235992+00:00",
+    "hash": "2b1a1b4b64c0363cb52c3b5e19f540c6abd6d89d07ab42e673e86218730bc903",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -2140,7 +2112,7 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-25T05:08:56.5884404+00:00",
+        "checkedAt": "2026-12-25T05:17:37.9624819+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2202,7 +2174,7 @@
           "Regular(RR): Fulltime residential research candidate."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:57.4488293+00:00",
+        "checkedAt": "2026-12-25T05:17:38.8286586+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2249,7 +2221,7 @@
           "considered for full time PhD students for \u00BB Study a diverse range of courses that"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:57.5031865+00:00",
+        "checkedAt": "2026-12-25T05:17:39.6323122+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2305,7 +2277,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:01.4772924+00:00",
+        "checkedAt": "2026-12-25T05:17:44.9050323+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2361,7 +2333,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:01.8629667+00:00",
+        "checkedAt": "2026-12-25T05:17:45.3082214+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2376,7 +2348,7 @@
   },
   "iitb-cse-pg": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:54.3816625+00:00",
+    "lastChecked": "2026-12-25T05:17:38.0639094+00:00",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -2389,7 +2361,7 @@
   },
   "iitb-cse-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:54.6511066+00:00",
+    "lastChecked": "2026-12-25T05:17:38.2714209+00:00",
     "hash": "0af0218b780bb87831ab89a60d1831c716ec55416a495aafb895728cf41e65dd",
     "changed": false,
     "changes": 0,
@@ -2402,9 +2374,9 @@
   },
   "inst-iit-hyderabad": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:02.4541079+00:00",
+    "lastChecked": "2026-12-25T05:17:50.8066311+00:00",
     "hash": "f3a2fc6d546e5720fd22d084ec45f9ed72c163841431a3f8f40238e63a991c58",
-    "changed": true,
+    "changed": false,
     "changes": 1,
     "error": null,
     "discoveredLinks": [
@@ -2490,7 +2462,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:04.1711545+00:00",
+        "checkedAt": "2026-12-25T05:17:52.3548099+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2527,7 +2499,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:05.2375176+00:00",
+        "checkedAt": "2026-12-25T05:17:53.3076146+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2542,7 +2514,7 @@
   },
   "inst-iit-dharwad": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:54.1734088+00:00",
+    "lastChecked": "2026-12-25T05:17:29.4269448+00:00",
     "hash": "5b844ef0d443f16bc1e5d68931fe2f3a8b588b75477f5b9ea079837b7cb8580d",
     "changed": false,
     "changes": 0,
@@ -2799,7 +2771,7 @@
           "Part Time Ph.D"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:00.7554346+00:00",
+        "checkedAt": "2026-12-25T05:17:58.8351138+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2857,7 +2829,7 @@
           "5.\u200B The M.Tech[R] registration of an external candidate would be reviewed at the end of"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:01.8666837+00:00",
+        "checkedAt": "2026-12-25T05:18:00.9341336+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2904,7 +2876,7 @@
           "Part Time Ph.D"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:02.4499523+00:00",
+        "checkedAt": "2026-12-25T05:18:01.4686224+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -2969,7 +2941,7 @@
         "explicitlyClosed": false,
         "stale": true,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:08:54.1734088+00:00"
+        "lastAttempt": "2026-12-25T05:17:29.4269448+00:00"
       }
     ],
     "checkedChildren": 7,
@@ -2978,7 +2950,7 @@
   },
   "iith-cse-phd": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:05.5343852+00:00",
+    "lastChecked": "2026-12-25T05:17:53.5747011+00:00",
     "hash": "460801fc9dcb7cbd14c01d79dfc20ce4e8b6c10cdb73aab1fabe2db50efd160f",
     "changed": false,
     "changes": 0,
@@ -3130,7 +3102,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:06.9127535+00:00",
+        "checkedAt": "2026-12-25T05:17:54.8547401+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3158,7 +3130,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:07.1930083+00:00",
+        "checkedAt": "2026-12-25T05:17:55.1143966+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3204,7 +3176,7 @@
           "The following sponsored research projects are included in this special round:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:09.8554731+00:00",
+        "checkedAt": "2026-12-25T05:17:57.5388588+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3261,7 +3233,7 @@
           "For M.Tech (RA), M.Tech (Self-Sponsored), and M.Tech (Govt./Industry-Sponsored) programs, the information related to the written test and interview is important."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:10.4432155+00:00",
+        "checkedAt": "2026-12-25T05:17:58.0791483+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3317,7 +3289,7 @@
           "a.\u200B Project Sponsored (GATE qualification necessary)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:10.7657943+00:00",
+        "checkedAt": "2026-12-25T05:17:58.3729658+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3373,7 +3345,7 @@
           "\u25CF\u200B Students admitted under the MoE-sponsored mode into any of the above"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:11.0768166+00:00",
+        "checkedAt": "2026-12-25T05:17:58.6662668+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3431,7 +3403,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:11.3756824+00:00",
+        "checkedAt": "2026-12-25T05:17:58.9457954+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3446,7 +3418,7 @@
   },
   "inst-iit-indore": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:07.8650196+00:00",
+    "lastChecked": "2026-12-25T05:17:54.0698761+00:00",
     "hash": "fc28dbf555fa10ee73f2262eb2c689cd5c127a3428d406f3f52b0634d1b37194",
     "changed": false,
     "changes": 0,
@@ -3568,7 +3540,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:09.8261708+00:00",
+        "checkedAt": "2026-12-25T05:17:56.7381092+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3583,7 +3555,7 @@
   },
   "inst-iit-jammu": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:10.3916282+00:00",
+    "lastChecked": "2026-12-25T05:17:57.2574422+00:00",
     "hash": "651b5d17533ce568f6c8451d4b2c3004c7cc5251c16f71ac25ceb81b7e136516",
     "changed": false,
     "changes": 1,
@@ -3596,10 +3568,10 @@
   },
   "inst-iit-guwahati": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:01.9115456+00:00",
-    "hash": "407c52114341a57b84051b7f0d2552fae73d9c91233a77e46f0ba128657c344d",
+    "lastChecked": "2026-12-25T05:17:46.1564753+00:00",
+    "hash": "d02eec1e83340eadd47beb06a3562fbf4f68a257f8a418faa2e053a74a204232",
     "changed": true,
-    "changes": 5,
+    "changes": 6,
     "error": null,
     "discoveredLinks": [
       {
@@ -3685,7 +3657,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:06.0848646+00:00",
+        "checkedAt": "2026-12-25T05:17:49.8674116+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3736,7 +3708,7 @@
           "3. The criterion stated in (2) may be relaxed in case of sponsored candidates."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:07.0113827+00:00",
+        "checkedAt": "2026-12-25T05:17:50.7342853+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3794,7 +3766,7 @@
           "**All the seats will be offered under Employed Part-Time Category"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:07.652482+00:00",
+        "checkedAt": "2026-12-25T05:17:51.3392205+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -3837,7 +3809,7 @@
         "explicitlyClosed": false,
         "stale": true,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:09:01.9115456+00:00"
+        "lastAttempt": "2026-12-25T05:17:46.1564753+00:00"
       }
     ],
     "checkedChildren": 3,
@@ -3846,7 +3818,7 @@
   },
   "iitg-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:07.6549559+00:00",
+    "lastChecked": "2026-12-25T05:17:51.3427761+00:00",
     "hash": "ef1a41f7ebc3355226b73924ae5fcbbf9388f362bd41de4159ed7b0c94cb4efb",
     "changed": false,
     "changes": 0,
@@ -3991,7 +3963,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:07.9865701+00:00",
+        "checkedAt": "2026-12-25T05:17:51.6233556+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4049,7 +4021,7 @@
           "**All the seats will be offered under Employed Part-Time Category"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:08.6219542+00:00",
+        "checkedAt": "2026-12-25T05:17:52.2228017+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4090,7 +4062,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:08.9306791+00:00",
+        "checkedAt": "2026-12-25T05:17:52.5122576+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4141,7 +4113,7 @@
           "3. The criterion stated in (2) may be relaxed in case of sponsored candidates."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:09.2558475+00:00",
+        "checkedAt": "2026-12-25T05:17:52.8254717+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4178,7 +4150,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:09.6228935+00:00",
+        "checkedAt": "2026-12-25T05:17:53.184857+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4242,7 +4214,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:09.9389118+00:00",
+        "checkedAt": "2026-12-25T05:17:53.4822601+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4297,7 +4269,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:10.2539964+00:00",
+        "checkedAt": "2026-12-25T05:17:53.7778259+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4338,7 +4310,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:10.5630166+00:00",
+        "checkedAt": "2026-12-25T05:17:54.0669154+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4353,7 +4325,7 @@
   },
   "inst-iit-kharagpur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-25T05:09:11.5311836+00:00",
+    "lastChecked": "2026-12-25T05:18:01.4728449+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -4366,10 +4338,10 @@
   },
   "inst-iit-kanpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:11.3779893+00:00",
-    "hash": "ec64a98f0e326b60e96f0ec3e9e0ec5f34367820002704f7e5246d17cd2262a9",
+    "lastChecked": "2026-12-25T05:17:58.9501183+00:00",
+    "hash": "df97be2161225c3d0a4b39025755f6eea9a8cf903b763c92b21c8e6689d880f4",
     "changed": true,
-    "changes": 5,
+    "changes": 6,
     "error": null,
     "discoveredLinks": [
       {
@@ -4497,7 +4469,7 @@
           "Sponsored Ph.D. Program Opportunity for Students from Ladakh at IIT"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:17.4514708+00:00",
+        "checkedAt": "2026-12-25T05:18:04.0463695+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4574,7 +4546,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:17.7301324+00:00",
+        "checkedAt": "2026-12-25T05:18:04.2968278+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4621,7 +4593,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:26.5312339+00:00",
+        "checkedAt": "2026-12-25T05:18:12.7197273+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4636,9 +4608,9 @@
   },
   "inst-iit-jodhpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:10.56515+00:00",
+    "lastChecked": "2026-12-25T05:17:58.1857207+00:00",
     "hash": "fb3310dd3e4bb00c75260a4f9e1dcccfdb3ca9e02aad9553232d6c3e3f07034d",
-    "changed": true,
+    "changed": false,
     "changes": 2,
     "error": null,
     "discoveredLinks": [
@@ -4724,7 +4696,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:18.9706692+00:00",
+        "checkedAt": "2026-12-25T05:18:27.9012275+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4739,10 +4711,10 @@
   },
   "inst-iit-madras": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:12.4053467+00:00",
-    "hash": "8442da7eb8e6c3a14c39711c3846681f3ae06d63185901f9b45514ebfd546493",
+    "lastChecked": "2026-12-25T05:18:02.3738056+00:00",
+    "hash": "0ecd4174d7ff20c5681bb1e5edba8d60723697c64aa7700c5f05984aa8a2a254",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -4840,7 +4812,7 @@
           "To \uF0B7 M.Tech Sponsored and QIP, All Dept."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:15.5986548+00:00",
+        "checkedAt": "2026-12-25T05:18:05.1194315+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -4855,10 +4827,10 @@
   },
   "iitm-cse-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:15.8935476+00:00",
-    "hash": "7b5ec78e3ce04cd084eed4713e65b0b8b01e9452555913b2c45e27bbeb86b3d3",
+    "lastChecked": "2026-12-25T05:18:05.3852883+00:00",
+    "hash": "7912a590e2c0e54452ad9c00e3058bda187e7c26ceedd1a337296cfe24c27f15",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -4923,10 +4895,10 @@
   },
   "inst-iit-goa": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:55.8103875+00:00",
-    "hash": "4b75e4107bdaa129e4c38fa0035e371556d09b2d39206c1cb69a60c9968a6006",
+    "lastChecked": "2026-12-25T05:17:38.4828377+00:00",
+    "hash": "3b056598cee21d6effb3bdc399b00261adc32148b0c51d280c952be08398ff34",
     "changed": true,
-    "changes": 4,
+    "changes": 5,
     "error": null,
     "discoveredLinks": [
       {
@@ -5042,7 +5014,7 @@
             "score": 8
           }
         ],
-        "checkedAt": "2026-12-25T05:09:01.8089308+00:00",
+        "checkedAt": "2026-12-25T05:17:42.7246614+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5122,7 +5094,7 @@
           "a.\u200B Full-time PhD program"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:02.7389726+00:00",
+        "checkedAt": "2026-12-25T05:17:44.8833331+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5190,7 +5162,7 @@
           "Part Time:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:03.0689544+00:00",
+        "checkedAt": "2026-12-25T05:17:46.89657+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5234,7 +5206,7 @@
             "score": 8
           }
         ],
-        "checkedAt": "2026-12-25T05:09:05.5271629+00:00",
+        "checkedAt": "2026-12-25T05:17:48.6240199+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5280,7 +5252,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:05.8434481+00:00",
+        "checkedAt": "2026-12-25T05:17:48.8625436+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5320,7 +5292,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:06.1597493+00:00",
+        "checkedAt": "2026-12-25T05:17:49.0997228+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5348,7 +5320,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:06.1600164+00:00",
+        "checkedAt": "2026-12-25T05:17:49.1000652+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5376,7 +5348,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:06.1602263+00:00",
+        "checkedAt": "2026-12-25T05:17:49.1003071+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5417,7 +5389,7 @@
             "score": 8
           }
         ],
-        "checkedAt": "2026-12-25T05:09:07.862299+00:00",
+        "checkedAt": "2026-12-25T05:17:50.8022817+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5445,7 +5417,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:07.8625559+00:00",
+        "checkedAt": "2026-12-25T05:17:50.8025491+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5473,7 +5445,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:07.8628061+00:00",
+        "checkedAt": "2026-12-25T05:17:50.8028128+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5488,10 +5460,10 @@
   },
   "inst-iit-palakkad": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:22.6175677+00:00",
-    "hash": "0154bcd28c43037392a4f76c41b2b3ae9c7b704347161c574997e68a579dfed0",
+    "lastChecked": "2026-12-25T05:18:11.2513072+00:00",
+    "hash": "0fbe3f2ac276d926cc928955196ce01b18df257585efbc27544d1248d404b1a7",
     "changed": true,
-    "changes": 6,
+    "changes": 7,
     "error": null,
     "discoveredLinks": [
       {
@@ -5580,7 +5552,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:25.7304168+00:00",
+        "checkedAt": "2026-12-25T05:18:13.9576007+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5637,7 +5609,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:27.3808295+00:00",
+        "checkedAt": "2026-12-25T05:18:17.3394594+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5652,7 +5624,7 @@
   },
   "inst-iit-patna": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:27.3825879+00:00",
+    "lastChecked": "2026-12-25T05:18:17.3421506+00:00",
     "hash": "0c09c409a32b66f4d7195804d021e967ea1bc21df1d1994056a7137a18d929dd",
     "changed": false,
     "changes": 1,
@@ -5678,7 +5650,7 @@
   },
   "inst-iit-roorkee": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:28.9104059+00:00",
+    "lastChecked": "2026-12-25T05:18:20.1147106+00:00",
     "hash": "2cf009c58244e7f2a55061baba7ca782ac7f721b664e3331ef3d490e24d0b790",
     "changed": false,
     "changes": 1,
@@ -5761,7 +5733,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:32.1734901+00:00",
+        "checkedAt": "2026-12-25T05:18:23.0056842+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -5776,7 +5748,7 @@
   },
   "inst-dr-b-r-ambedkar-nit-jalandhar": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:30.3130258+00:00",
+    "lastChecked": "2026-12-25T05:18:30.6010331+00:00",
     "hash": "fb01f7188e8380fc3edfb8aa0493cad73667c0b5b6bb6ed8de8116266777032f",
     "changed": false,
     "changes": 0,
@@ -5808,10 +5780,10 @@
   },
   "inst-manit-bhopal": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:32.1753215+00:00",
-    "hash": "b5c95c982370ca716197263892f110b798807445a261e816361c7b5331f227d0",
+    "lastChecked": "2026-12-25T05:18:30.7310425+00:00",
+    "hash": "00331a72b05ed8e0f79ec42fb20e666c3596d73bc9d7197b1a65fab7a2280043",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -6067,7 +6039,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:42.1213529+00:00",
+        "checkedAt": "2026-12-25T05:18:41.0273713+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -6098,7 +6070,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:42.6374153+00:00",
+        "checkedAt": "2026-12-25T05:18:41.4793789+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6177,7 +6149,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:44.9850872+00:00",
+        "checkedAt": "2026-12-25T05:18:43.8009153+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6244,7 +6216,7 @@
           "A) Full Time (FT)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:46.8280134+00:00",
+        "checkedAt": "2026-12-25T05:18:45.9405844+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -6321,7 +6293,7 @@
           "any other academic program in India or abroad and shall not be a full-time or"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6376226+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8797322+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6362,7 +6334,7 @@
         "explicitlyClosed": false,
         "stale": true,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:09:32.1753215+00:00"
+        "lastAttempt": "2026-12-25T05:18:30.7310425+00:00"
       },
       {
         "id": "36aa9a44d6287110791b3675",
@@ -6384,7 +6356,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6381043+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8802536+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6412,7 +6384,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6383854+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8805582+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6440,7 +6412,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6386791+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8808769+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6468,7 +6440,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6389559+00:00",
+        "checkedAt": "2026-12-25T05:18:46.881167+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6496,7 +6468,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6392485+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8814748+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6524,7 +6496,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6395026+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8817498+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6552,7 +6524,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:47.6397548+00:00",
+        "checkedAt": "2026-12-25T05:18:46.8820272+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6566,12 +6538,12 @@
     "pdfReaderAvailable": true
   },
   "inst-iit-tirupati": {
-    "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:29.2624842+00:00",
+    "status": "unreachable",
+    "lastChecked": "2026-12-25T05:18:23.0081957+00:00",
     "hash": "49f668cca6e7d963bf6fff5d6ca35c5de959782123cadd538243988e67462340",
     "changed": false,
     "changes": 0,
-    "error": null,
+    "error": "A task was canceled.",
     "discoveredLinks": [],
     "candidates": [],
     "checkedChildren": 0,
@@ -6580,7 +6552,7 @@
   },
   "inst-iit-mandi": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:17.9697689+00:00",
+    "lastChecked": "2026-12-25T05:18:07.2358626+00:00",
     "hash": "5ed81dde6858f74a3977449ccdb4d7f2f74445eed9a248ccacacf2c0a0807b40",
     "changed": false,
     "changes": 0,
@@ -6711,7 +6683,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:38.1391432+00:00",
+        "checkedAt": "2026-12-25T05:18:27.3685353+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6740,12 +6712,12 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:56.1402489+00:00",
+        "checkedAt": "2026-12-25T05:18:45.3698304+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
         "stale": false,
-        "parseError": "The request was canceled due to the configured HttpClient.Timeout of 18 seconds elapsing.",
+        "parseError": "A task was canceled.",
         "lastAttempt": null
       },
       {
@@ -6768,7 +6740,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:14.1401749+00:00",
+        "checkedAt": "2026-12-25T05:19:03.370048+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -6783,10 +6755,10 @@
   },
   "inst-mnit-jaipur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:32.5179767+00:00",
-    "hash": "df7c6b739c2a0b845e558d348898ddb1de3d1d8cc02bb6fafbe6d2344b93db11",
+    "lastChecked": "2026-12-25T05:18:32.7456447+00:00",
+    "hash": "71b917061c1e9e733f6d6902ebe52656b2546697378ba832feba14d2108befc8",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -6833,7 +6805,7 @@
   },
   "inst-nit-andhra-pradesh": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:40.922617+00:00",
+    "lastChecked": "2026-12-25T05:18:41.0107212+00:00",
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "changed": false,
     "changes": 0,
@@ -6846,7 +6818,7 @@
   },
   "inst-mnnit-allahabad": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:34.2607043+00:00",
+    "lastChecked": "2026-12-25T05:18:34.6183357+00:00",
     "hash": "f5858b5a0ca4c156d3673eb8a77dbee50d89549af04d63ca962acaa750f0f72a",
     "changed": false,
     "changes": 0,
@@ -6973,12 +6945,12 @@
     "pdfReaderAvailable": true
   },
   "iitk-cse-admissions": {
-    "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:26.5333147+00:00",
+    "status": "unreachable",
+    "lastChecked": "2026-12-25T05:18:12.7274553+00:00",
     "hash": "ce27a0050a3681e488a1f13be5d4bb99cb363072a24234b236380bbb9ccbdae5",
     "changed": false,
     "changes": 0,
-    "error": null,
+    "error": "A task was canceled.",
     "discoveredLinks": [
       {
         "title": "PhD",
@@ -7080,9 +7052,9 @@
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": false,
+        "stale": true,
         "parseError": null,
-        "lastAttempt": null
+        "lastAttempt": "2026-12-25T05:18:12.7274553+00:00"
       },
       {
         "id": "1cfd142f43bbd9f2f6038171",
@@ -7127,9 +7099,9 @@
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": false,
+        "stale": true,
         "parseError": null,
-        "lastAttempt": null
+        "lastAttempt": "2026-12-25T05:18:12.7274553+00:00"
       },
       {
         "id": "9d189f9b6f35ed5713d9d4d2",
@@ -7179,9 +7151,9 @@
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": false,
+        "stale": true,
         "parseError": null,
-        "lastAttempt": null
+        "lastAttempt": "2026-12-25T05:18:12.7274553+00:00"
       }
     ],
     "checkedChildren": 5,
@@ -7190,7 +7162,7 @@
   },
   "inst-nit-delhi": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:44.7343734+00:00",
+    "lastChecked": "2026-12-25T05:18:44.6553884+00:00",
     "hash": "5439206b3d58e32c2b2dda0b5888ddcf76110c8aa47c560261ac1fce3a0c82e7",
     "changed": false,
     "changes": 0,
@@ -7270,10 +7242,10 @@
   },
   "inst-nit-agartala": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:36.8897843+00:00",
-    "hash": "a20f8a3f5d39dcbedb1f5a665876e16098bef441b48f66ccd61a17107e010187",
+    "lastChecked": "2026-12-25T05:18:39.5353573+00:00",
+    "hash": "c3de772eb4c464bc00cf56ab00b7d4668f4cc72c52ebccc40fea6d2651f198af",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -7470,7 +7442,7 @@
           "visionally for admission in M.Tech programme for 2026-27 academic session under sponsored category."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:40.6933808+00:00",
+        "checkedAt": "2026-12-25T05:18:43.5261248+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7498,7 +7470,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:41.103008+00:00",
+        "checkedAt": "2026-12-25T05:18:43.9348086+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7526,7 +7498,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:41.5124017+00:00",
+        "checkedAt": "2026-12-25T05:18:44.3437136+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7541,10 +7513,10 @@
   },
   "inst-nit-arunachal-pradesh": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:41.5155785+00:00",
-    "hash": "525df5e63163f335ec50cd21018176683e672470697b25d074ce566c9ca3293f",
+    "lastChecked": "2026-12-25T05:18:41.9485259+00:00",
+    "hash": "21c648cbccf1b9a1d2b39c4abf7642e23373edf043d19624b32a0420fc666e93",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -7605,7 +7577,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:44.2297625+00:00",
+        "checkedAt": "2026-12-25T05:18:44.2117735+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7675,7 +7647,7 @@
           ") Biomedical engineering, phytochemistry, drug Biotechnology or relevant field *Part Time"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:44.3432658+00:00",
+        "checkedAt": "2026-12-25T05:18:44.3132097+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7690,7 +7662,7 @@
   },
   "inst-nit-calicut": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:41.922386+00:00",
+    "lastChecked": "2026-12-25T05:18:44.3483772+00:00",
     "hash": "48f8f943d504ed8a3442745274f413883dd8bfb75552f0ca93fc2b6a2574ed0b",
     "changed": false,
     "changes": 0,
@@ -7782,7 +7754,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:43.6989783+00:00",
+        "checkedAt": "2026-12-25T05:18:45.9517804+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7818,7 +7790,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:44.4936224+00:00",
+        "checkedAt": "2026-12-25T05:18:46.6162606+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7875,7 +7847,7 @@
           "Scheme VI: External (Part-time) Registration to Direct PhD programme for candidates working in"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:45.3707426+00:00",
+        "checkedAt": "2026-12-25T05:18:47.164025+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -7890,7 +7862,7 @@
   },
   "inst-nit-jamshedpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:50.7659091+00:00",
+    "lastChecked": "2026-12-25T05:18:50.193595+00:00",
     "hash": "520279d4fa4a0405f0784d1de0e0941062a8efe4bced1e68ca2984574da2014a",
     "changed": false,
     "changes": 0,
@@ -7903,9 +7875,9 @@
   },
   "inst-nit-durgapur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:45.3724976+00:00",
+    "lastChecked": "2026-12-25T05:18:45.7482997+00:00",
     "hash": "cfdd7bc63cab9a1f1b605013e404da180b3f69397dbdcb5a5862efdaa03015c3",
-    "changed": true,
+    "changed": false,
     "changes": 1,
     "error": null,
     "discoveredLinks": [
@@ -8023,7 +7995,7 @@
           "For part time PhD Candidate:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:48.3966699+00:00",
+        "checkedAt": "2026-12-25T05:18:48.7496413+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8078,7 +8050,7 @@
           "\uF0B7 Category-C: Regular Research Scholar working in Externally Funded Sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:50.7896845+00:00",
+        "checkedAt": "2026-12-25T05:18:51.4364963+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -8133,7 +8105,7 @@
           "\uF0B7 Category-C: Regular Research Scholar working in Externally Funded Sponsored"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:53.1737017+00:00",
+        "checkedAt": "2026-12-25T05:18:54.364595+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -8187,7 +8159,7 @@
           "For part time PhD Candidate:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:53.7432169+00:00",
+        "checkedAt": "2026-12-25T05:18:55.2691472+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8243,7 +8215,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:54.3042856+00:00",
+        "checkedAt": "2026-12-25T05:18:55.8961766+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8258,7 +8230,7 @@
   },
   "inst-nit-goa": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:46.0836112+00:00",
+    "lastChecked": "2026-12-25T05:18:46.8853723+00:00",
     "hash": "0ed7013e93bc84f5773edc51c63d6391edea58d25226c0d066cf9c71a0ce43e2",
     "changed": false,
     "changes": 1,
@@ -8479,7 +8451,7 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-25T05:09:48.0123617+00:00",
+        "checkedAt": "2026-12-25T05:18:48.6967174+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8563,7 +8535,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:09:51.7569528+00:00",
+        "checkedAt": "2026-12-25T05:18:54.9284084+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8619,9 +8591,9 @@
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": false,
-        "parseError": null,
-        "lastAttempt": null
+        "stale": true,
+        "parseError": "The operation was canceled.",
+        "lastAttempt": "2026-12-25T05:18:46.8853723+00:00"
       },
       {
         "id": "a11570b9692fd94981047511",
@@ -8660,7 +8632,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:53.9985894+00:00",
+        "checkedAt": "2026-12-25T05:19:15.3500408+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8705,7 +8677,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:54.6680746+00:00",
+        "checkedAt": "2026-12-25T05:19:15.9363878+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -8720,7 +8692,7 @@
   },
   "inst-nit-manipur": {
     "status": "unreachable",
-    "lastChecked": "2026-12-25T05:09:54.6696963+00:00",
+    "lastChecked": "2026-12-25T05:18:59.5566219+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -8733,10 +8705,10 @@
   },
   "inst-nit-hamirpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:47.6418804+00:00",
-    "hash": "1b3b8323eb9117b36941b12a95c68d515aab64f2363f4f6b79c0154c348a901b",
+    "lastChecked": "2026-12-25T05:18:47.1666437+00:00",
+    "hash": "1802485d5267c443f1d8c70e99b53bb62986bc2ffafb14839c76045e43b54b7f",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -8806,12 +8778,12 @@
     "pdfReaderAvailable": true
   },
   "inst-nit-meghalaya": {
-    "status": "unreachable",
-    "lastChecked": "2026-12-25T05:09:54.969696+00:00",
-    "hash": "ca1b5ebf6b3b824ada5da1cb7c1c35af5c14309e9794c009dc7851aaf9d24c4b",
-    "changed": false,
-    "changes": 5,
-    "error": "Response status code does not indicate success: 403 (Forbidden).",
+    "status": "healthy",
+    "lastChecked": "2026-12-25T05:19:00.431487+00:00",
+    "hash": "bf68aff9cdbb9ceb6f03606ff3dd625ffee74ae8f225e7eb1da8ae55bb2d24de",
+    "changed": true,
+    "changes": 6,
+    "error": null,
     "discoveredLinks": [
       {
         "title": "Admission to Ph. D. Programme Full-Time and Sponsored (Part-Time) Ph.D Programme Spring 2027",
@@ -8934,13 +8906,13 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-24T19:01:30.9392053+00:00",
+        "checkedAt": "2026-12-25T05:19:01.8011676+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:09:54.969696+00:00"
+        "lastAttempt": null
       },
       {
         "id": "f32caa2b0e87052fbe588846",
@@ -8978,13 +8950,13 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-24T19:01:31.2740742+00:00",
+        "checkedAt": "2026-12-25T05:19:02.1485932+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
-        "stale": true,
+        "stale": false,
         "parseError": null,
-        "lastAttempt": "2026-12-25T05:09:54.969696+00:00"
+        "lastAttempt": null
       }
     ],
     "checkedChildren": 2,
@@ -8993,7 +8965,7 @@
   },
   "inst-nit-nagaland": {
     "status": "unreachable",
-    "lastChecked": "2026-12-25T05:09:58.8196894+00:00",
+    "lastChecked": "2026-12-25T05:19:15.9396672+00:00",
     "hash": null,
     "changed": false,
     "changes": 0,
@@ -9006,10 +8978,10 @@
   },
   "inst-nit-karnataka-surathkal": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:51.8490951+00:00",
-    "hash": "d2807b5ce27f15cae4bc247360fba00967da38340d9ab60899606166c69fc5b8",
+    "lastChecked": "2026-12-25T05:18:53.3902271+00:00",
+    "hash": "305e724c8472545719831ad0a0e40c63fccbde051d82b8f4cf001f4576194bd5",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -9253,7 +9225,7 @@
           "portal for the candidates selected for M.Tech (Res), M.Tech (Sponsored) and Ph.D for"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:56.2940693+00:00",
+        "checkedAt": "2026-12-25T05:18:57.2681895+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9317,7 +9289,7 @@
           "Sponsored Research"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:57.3782437+00:00",
+        "checkedAt": "2026-12-25T05:18:58.2668695+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9376,7 +9348,7 @@
           "(Sponsored) and Ph.D. applications is extended till August 21, 2020."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:57.7100807+00:00",
+        "checkedAt": "2026-12-25T05:18:58.5565177+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9425,7 +9397,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:09:58.2987084+00:00",
+        "checkedAt": "2026-12-25T05:18:59.0415104+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9499,7 +9471,7 @@
           "Sponsored Research"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:58.8177181+00:00",
+        "checkedAt": "2026-12-25T05:18:59.5528255+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9514,7 +9486,7 @@
   },
   "inst-nit-patna": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:59.4009579+00:00",
+    "lastChecked": "2026-12-25T05:19:16.6029395+00:00",
     "hash": "f03a90feec45838737ad052d39b756b75b98a0fe23bc900a61b62a5cc3b7998e",
     "changed": false,
     "changes": 0,
@@ -9540,7 +9512,7 @@
   },
   "inst-nit-puducherry": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:00.4013733+00:00",
+    "lastChecked": "2026-12-25T05:19:17.5750812+00:00",
     "hash": "8be155b4f2080dcb84f6b6334d5bbb8aa1d3faa66af7aac35e00f71acf97fd8a",
     "changed": false,
     "changes": 1,
@@ -9553,7 +9525,7 @@
   },
   "inst-nit-raipur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:01.255186+00:00",
+    "lastChecked": "2026-12-25T05:19:18.3135685+00:00",
     "hash": "ea78d7fd2182b3f6d60d66ead499d56fb0f3e4380a1137cef500e4e8ba0a7657",
     "changed": false,
     "changes": 1,
@@ -9591,10 +9563,10 @@
   },
   "inst-nit-mizoram": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:55.545196+00:00",
-    "hash": "831232ff7e20c5c341437ccc00f575b4252a1179db6a7f80ee0cd60dbd433b50",
+    "lastChecked": "2026-12-25T05:19:02.1513401+00:00",
+    "hash": "02e42ddbc1af146d51e62221c88bde8176f2add459dd1056cb8ee4fe0aa25012",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -9685,7 +9657,7 @@
           "Applications are invited for admission into different M. Tech. (full-time) postgraduate programmes at National Institute of Technology Mizoram through CCMT 2026 ."
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:58.9398625+00:00",
+        "checkedAt": "2026-12-25T05:19:05.074037+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9728,7 +9700,7 @@
           "Admission into M.Tech Programme 2026-27 (Full-Time and Part-time) (1)"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:09:59.5434919+00:00",
+        "checkedAt": "2026-12-25T05:19:05.6573764+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9824,7 +9796,7 @@
             "score": 11
           }
         ],
-        "checkedAt": "2026-12-25T05:10:00.4150113+00:00",
+        "checkedAt": "2026-12-25T05:19:06.4643296+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9854,7 +9826,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:01.0043792+00:00",
+        "checkedAt": "2026-12-25T05:19:07.0211379+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9913,7 +9885,7 @@
           "7 Engineering (EE) | Sponsored, External | sources Integration and Control, Power"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:10.3617653+00:00",
+        "checkedAt": "2026-12-25T05:19:18.6100268+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -9941,7 +9913,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:10.3755851+00:00",
+        "checkedAt": "2026-12-25T05:19:19.1940879+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -9956,10 +9928,10 @@
   },
   "inst-nit-rourkela": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:02.9302175+00:00",
-    "hash": "6fac62e354648ca2f379eebfb9d46990caeca21e7703b6fa5adf9f068c649f3f",
+    "lastChecked": "2026-12-25T05:19:19.7947029+00:00",
+    "hash": "762e0646dcf015edc98a5b4f560ddb7ae49db12cc877412344511e875b2b1216",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -10024,10 +9996,10 @@
   },
   "nitr-phd-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:04.6987496+00:00",
-    "hash": "6ffb8b862032fd22d67f42a719e92b9f8bb838f22cee6d2c2d58ab05929190ff",
+    "lastChecked": "2026-12-25T05:19:21.7384921+00:00",
+    "hash": "21ea81c6f97c070379ea5f5f6a1967c5598244b443a1124f391d61729f5c2e10",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -10062,10 +10034,10 @@
   },
   "nitr-mtech-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:05.142217+00:00",
-    "hash": "54c4d2e72a87e4c521714cd8ef8fc2c5f2adac614f345e4f636a2dc31b5958a6",
+    "lastChecked": "2026-12-25T05:19:22.0665843+00:00",
+    "hash": "fed065f1f866c24997163d86183c014a07520fd0abcf12dd84de1489d86ef86f",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -10100,9 +10072,9 @@
   },
   "inst-nit-sikkim": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:05.7476403+00:00",
+    "lastChecked": "2026-12-25T05:19:20.251408+00:00",
     "hash": "4d017c2811c87c2d862ce79e5d7c2dbf1cf1e0e522c45fbd8c71c72f1902e668",
-    "changed": true,
+    "changed": false,
     "changes": 2,
     "error": null,
     "discoveredLinks": [
@@ -10174,7 +10146,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:07.2971322+00:00",
+        "checkedAt": "2026-12-25T05:19:21.7972976+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10223,7 +10195,7 @@
             "score": 14
           }
         ],
-        "checkedAt": "2026-12-25T05:10:07.6566029+00:00",
+        "checkedAt": "2026-12-25T05:19:22.1044105+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10238,10 +10210,10 @@
   },
   "inst-nit-silchar": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:09.0541288+00:00",
-    "hash": "9b8a58abff0d08fb1a804bf724183c413d2c8776c37f4fdd06e08f508eee043e",
-    "changed": false,
-    "changes": 3,
+    "lastChecked": "2026-12-25T05:19:21.3755276+00:00",
+    "hash": "0643d66ff68186652201c4fa7408dff5d9202097209d6484b34954952b4e4c89",
+    "changed": true,
+    "changes": 4,
     "error": null,
     "discoveredLinks": [
       {
@@ -10485,7 +10457,7 @@
           "Sponsored Category) it is hereby notified that the list of shortlisted candidates for the Written"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:12.304161+00:00",
+        "checkedAt": "2026-12-25T05:19:24.8357225+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -10531,7 +10503,7 @@
           "The list of selected candidates under self-sponsored/sponsored M.Tech are given below:-"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:20.4894136+00:00",
+        "checkedAt": "2026-12-25T05:19:39.2289456+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -10559,7 +10531,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:21.2030847+00:00",
+        "checkedAt": "2026-12-25T05:19:40.3993591+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10625,7 +10597,7 @@
           "V) Project Staff \u2013This category refers to the candidates who work on sponsored projects in the Institute. A No"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:22.4699476+00:00",
+        "checkedAt": "2026-12-25T05:19:41.4453007+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10659,7 +10631,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:22.792177+00:00",
+        "checkedAt": "2026-12-25T05:19:41.8029214+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10691,7 +10663,7 @@
           "PhD Admission Under Visvesvaraya PhD Scheme for Electronics and IT: Phase II (Sponsored by MeitY, Government of India): Click Here"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:23.0947507+00:00",
+        "checkedAt": "2026-12-25T05:19:42.135897+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10758,7 +10730,7 @@
           "PART-TIME CANDIDATES:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:23.3166866+00:00",
+        "checkedAt": "2026-12-25T05:19:42.3608017+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10773,10 +10745,10 @@
   },
   "inst-nit-uttarakhand": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:19.7617628+00:00",
-    "hash": "0a7a2401957bda8624ef26a7de0b7b90aeadbaea890faaabb3846be0ad99c990",
+    "lastChecked": "2026-12-25T05:19:25.3937069+00:00",
+    "hash": "1ff0d55d7420b28749a26d54f703bff204fd499d403c375807de134a2c7e1c2f",
     "changed": true,
-    "changes": 4,
+    "changes": 5,
     "error": null,
     "discoveredLinks": [
       {
@@ -10880,7 +10852,7 @@
           "Self-Sponsored (Full time) M.Sc. Admissions Online Application Form Link"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:21.6654642+00:00",
+        "checkedAt": "2026-12-25T05:19:27.2815816+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10952,7 +10924,7 @@
           "3. Important instructions for self-sponsored to the candidates:"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:21.7340756+00:00",
+        "checkedAt": "2026-12-25T05:19:28.082611+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -10967,10 +10939,10 @@
   },
   "inst-nit-srinagar": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:10.3915757+00:00",
-    "hash": "a5b5673bec58c46dba4dd8097d966515b917866bd68f0d1cd50809c78fe96e3e",
+    "lastChecked": "2026-12-25T05:19:22.3998457+00:00",
+    "hash": "d62175306c64ed946f3d3fb236327ce70f8bc2360ba339013188e09064a4d07b",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -11033,7 +11005,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:13.6379173+00:00",
+        "checkedAt": "2026-12-25T05:19:25.152829+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11104,7 +11076,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:10:13.8628286+00:00",
+        "checkedAt": "2026-12-25T05:19:25.3887311+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11184,7 +11156,7 @@
         "explicitlyClosed": false,
         "stale": true,
         "parseError": "Not yet text-extracted",
-        "lastAttempt": "2026-12-25T05:10:10.3915757+00:00"
+        "lastAttempt": "2026-12-25T05:19:22.3998457+00:00"
       }
     ],
     "checkedChildren": 4,
@@ -11193,7 +11165,7 @@
   },
   "inst-nit-warangal": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:23.1841693+00:00",
+    "lastChecked": "2026-12-25T05:19:28.9316124+00:00",
     "hash": "fc1105ee9eb2e972506a3e1c21e41a77ccc300a922a4edf3dff7530257c085de",
     "changed": false,
     "changes": 1,
@@ -11431,7 +11403,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:25.7557947+00:00",
+        "checkedAt": "2026-12-25T05:19:31.3964093+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11514,7 +11486,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:28.2936176+00:00",
+        "checkedAt": "2026-12-25T05:19:33.8739208+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11542,7 +11514,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:28.5670105+00:00",
+        "checkedAt": "2026-12-25T05:19:34.098869+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11593,7 +11565,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:30.1848595+00:00",
+        "checkedAt": "2026-12-25T05:19:35.6552927+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11621,7 +11593,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:30.185222+00:00",
+        "checkedAt": "2026-12-25T05:19:35.6556886+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11649,7 +11621,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:30.1854808+00:00",
+        "checkedAt": "2026-12-25T05:19:35.6559922+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11677,7 +11649,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:30.1857116+00:00",
+        "checkedAt": "2026-12-25T05:19:35.6562158+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -11692,7 +11664,7 @@
   },
   "inst-svnit-surat": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:23.3204491+00:00",
+    "lastChecked": "2026-12-25T05:19:36.2525505+00:00",
     "hash": "c82bc93068053255bbe4d20665672737b0533a71e5218cdfdeffd36bf95d9c6b",
     "changed": false,
     "changes": 0,
@@ -11952,7 +11924,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:36.0561858+00:00",
+        "checkedAt": "2026-12-25T05:19:45.4698761+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -12024,7 +11996,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:10:38.5955365+00:00",
+        "checkedAt": "2026-12-25T05:19:48.0105802+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12068,7 +12040,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:40.5358352+00:00",
+        "checkedAt": "2026-12-25T05:19:50.3041857+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -12134,7 +12106,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:10:41.0720084+00:00",
+        "checkedAt": "2026-12-25T05:19:50.8218325+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12149,7 +12121,7 @@
   },
   "inst-vnit-nagpur": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:32.1431771+00:00",
+    "lastChecked": "2026-12-25T05:19:39.5139161+00:00",
     "hash": "06e16588528d804fbc93b9eefad9059968dbbf8a586c9d2ccc46cc9f5241c41d",
     "changed": false,
     "changes": 0,
@@ -12162,10 +12134,10 @@
   },
   "nitw-phd-admissions": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:30.1890994+00:00",
-    "hash": "b6cec8e6b0ddff32a7c8c4fb211aa8f88d24292876b7bfbe709b7fb5b01da704",
+    "lastChecked": "2026-12-25T05:19:35.6595105+00:00",
+    "hash": "0f8e4f6665ea59eb290c75ad2a1ede07b5b4887f8393978909a49d3ccce022c5",
     "changed": true,
-    "changes": 7,
+    "changes": 8,
     "error": null,
     "discoveredLinks": [
       {
@@ -12354,7 +12326,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:30.4979975+00:00",
+        "checkedAt": "2026-12-25T05:19:35.9256847+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12382,7 +12354,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:30.7710003+00:00",
+        "checkedAt": "2026-12-25T05:19:36.1509927+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12433,7 +12405,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:32.3838781+00:00",
+        "checkedAt": "2026-12-25T05:19:38.1041751+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12503,7 +12475,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:33.2084554+00:00",
+        "checkedAt": "2026-12-25T05:19:38.6345264+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12581,7 +12553,7 @@
           "Organization/ Institute, if admitted to the Full-time M.Tech (Self Finance) Program in the"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:33.8152283+00:00",
+        "checkedAt": "2026-12-25T05:19:39.2539989+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12609,7 +12581,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:34.0894375+00:00",
+        "checkedAt": "2026-12-25T05:19:39.5088119+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12624,9 +12596,9 @@
   },
   "inst-nit-tiruchirappalli": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:10:13.8672758+00:00",
+    "lastChecked": "2026-12-25T05:19:23.9141914+00:00",
     "hash": "95970cdec1666b37c6b7ed8d9b2c78a822a026c3906dbbc0d9a830c798d0d52b",
-    "changed": true,
+    "changed": false,
     "changes": 1,
     "error": null,
     "discoveredLinks": [
@@ -12844,7 +12816,7 @@
           "Brochure Under Sponsored_M.Tech / M.Arch Admissions_2026 PDF"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:16.3951987+00:00",
+        "checkedAt": "2026-12-25T05:19:26.1448079+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12891,7 +12863,7 @@
           "3. Under Graduate Marksheet (preferably consolidated) Sponsored candidates should have a minimum experience of two Sponsored candidates are encouraged to publish papers in Web"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:18.0775581+00:00",
+        "checkedAt": "2026-12-25T05:19:27.3904784+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -12943,7 +12915,7 @@
           "Brochure Under Sponsored_M.Tech / M.Arch Admissions_2026 PDF"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:18.3937754+00:00",
+        "checkedAt": "2026-12-25T05:19:27.687466+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13013,7 +12985,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:10:18.7442731+00:00",
+        "checkedAt": "2026-12-25T05:19:27.9701363+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13115,7 +13087,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:10:19.1254856+00:00",
+        "checkedAt": "2026-12-25T05:19:28.3396647+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13160,7 +13132,7 @@
           "recommended and forwarded for admission under Part time - External - On campus"
         ],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.4160065+00:00",
+        "checkedAt": "2026-12-25T05:19:28.5914936+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13188,7 +13160,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.416404+00:00",
+        "checkedAt": "2026-12-25T05:19:28.5918251+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13216,7 +13188,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.4167538+00:00",
+        "checkedAt": "2026-12-25T05:19:28.592119+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13244,7 +13216,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.4170708+00:00",
+        "checkedAt": "2026-12-25T05:19:28.5923656+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13272,7 +13244,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.4174167+00:00",
+        "checkedAt": "2026-12-25T05:19:28.5926347+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13300,7 +13272,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.4177424+00:00",
+        "checkedAt": "2026-12-25T05:19:28.5929326+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13328,7 +13300,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.4180905+00:00",
+        "checkedAt": "2026-12-25T05:19:28.5932612+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13377,7 +13349,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:19.7583389+00:00",
+        "checkedAt": "2026-12-25T05:19:28.9248409+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13392,7 +13364,7 @@
   },
   "inst-nit-kurukshetra": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:09:54.3060475+00:00",
+    "lastChecked": "2026-12-25T05:18:55.8989307+00:00",
     "hash": "c074424e458543670ae37a4b672a2dd400903633da89b7e820070bd473379e95",
     "changed": false,
     "changes": 0,
@@ -13630,7 +13602,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:05.5766131+00:00",
+        "checkedAt": "2026-12-25T05:19:05.6731214+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13701,7 +13673,7 @@
             "score": 5
           }
         ],
-        "checkedAt": "2026-12-25T05:10:14.497377+00:00",
+        "checkedAt": "2026-12-25T05:19:14.0320062+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13745,7 +13717,7 @@
         ],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:10:31.9816131+00:00",
+        "checkedAt": "2026-12-25T05:19:31.1248124+00:00",
         "deadlineFromOfficialFeed": false,
         "usedOcr": true,
         "explicitlyClosed": false,
@@ -13760,7 +13732,7 @@
   },
   "iitropar-admissions-feed": {
     "status": "healthy",
-    "lastChecked": "2026-12-25T05:08:44.2016862+00:00",
+    "lastChecked": "2026-12-25T05:17:19.0018967+00:00",
     "hash": "132fbcb53a76dd9e307c7c014bac8e92bca2d0512b3a5be207a111a4d4eb8d49",
     "changed": false,
     "changes": 0,
@@ -13929,7 +13901,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.381533+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5050516+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -13976,7 +13948,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3831927+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5068615+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14021,7 +13993,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3840028+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5077479+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14066,7 +14038,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3847212+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5086039+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14102,7 +14074,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3855232+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5095152+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14138,7 +14110,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3861959+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5102554+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14174,7 +14146,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.38682+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5109427+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14217,7 +14189,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3875098+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5118285+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14253,7 +14225,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3882457+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5126529+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14289,7 +14261,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3889253+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5134378+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14325,7 +14297,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3895295+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5141794+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14361,7 +14333,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3902099+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5149599+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14404,7 +14376,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3909629+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5157938+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14440,7 +14412,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3916063+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5165915+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14485,7 +14457,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3923653+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5174896+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14521,7 +14493,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3930394+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5182641+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14559,7 +14531,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3936478+00:00",
+        "checkedAt": "2026-12-25T05:17:20.518929+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14604,7 +14576,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.394388+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5197224+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14647,7 +14619,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3950603+00:00",
+        "checkedAt": "2026-12-25T05:17:20.5204986+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14690,7 +14662,7 @@
             "score": 0
           }
         ],
-        "checkedAt": "2026-12-25T05:08:45.3958031+00:00",
+        "checkedAt": "2026-12-25T05:17:20.52144+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
@@ -14726,7 +14698,7 @@
         "eligibilityEvidence": [],
         "modeEvidence": [],
         "applyLinks": [],
-        "checkedAt": "2026-12-25T05:08:45.3966531+00:00",
+        "checkedAt": "2026-12-25T05:17:20.522474+00:00",
         "deadlineFromOfficialFeed": true,
         "usedOcr": false,
         "explicitlyClosed": false,
