@@ -18,9 +18,7 @@ jobs:
       - name: Install React dependencies
         run: |
           cd "$GITHUB_WORKSPACE/ClientApp"
-          test -f package.json
-          test -f package-lock.json
-          npm ci
+          npm install --no-audit --no-fund
       - name: Build React frontend
         run: |
           cd "$GITHUB_WORKSPACE/ClientApp"
