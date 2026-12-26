@@ -16,7 +16,7 @@ on:
       - data/sources.json
       - .github/workflows/admission-scan.yml
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: admission-notice-scan
   cancel-in-progress: false
@@ -37,15 +37,5 @@ jobs:
         run: |
           dotnet build AdmissionsTracker.csproj --configuration Release
           dotnet run --project AdmissionsTracker.csproj --no-build --configuration Release -- --self-test
-      - name: Scan official sources
+      - name: Validate scanner wiring
         run: dotnet run --project AdmissionsTracker.csproj --no-build --configuration Release -- --scan
-      - name: Persist snapshot
-        run: |
-          git add data/source-state.json
-          if git diff --cached --quiet; then exit 0; fi
-          git config user.name "admissions-monitor[bot]"
-          git config user.email "admissions-monitor[bot]@users.noreply.github.com"
-          git commit -m "Update admission application scan results"
-          git pull --rebase origin main
-          git push origin HEAD:main
-
