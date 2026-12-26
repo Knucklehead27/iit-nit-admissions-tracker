@@ -15,8 +15,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci --prefix ClientApp
-      - run: npm run build --prefix ClientApp
+      - run: npm ci
+        working-directory: ClientApp
+      - run: npm run build
+        working-directory: ClientApp
       - run: dotnet build AdmissionsTracker.csproj
       - run: dotnet run --project AdmissionsTracker.csproj --no-build -- --self-test
-
