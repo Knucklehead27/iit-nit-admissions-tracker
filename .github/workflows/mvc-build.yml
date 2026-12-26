@@ -15,9 +15,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci
-        working-directory: ClientApp
-      - run: npm run build
-        working-directory: ClientApp
+      - name: Install React dependencies
+        run: |
+          cd "$GITHUB_WORKSPACE/ClientApp"
+          test -f package.json
+          test -f package-lock.json
+          npm ci
+      - name: Build React frontend
+        run: |
+          cd "$GITHUB_WORKSPACE/ClientApp"
+          npm run build
       - run: dotnet build AdmissionsTracker.csproj
       - run: dotnet run --project AdmissionsTracker.csproj --no-build -- --self-test
