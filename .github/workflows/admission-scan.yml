@@ -26,8 +26,6 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
@@ -38,4 +36,6 @@ jobs:
           dotnet build AdmissionsTracker.csproj --configuration Release
           dotnet run --project AdmissionsTracker.csproj --no-build --configuration Release -- --self-test
       - name: Validate scanner wiring
+        env:
+          Persistence__Provider: json
         run: dotnet run --project AdmissionsTracker.csproj --no-build --configuration Release -- --scan
